@@ -1,0 +1,6082 @@
+{
+  "metrics": {
+    "dataset": "Official StatsBomb Open Data \u2014 149 Matches (WC 2022, Euro 2024, Invincible Bayer Leverkusen 23/24)",
+    "scale": {
+      "matches": 149,
+      "team_match_observations": 298,
+      "substitutions_analyzed": 1312,
+      "player_stints": 4289,
+      "eligible_milp_players": 358,
+      "super_sub_eligible_players": 168
+    },
+    "fatigue_decay": {
+      "open_15m_press_per_min": 3.349,
+      "late_15m_press_per_min": 2.587,
+      "press_decay_pct_open_to_late": -22.75,
+      "actions_decay_pct_open_to_late": -18.63,
+      "fresh_subs_vs_starters": [
+        {
+          "metric": "Actions / 30m",
+          "starter_mean": 33.762811716274655,
+          "sub_mean": 33.7039548409774,
+          "lift_pct": -0.17432456689879686,
+          "p_val": 0.24450313055824124
+        },
+        {
+          "metric": "Pressures / 30m",
+          "starter_mean": 3.5085001453924702,
+          "sub_mean": 5.72194540857246,
+          "lift_pct": 63.0880767124035,
+          "p_val": 2.2623438511236804e-39
+        },
+        {
+          "metric": "Carries / 30m",
+          "starter_mean": 11.608813307649767,
+          "sub_mean": 10.983672738975526,
+          "lift_pct": -5.385051444166962,
+          "p_val": 0.000386038355643545
+        },
+        {
+          "metric": "Prog Passes / 30m",
+          "starter_mean": 2.229800863846598,
+          "sub_mean": 1.5641982622281456,
+          "lift_pct": -29.85031589189676,
+          "p_val": 2.7206886865800167e-26
+        },
+        {
+          "metric": "Shots / 30m",
+          "starter_mean": 0.34658514204684965,
+          "sub_mean": 0.5260240951527381,
+          "lift_pct": 51.77341187973741,
+          "p_val": 0.91757807808818
+        },
+        {
+          "metric": "xG / 30m",
+          "starter_mean": 0.03573059768975965,
+          "sub_mean": 0.05606777569471955,
+          "lift_pct": 56.9181019067826,
+          "p_val": 0.10671678763411846
+        }
+      ]
+    },
+    "causal_substitutions": {
+      "treated_early_subs_46_68": 231,
+      "control_late_or_none": 67,
+      "psm_matched_pairs": 231,
+      "max_abs_smd_before": 0.4442,
+      "max_abs_smd_after": 0.1827,
+      "att_estimates": [
+        {
+          "outcome": "did_press_p30",
+          "label": "Pressing Surge (\u0394 Pressures / 30m)",
+          "naive_diff": 2.4572,
+          "psm_did_att": 5.2031,
+          "ci95_low": 2.6245,
+          "ci95_high": 7.5411,
+          "ipw_att": 3.8499,
+          "boot_p": 0.0
+        },
+        {
+          "outcome": "did_f3_p30",
+          "label": "Final-Third Tempo (\u0394 F3 Actions / 30m)",
+          "naive_diff": 24.8537,
+          "psm_did_att": 25.7586,
+          "ci95_low": 16.0781,
+          "ci95_high": 35.3027,
+          "ipw_att": 15.5289,
+          "boot_p": 0.0
+        },
+        {
+          "outcome": "did_field_tilt",
+          "label": "Territory Shift (\u0394 Field Tilt %)",
+          "naive_diff": 8.6312,
+          "psm_did_att": 6.8758,
+          "ci95_low": 2.4353,
+          "ci95_high": 11.2116,
+          "ipw_att": 4.0166,
+          "boot_p": 0.002
+        },
+        {
+          "outcome": "did_xg_diff_p30",
+          "label": "Net Threat (\u0394 xG Diff / 30m)",
+          "naive_diff": 0.1701,
+          "psm_did_att": 0.1088,
+          "ci95_low": -0.0061,
+          "ci95_high": 0.2137,
+          "ipw_att": 0.0791,
+          "boot_p": 0.058
+        },
+        {
+          "outcome": "placebo_did_xg_p30",
+          "label": "Placebo Pre-Trend (25-45' vs 0-25' xG)",
+          "naive_diff": -0.1961,
+          "psm_did_att": -0.1744,
+          "ci95_low": -0.3036,
+          "ci95_high": -0.0498,
+          "ipw_att": -0.1986,
+          "boot_p": 0.004
+        }
+      ]
+    },
+    "score_state_elasticity": [
+      {
+        "state": "Trail -2+",
+        "minutes": 2268.033,
+        "field_tilt": 47.246,
+        "xg_p90": 0.951,
+        "press_p90": 138.649,
+        "long_share": 17.385
+      },
+      {
+        "state": "Trail -1",
+        "minutes": 4979.25,
+        "field_tilt": 54.532,
+        "xg_p90": 1.267,
+        "press_p90": 129.001,
+        "long_share": 17.666
+      },
+      {
+        "state": "Level 0",
+        "minutes": 14023.433,
+        "field_tilt": 50.0,
+        "xg_p90": 1.045,
+        "press_p90": 132.586,
+        "long_share": 17.056
+      },
+      {
+        "state": "Lead +1",
+        "minutes": 4979.25,
+        "field_tilt": 45.468,
+        "xg_p90": 1.217,
+        "press_p90": 130.068,
+        "long_share": 16.831
+      },
+      {
+        "state": "Lead +2+",
+        "minutes": 2268.033,
+        "field_tilt": 52.754,
+        "xg_p90": 1.714,
+        "press_p90": 128.847,
+        "long_share": 14.548
+      }
+    ],
+    "milp_squad_optimizer": {
+      "4-3-3": {
+        "sum_vaep_p90": 5.6051,
+        "sum_xt_p90": 3.3845,
+        "avg_pass_comp_pct": 79.65,
+        "avg_minutes": 688.2,
+        "players": [
+          {
+            "clean_name": "Lionel Messi",
+            "team": "Argentina",
+            "role_bucket": "CF",
+            "vaep_p90": 1.0536,
+            "total_xt_p90": 0.389,
+            "pass_comp_pct": 82.47978436657682,
+            "minutes": 731
+          },
+          {
+            "clean_name": "Xherdan Shaqiri",
+            "team": "Switzerland",
+            "role_bucket": "AM/W",
+            "vaep_p90": 0.8945,
+            "total_xt_p90": 0.2418,
+            "pass_comp_pct": 65.46762589928058,
+            "minutes": 298
+          },
+          {
+            "clean_name": "Bruno Fernandes",
+            "team": "Portugal",
+            "role_bucket": "AM/W",
+            "vaep_p90": 0.7011,
+            "total_xt_p90": 0.3791,
+            "pass_comp_pct": 77.27272727272727,
+            "minutes": 764
+          },
+          {
+            "clean_name": "Luis Ch\u00e1vez",
+            "team": "Mexico",
+            "role_bucket": "CM",
+            "vaep_p90": 0.5097,
+            "total_xt_p90": 0.2342,
+            "pass_comp_pct": 72.22222222222221,
+            "minutes": 290
+          },
+          {
+            "clean_name": "\u00c1ngel Di Mar\u00eda",
+            "team": "Argentina",
+            "role_bucket": "CM",
+            "vaep_p90": 0.4813,
+            "total_xt_p90": 0.4289,
+            "pass_comp_pct": 76.82926829268293,
+            "minutes": 299
+          },
+          {
+            "clean_name": "\u00c1lex Grimaldo",
+            "team": "Bayer Leverkusen",
+            "role_bucket": "FB",
+            "vaep_p90": 0.4669,
+            "total_xt_p90": 0.3614,
+            "pass_comp_pct": 82.72205037560761,
+            "minutes": 3002
+          },
+          {
+            "clean_name": "Samet Akaydin",
+            "team": "Turkey",
+            "role_bucket": "CB",
+            "vaep_p90": 0.4094,
+            "total_xt_p90": 0.1002,
+            "pass_comp_pct": 89.85507246376811,
+            "minutes": 342
+          },
+          {
+            "clean_name": "Vladim\u00edr Coufal",
+            "team": "Czech Republic",
+            "role_bucket": "FB",
+            "vaep_p90": 0.399,
+            "total_xt_p90": 0.5719,
+            "pass_comp_pct": 70.66666666666667,
+            "minutes": 285
+          },
+          {
+            "clean_name": "Toni Kroos",
+            "team": "Germany",
+            "role_bucket": "CM",
+            "vaep_p90": 0.3516,
+            "total_xt_p90": 0.5103,
+            "pass_comp_pct": 89.72477064220183,
+            "minutes": 487
+          },
+          {
+            "clean_name": "Nico Schlotterbeck",
+            "team": "Germany",
+            "role_bucket": "CB",
+            "vaep_p90": 0.338,
+            "total_xt_p90": 0.1677,
+            "pass_comp_pct": 89.2638036809816,
+            "minutes": 384
+          }
+        ]
+      },
+      "3-4-2-1": {
+        "sum_vaep_p90": 5.4514,
+        "sum_xt_p90": 3.2463,
+        "avg_pass_comp_pct": 81.0,
+        "avg_minutes": 695.8,
+        "players": [
+          {
+            "clean_name": "Lionel Messi",
+            "team": "Argentina",
+            "role_bucket": "CF",
+            "vaep_p90": 1.0536,
+            "total_xt_p90": 0.389,
+            "pass_comp_pct": 82.47978436657682,
+            "minutes": 731
+          },
+          {
+            "clean_name": "Xherdan Shaqiri",
+            "team": "Switzerland",
+            "role_bucket": "AM/W",
+            "vaep_p90": 0.8945,
+            "total_xt_p90": 0.2418,
+            "pass_comp_pct": 65.46762589928058,
+            "minutes": 298
+          },
+          {
+            "clean_name": "Bruno Fernandes",
+            "team": "Portugal",
+            "role_bucket": "AM/W",
+            "vaep_p90": 0.7011,
+            "total_xt_p90": 0.3791,
+            "pass_comp_pct": 77.27272727272727,
+            "minutes": 764
+          },
+          {
+            "clean_name": "\u00c1ngel Di Mar\u00eda",
+            "team": "Argentina",
+            "role_bucket": "CM",
+            "vaep_p90": 0.4813,
+            "total_xt_p90": 0.4289,
+            "pass_comp_pct": 76.82926829268293,
+            "minutes": 299
+          },
+          {
+            "clean_name": "\u00c1lex Grimaldo",
+            "team": "Bayer Leverkusen",
+            "role_bucket": "FB",
+            "vaep_p90": 0.4669,
+            "total_xt_p90": 0.3614,
+            "pass_comp_pct": 82.72205037560761,
+            "minutes": 3002
+          },
+          {
+            "clean_name": "Samet Akaydin",
+            "team": "Turkey",
+            "role_bucket": "CB",
+            "vaep_p90": 0.4094,
+            "total_xt_p90": 0.1002,
+            "pass_comp_pct": 89.85507246376811,
+            "minutes": 342
+          },
+          {
+            "clean_name": "Vladim\u00edr Coufal",
+            "team": "Czech Republic",
+            "role_bucket": "FB",
+            "vaep_p90": 0.399,
+            "total_xt_p90": 0.5719,
+            "pass_comp_pct": 70.66666666666667,
+            "minutes": 285
+          },
+          {
+            "clean_name": "Young-Gwon Kim",
+            "team": "South Korea",
+            "role_bucket": "CB",
+            "vaep_p90": 0.356,
+            "total_xt_p90": 0.096,
+            "pass_comp_pct": 85.71428571428571,
+            "minutes": 366
+          },
+          {
+            "clean_name": "Toni Kroos",
+            "team": "Germany",
+            "role_bucket": "CM",
+            "vaep_p90": 0.3516,
+            "total_xt_p90": 0.5103,
+            "pass_comp_pct": 89.72477064220183,
+            "minutes": 487
+          },
+          {
+            "clean_name": "Nico Schlotterbeck",
+            "team": "Germany",
+            "role_bucket": "CB",
+            "vaep_p90": 0.338,
+            "total_xt_p90": 0.1677,
+            "pass_comp_pct": 89.2638036809816,
+            "minutes": 384
+          }
+        ]
+      },
+      "4-2-3-1": {
+        "sum_vaep_p90": 5.8633,
+        "sum_xt_p90": 3.3839,
+        "avg_pass_comp_pct": 79.02,
+        "avg_minutes": 699.0,
+        "players": [
+          {
+            "clean_name": "Lionel Messi",
+            "team": "Argentina",
+            "role_bucket": "CF",
+            "vaep_p90": 1.0536,
+            "total_xt_p90": 0.389,
+            "pass_comp_pct": 82.47978436657682,
+            "minutes": 731
+          },
+          {
+            "clean_name": "Xherdan Shaqiri",
+            "team": "Switzerland",
+            "role_bucket": "AM/W",
+            "vaep_p90": 0.8945,
+            "total_xt_p90": 0.2418,
+            "pass_comp_pct": 65.46762589928058,
+            "minutes": 298
+          },
+          {
+            "clean_name": "Ritsu Doan",
+            "team": "Japan",
+            "role_bucket": "AM/W",
+            "vaep_p90": 0.7679,
+            "total_xt_p90": 0.2336,
+            "pass_comp_pct": 65.95744680851064,
+            "minutes": 398
+          },
+          {
+            "clean_name": "Bruno Fernandes",
+            "team": "Portugal",
+            "role_bucket": "AM/W",
+            "vaep_p90": 0.7011,
+            "total_xt_p90": 0.3791,
+            "pass_comp_pct": 77.27272727272727,
+            "minutes": 764
+          },
+          {
+            "clean_name": "\u00c1ngel Di Mar\u00eda",
+            "team": "Argentina",
+            "role_bucket": "CM",
+            "vaep_p90": 0.4813,
+            "total_xt_p90": 0.4289,
+            "pass_comp_pct": 76.82926829268293,
+            "minutes": 299
+          },
+          {
+            "clean_name": "\u00c1lex Grimaldo",
+            "team": "Bayer Leverkusen",
+            "role_bucket": "FB",
+            "vaep_p90": 0.4669,
+            "total_xt_p90": 0.3614,
+            "pass_comp_pct": 82.72205037560761,
+            "minutes": 3002
+          },
+          {
+            "clean_name": "Samet Akaydin",
+            "team": "Turkey",
+            "role_bucket": "CB",
+            "vaep_p90": 0.4094,
+            "total_xt_p90": 0.1002,
+            "pass_comp_pct": 89.85507246376811,
+            "minutes": 342
+          },
+          {
+            "clean_name": "Vladim\u00edr Coufal",
+            "team": "Czech Republic",
+            "role_bucket": "FB",
+            "vaep_p90": 0.399,
+            "total_xt_p90": 0.5719,
+            "pass_comp_pct": 70.66666666666667,
+            "minutes": 285
+          },
+          {
+            "clean_name": "Toni Kroos",
+            "team": "Germany",
+            "role_bucket": "CM",
+            "vaep_p90": 0.3516,
+            "total_xt_p90": 0.5103,
+            "pass_comp_pct": 89.72477064220183,
+            "minutes": 487
+          },
+          {
+            "clean_name": "Nico Schlotterbeck",
+            "team": "Germany",
+            "role_bucket": "CB",
+            "vaep_p90": 0.338,
+            "total_xt_p90": 0.1677,
+            "pass_comp_pct": 89.2638036809816,
+            "minutes": 384
+          }
+        ]
+      }
+    },
+    "top10_super_subs": [
+      {
+        "clean_name": "Romelu Menama",
+        "team": "Belgium",
+        "sub_apps": 2,
+        "sub_mins": 62.3,
+        "xg_p30": 0.811,
+        "press_p30": 3.852,
+        "sub_goals": 0,
+        "super_sub_index": 3.438
+      },
+      {
+        "clean_name": "Exequiel Palacios",
+        "team": "Bayer Leverkusen",
+        "sub_apps": 3,
+        "sub_mins": 76.633,
+        "xg_p30": 0.334,
+        "press_p30": 7.047,
+        "sub_goals": 1,
+        "super_sub_index": 2.219
+      },
+      {
+        "clean_name": "Lovro Majer",
+        "team": "Croatia",
+        "sub_apps": 5,
+        "sub_mins": 62.983,
+        "xg_p30": 0.349,
+        "press_p30": 7.621,
+        "sub_goals": 1,
+        "super_sub_index": 1.576
+      },
+      {
+        "clean_name": "Donyell Malen",
+        "team": "Netherlands",
+        "sub_apps": 2,
+        "sub_mins": 82.283,
+        "xg_p30": 0.408,
+        "press_p30": 1.823,
+        "sub_goals": 2,
+        "super_sub_index": 1.575
+      },
+      {
+        "clean_name": "Lautaro Mart\u00ednez",
+        "team": "Argentina",
+        "sub_apps": 3,
+        "sub_mins": 65.0,
+        "xg_p30": 0.428,
+        "press_p30": 2.769,
+        "sub_goals": 0,
+        "super_sub_index": 1.532
+      },
+      {
+        "clean_name": "Florian Wirtz",
+        "team": "Bayer Leverkusen",
+        "sub_apps": 6,
+        "sub_mins": 196.517,
+        "xg_p30": 0.201,
+        "press_p30": 9.618,
+        "sub_goals": 3,
+        "super_sub_index": 1.363
+      },
+      {
+        "clean_name": "Adam Hlo\u017eek",
+        "team": "Bayer Leverkusen",
+        "sub_apps": 18,
+        "sub_mins": 168.8,
+        "xg_p30": 0.267,
+        "press_p30": 8.175,
+        "sub_goals": 1,
+        "super_sub_index": 1.228
+      },
+      {
+        "clean_name": "Randal Kolo Muani",
+        "team": "France",
+        "sub_apps": 5,
+        "sub_mins": 144.75,
+        "xg_p30": 0.21,
+        "press_p30": 11.399,
+        "sub_goals": 1,
+        "super_sub_index": 1.186
+      },
+      {
+        "clean_name": "Bruno Guimar\u00e3es",
+        "team": "Brazil",
+        "sub_apps": 2,
+        "sub_mins": 82.917,
+        "xg_p30": 0.234,
+        "press_p30": 3.618,
+        "sub_goals": 0,
+        "super_sub_index": 1.18
+      },
+      {
+        "clean_name": "Diogo Jota",
+        "team": "Portugal",
+        "sub_apps": 3,
+        "sub_mins": 81.233,
+        "xg_p30": 0.26,
+        "press_p30": 7.755,
+        "sub_goals": 0,
+        "super_sub_index": 1.16
+      }
+    ]
+  },
+  "minute_curve": [
+    {
+      "minute": 1,
+      "actions_per_match_min": 34.926,
+      "pressures_per_match_min": 4.02,
+      "pass_comp_pct": 82.054
+    },
+    {
+      "minute": 2,
+      "actions_per_match_min": 30.242,
+      "pressures_per_match_min": 3.859,
+      "pass_comp_pct": 83.377
+    },
+    {
+      "minute": 3,
+      "actions_per_match_min": 26.946,
+      "pressures_per_match_min": 3.456,
+      "pass_comp_pct": 81.931
+    },
+    {
+      "minute": 4,
+      "actions_per_match_min": 29.275,
+      "pressures_per_match_min": 3.879,
+      "pass_comp_pct": 82.166
+    },
+    {
+      "minute": 5,
+      "actions_per_match_min": 29.087,
+      "pressures_per_match_min": 3.57,
+      "pass_comp_pct": 82.003
+    },
+    {
+      "minute": 6,
+      "actions_per_match_min": 28.477,
+      "pressures_per_match_min": 3.537,
+      "pass_comp_pct": 83.74
+    },
+    {
+      "minute": 7,
+      "actions_per_match_min": 27.899,
+      "pressures_per_match_min": 3.168,
+      "pass_comp_pct": 85.042
+    },
+    {
+      "minute": 8,
+      "actions_per_match_min": 28.946,
+      "pressures_per_match_min": 3.523,
+      "pass_comp_pct": 83.837
+    },
+    {
+      "minute": 9,
+      "actions_per_match_min": 28.57,
+      "pressures_per_match_min": 3.221,
+      "pass_comp_pct": 86.898
+    },
+    {
+      "minute": 10,
+      "actions_per_match_min": 25.966,
+      "pressures_per_match_min": 3.04,
+      "pass_comp_pct": 82.241
+    },
+    {
+      "minute": 11,
+      "actions_per_match_min": 27.101,
+      "pressures_per_match_min": 3.188,
+      "pass_comp_pct": 83.343
+    },
+    {
+      "minute": 12,
+      "actions_per_match_min": 27.329,
+      "pressures_per_match_min": 2.893,
+      "pass_comp_pct": 84.881
+    },
+    {
+      "minute": 13,
+      "actions_per_match_min": 27.107,
+      "pressures_per_match_min": 2.987,
+      "pass_comp_pct": 85.149
+    },
+    {
+      "minute": 14,
+      "actions_per_match_min": 27.403,
+      "pressures_per_match_min": 2.94,
+      "pass_comp_pct": 85.919
+    },
+    {
+      "minute": 15,
+      "actions_per_match_min": 26.242,
+      "pressures_per_match_min": 2.953,
+      "pass_comp_pct": 86.002
+    },
+    {
+      "minute": 16,
+      "actions_per_match_min": 26.631,
+      "pressures_per_match_min": 2.933,
+      "pass_comp_pct": 87.767
+    },
+    {
+      "minute": 17,
+      "actions_per_match_min": 25.846,
+      "pressures_per_match_min": 2.832,
+      "pass_comp_pct": 83.732
+    },
+    {
+      "minute": 18,
+      "actions_per_match_min": 26.96,
+      "pressures_per_match_min": 2.819,
+      "pass_comp_pct": 86.168
+    },
+    {
+      "minute": 19,
+      "actions_per_match_min": 27.416,
+      "pressures_per_match_min": 3.054,
+      "pass_comp_pct": 85.282
+    },
+    {
+      "minute": 20,
+      "actions_per_match_min": 28.987,
+      "pressures_per_match_min": 3.342,
+      "pass_comp_pct": 84.202
+    },
+    {
+      "minute": 21,
+      "actions_per_match_min": 26.107,
+      "pressures_per_match_min": 2.785,
+      "pass_comp_pct": 85.544
+    },
+    {
+      "minute": 22,
+      "actions_per_match_min": 26.161,
+      "pressures_per_match_min": 2.893,
+      "pass_comp_pct": 84.229
+    },
+    {
+      "minute": 23,
+      "actions_per_match_min": 26.772,
+      "pressures_per_match_min": 3.141,
+      "pass_comp_pct": 83.147
+    },
+    {
+      "minute": 24,
+      "actions_per_match_min": 26.148,
+      "pressures_per_match_min": 2.812,
+      "pass_comp_pct": 83.865
+    },
+    {
+      "minute": 25,
+      "actions_per_match_min": 25.201,
+      "pressures_per_match_min": 2.799,
+      "pass_comp_pct": 84.171
+    },
+    {
+      "minute": 26,
+      "actions_per_match_min": 26.463,
+      "pressures_per_match_min": 2.846,
+      "pass_comp_pct": 87.198
+    },
+    {
+      "minute": 27,
+      "actions_per_match_min": 24.852,
+      "pressures_per_match_min": 2.711,
+      "pass_comp_pct": 84.862
+    },
+    {
+      "minute": 28,
+      "actions_per_match_min": 25.584,
+      "pressures_per_match_min": 2.705,
+      "pass_comp_pct": 83.313
+    },
+    {
+      "minute": 29,
+      "actions_per_match_min": 25.369,
+      "pressures_per_match_min": 2.812,
+      "pass_comp_pct": 83.467
+    },
+    {
+      "minute": 30,
+      "actions_per_match_min": 27.671,
+      "pressures_per_match_min": 3.007,
+      "pass_comp_pct": 86.561
+    },
+    {
+      "minute": 31,
+      "actions_per_match_min": 26.617,
+      "pressures_per_match_min": 2.906,
+      "pass_comp_pct": 83.726
+    },
+    {
+      "minute": 32,
+      "actions_per_match_min": 26.121,
+      "pressures_per_match_min": 2.644,
+      "pass_comp_pct": 85.467
+    },
+    {
+      "minute": 33,
+      "actions_per_match_min": 26.369,
+      "pressures_per_match_min": 2.906,
+      "pass_comp_pct": 85.229
+    },
+    {
+      "minute": 34,
+      "actions_per_match_min": 24.564,
+      "pressures_per_match_min": 2.309,
+      "pass_comp_pct": 86.222
+    },
+    {
+      "minute": 35,
+      "actions_per_match_min": 26.094,
+      "pressures_per_match_min": 2.933,
+      "pass_comp_pct": 83.202
+    },
+    {
+      "minute": 36,
+      "actions_per_match_min": 26.06,
+      "pressures_per_match_min": 2.55,
+      "pass_comp_pct": 86.166
+    },
+    {
+      "minute": 37,
+      "actions_per_match_min": 25.06,
+      "pressures_per_match_min": 2.732,
+      "pass_comp_pct": 84.783
+    },
+    {
+      "minute": 38,
+      "actions_per_match_min": 25.463,
+      "pressures_per_match_min": 2.772,
+      "pass_comp_pct": 85.758
+    },
+    {
+      "minute": 39,
+      "actions_per_match_min": 25.597,
+      "pressures_per_match_min": 2.658,
+      "pass_comp_pct": 85.985
+    },
+    {
+      "minute": 40,
+      "actions_per_match_min": 25.839,
+      "pressures_per_match_min": 2.745,
+      "pass_comp_pct": 85.122
+    },
+    {
+      "minute": 41,
+      "actions_per_match_min": 24.631,
+      "pressures_per_match_min": 2.544,
+      "pass_comp_pct": 84.499
+    },
+    {
+      "minute": 42,
+      "actions_per_match_min": 25.577,
+      "pressures_per_match_min": 2.611,
+      "pass_comp_pct": 83.617
+    },
+    {
+      "minute": 43,
+      "actions_per_match_min": 23.758,
+      "pressures_per_match_min": 2.456,
+      "pass_comp_pct": 84.758
+    },
+    {
+      "minute": 44,
+      "actions_per_match_min": 25.295,
+      "pressures_per_match_min": 2.758,
+      "pass_comp_pct": 84.408
+    },
+    {
+      "minute": 45,
+      "actions_per_match_min": 25.604,
+      "pressures_per_match_min": 2.886,
+      "pass_comp_pct": 83.91
+    },
+    {
+      "minute": 46,
+      "actions_per_match_min": 33.007,
+      "pressures_per_match_min": 3.617,
+      "pass_comp_pct": 83.385
+    },
+    {
+      "minute": 47,
+      "actions_per_match_min": 25.081,
+      "pressures_per_match_min": 2.953,
+      "pass_comp_pct": 83.136
+    },
+    {
+      "minute": 48,
+      "actions_per_match_min": 28.758,
+      "pressures_per_match_min": 3.47,
+      "pass_comp_pct": 80.947
+    },
+    {
+      "minute": 49,
+      "actions_per_match_min": 26.013,
+      "pressures_per_match_min": 3.067,
+      "pass_comp_pct": 83.985
+    },
+    {
+      "minute": 50,
+      "actions_per_match_min": 27.826,
+      "pressures_per_match_min": 3.248,
+      "pass_comp_pct": 84.484
+    },
+    {
+      "minute": 51,
+      "actions_per_match_min": 26.168,
+      "pressures_per_match_min": 2.906,
+      "pass_comp_pct": 83.608
+    },
+    {
+      "minute": 52,
+      "actions_per_match_min": 25.617,
+      "pressures_per_match_min": 3.168,
+      "pass_comp_pct": 83.519
+    },
+    {
+      "minute": 53,
+      "actions_per_match_min": 25.242,
+      "pressures_per_match_min": 2.926,
+      "pass_comp_pct": 83.375
+    },
+    {
+      "minute": 54,
+      "actions_per_match_min": 25.349,
+      "pressures_per_match_min": 2.711,
+      "pass_comp_pct": 85.459
+    },
+    {
+      "minute": 55,
+      "actions_per_match_min": 25.51,
+      "pressures_per_match_min": 3.0,
+      "pass_comp_pct": 83.386
+    },
+    {
+      "minute": 56,
+      "actions_per_match_min": 24.832,
+      "pressures_per_match_min": 2.96,
+      "pass_comp_pct": 82.852
+    },
+    {
+      "minute": 57,
+      "actions_per_match_min": 23.584,
+      "pressures_per_match_min": 2.685,
+      "pass_comp_pct": 82.369
+    },
+    {
+      "minute": 58,
+      "actions_per_match_min": 24.51,
+      "pressures_per_match_min": 2.611,
+      "pass_comp_pct": 83.571
+    },
+    {
+      "minute": 59,
+      "actions_per_match_min": 26.349,
+      "pressures_per_match_min": 2.906,
+      "pass_comp_pct": 83.654
+    },
+    {
+      "minute": 60,
+      "actions_per_match_min": 26.114,
+      "pressures_per_match_min": 2.866,
+      "pass_comp_pct": 84.194
+    },
+    {
+      "minute": 61,
+      "actions_per_match_min": 24.564,
+      "pressures_per_match_min": 3.02,
+      "pass_comp_pct": 81.711
+    },
+    {
+      "minute": 62,
+      "actions_per_match_min": 24.638,
+      "pressures_per_match_min": 2.846,
+      "pass_comp_pct": 85.539
+    },
+    {
+      "minute": 63,
+      "actions_per_match_min": 23.846,
+      "pressures_per_match_min": 2.638,
+      "pass_comp_pct": 85.752
+    },
+    {
+      "minute": 64,
+      "actions_per_match_min": 21.06,
+      "pressures_per_match_min": 2.383,
+      "pass_comp_pct": 84.97
+    },
+    {
+      "minute": 65,
+      "actions_per_match_min": 22.886,
+      "pressures_per_match_min": 2.597,
+      "pass_comp_pct": 83.518
+    },
+    {
+      "minute": 66,
+      "actions_per_match_min": 23.738,
+      "pressures_per_match_min": 2.671,
+      "pass_comp_pct": 83.121
+    },
+    {
+      "minute": 67,
+      "actions_per_match_min": 23.758,
+      "pressures_per_match_min": 2.785,
+      "pass_comp_pct": 83.979
+    },
+    {
+      "minute": 68,
+      "actions_per_match_min": 22.463,
+      "pressures_per_match_min": 2.55,
+      "pass_comp_pct": 83.869
+    },
+    {
+      "minute": 69,
+      "actions_per_match_min": 24.235,
+      "pressures_per_match_min": 2.799,
+      "pass_comp_pct": 85.687
+    },
+    {
+      "minute": 70,
+      "actions_per_match_min": 25.705,
+      "pressures_per_match_min": 3.04,
+      "pass_comp_pct": 84.293
+    },
+    {
+      "minute": 71,
+      "actions_per_match_min": 23.054,
+      "pressures_per_match_min": 2.523,
+      "pass_comp_pct": 85.223
+    },
+    {
+      "minute": 72,
+      "actions_per_match_min": 23.416,
+      "pressures_per_match_min": 2.43,
+      "pass_comp_pct": 83.254
+    },
+    {
+      "minute": 73,
+      "actions_per_match_min": 24.161,
+      "pressures_per_match_min": 2.591,
+      "pass_comp_pct": 83.984
+    },
+    {
+      "minute": 74,
+      "actions_per_match_min": 21.564,
+      "pressures_per_match_min": 2.45,
+      "pass_comp_pct": 81.548
+    },
+    {
+      "minute": 75,
+      "actions_per_match_min": 25.007,
+      "pressures_per_match_min": 2.879,
+      "pass_comp_pct": 83.656
+    },
+    {
+      "minute": 76,
+      "actions_per_match_min": 23.282,
+      "pressures_per_match_min": 2.51,
+      "pass_comp_pct": 83.708
+    },
+    {
+      "minute": 77,
+      "actions_per_match_min": 24.826,
+      "pressures_per_match_min": 2.685,
+      "pass_comp_pct": 85.195
+    },
+    {
+      "minute": 78,
+      "actions_per_match_min": 23.188,
+      "pressures_per_match_min": 2.698,
+      "pass_comp_pct": 83.333
+    },
+    {
+      "minute": 79,
+      "actions_per_match_min": 22.544,
+      "pressures_per_match_min": 2.336,
+      "pass_comp_pct": 82.195
+    },
+    {
+      "minute": 80,
+      "actions_per_match_min": 23.779,
+      "pressures_per_match_min": 2.604,
+      "pass_comp_pct": 83.3
+    },
+    {
+      "minute": 81,
+      "actions_per_match_min": 21.866,
+      "pressures_per_match_min": 2.342,
+      "pass_comp_pct": 83.746
+    },
+    {
+      "minute": 82,
+      "actions_per_match_min": 21.577,
+      "pressures_per_match_min": 2.443,
+      "pass_comp_pct": 82.99
+    },
+    {
+      "minute": 83,
+      "actions_per_match_min": 23.557,
+      "pressures_per_match_min": 2.785,
+      "pass_comp_pct": 82.705
+    },
+    {
+      "minute": 84,
+      "actions_per_match_min": 22.785,
+      "pressures_per_match_min": 2.497,
+      "pass_comp_pct": 82.666
+    },
+    {
+      "minute": 85,
+      "actions_per_match_min": 23.993,
+      "pressures_per_match_min": 3.0,
+      "pass_comp_pct": 82.293
+    },
+    {
+      "minute": 86,
+      "actions_per_match_min": 24.423,
+      "pressures_per_match_min": 2.638,
+      "pass_comp_pct": 84.571
+    },
+    {
+      "minute": 87,
+      "actions_per_match_min": 22.678,
+      "pressures_per_match_min": 2.597,
+      "pass_comp_pct": 82.011
+    },
+    {
+      "minute": 88,
+      "actions_per_match_min": 23.396,
+      "pressures_per_match_min": 2.671,
+      "pass_comp_pct": 80.054
+    },
+    {
+      "minute": 89,
+      "actions_per_match_min": 22.45,
+      "pressures_per_match_min": 2.51,
+      "pass_comp_pct": 84.413
+    },
+    {
+      "minute": 90,
+      "actions_per_match_min": 21.886,
+      "pressures_per_match_min": 2.49,
+      "pass_comp_pct": 81.295
+    }
+  ],
+  "pareto": [
+    {
+      "formation": "4-3-3",
+      "def_weight": -0.2,
+      "sum_vaep_p90": 5.7264,
+      "sum_off_score": 7.813,
+      "sum_xt_p90": 3.1106,
+      "sum_def_score": -0.3805,
+      "sum_vaep_def_p90": -0.5313,
+      "avg_pass_comp": 78.02,
+      "avg_minutes": 667.1
+    },
+    {
+      "formation": "4-3-3",
+      "def_weight": 0.076,
+      "sum_vaep_p90": 5.6051,
+      "sum_off_score": 7.7033,
+      "sum_xt_p90": 3.3845,
+      "sum_def_score": -0.1734,
+      "sum_vaep_def_p90": -0.4059,
+      "avg_pass_comp": 79.65,
+      "avg_minutes": 688.2
+    },
+    {
+      "formation": "4-3-3",
+      "def_weight": 0.353,
+      "sum_vaep_p90": 5.6719,
+      "sum_off_score": 7.6216,
+      "sum_xt_p90": 3.239,
+      "sum_def_score": -0.1542,
+      "sum_vaep_def_p90": -0.3301,
+      "avg_pass_comp": 78.52,
+      "avg_minutes": 651.6
+    },
+    {
+      "formation": "4-3-3",
+      "def_weight": 0.629,
+      "sum_vaep_p90": 5.4785,
+      "sum_off_score": 7.3365,
+      "sum_xt_p90": 3.3763,
+      "sum_def_score": 0.0652,
+      "sum_vaep_def_p90": -0.1698,
+      "avg_pass_comp": 79.7,
+      "avg_minutes": 698.2
+    },
+    {
+      "formation": "4-3-3",
+      "def_weight": 0.906,
+      "sum_vaep_p90": 5.4272,
+      "sum_off_score": 7.1014,
+      "sum_xt_p90": 3.2141,
+      "sum_def_score": 0.2382,
+      "sum_vaep_def_p90": -0.0672,
+      "avg_pass_comp": 81.11,
+      "avg_minutes": 650.1
+    },
+    {
+      "formation": "4-3-3",
+      "def_weight": 1.182,
+      "sum_vaep_p90": 5.4272,
+      "sum_off_score": 7.1014,
+      "sum_xt_p90": 3.2141,
+      "sum_def_score": 0.2382,
+      "sum_vaep_def_p90": -0.0672,
+      "avg_pass_comp": 81.11,
+      "avg_minutes": 650.1
+    },
+    {
+      "formation": "4-3-3",
+      "def_weight": 1.459,
+      "sum_vaep_p90": 5.1993,
+      "sum_off_score": 7.0408,
+      "sum_xt_p90": 3.5291,
+      "sum_def_score": 0.2932,
+      "sum_vaep_def_p90": -0.077,
+      "avg_pass_comp": 82.4,
+      "avg_minutes": 660.8
+    },
+    {
+      "formation": "4-3-3",
+      "def_weight": 1.735,
+      "sum_vaep_p90": 5.0556,
+      "sum_off_score": 6.6774,
+      "sum_xt_p90": 3.2736,
+      "sum_def_score": 0.4622,
+      "sum_vaep_def_p90": 0.015,
+      "avg_pass_comp": 83.94,
+      "avg_minutes": 823.8
+    },
+    {
+      "formation": "4-3-3",
+      "def_weight": 2.012,
+      "sum_vaep_p90": 5.0556,
+      "sum_off_score": 6.6774,
+      "sum_xt_p90": 3.2736,
+      "sum_def_score": 0.4622,
+      "sum_vaep_def_p90": 0.015,
+      "avg_pass_comp": 83.94,
+      "avg_minutes": 823.8
+    },
+    {
+      "formation": "4-3-3",
+      "def_weight": 2.288,
+      "sum_vaep_p90": 4.4933,
+      "sum_off_score": 5.8327,
+      "sum_xt_p90": 3.2185,
+      "sum_def_score": 0.7274,
+      "sum_vaep_def_p90": 0.2699,
+      "avg_pass_comp": 84.15,
+      "avg_minutes": 785.3
+    },
+    {
+      "formation": "4-3-3",
+      "def_weight": 2.565,
+      "sum_vaep_p90": 4.4933,
+      "sum_off_score": 5.8327,
+      "sum_xt_p90": 3.2185,
+      "sum_def_score": 0.7274,
+      "sum_vaep_def_p90": 0.2699,
+      "avg_pass_comp": 84.15,
+      "avg_minutes": 785.3
+    },
+    {
+      "formation": "4-3-3",
+      "def_weight": 2.841,
+      "sum_vaep_p90": 4.4475,
+      "sum_off_score": 5.7721,
+      "sum_xt_p90": 3.1819,
+      "sum_def_score": 0.7506,
+      "sum_vaep_def_p90": 0.2663,
+      "avg_pass_comp": 84.69,
+      "avg_minutes": 842.0
+    },
+    {
+      "formation": "4-3-3",
+      "def_weight": 3.118,
+      "sum_vaep_p90": 4.4475,
+      "sum_off_score": 5.7721,
+      "sum_xt_p90": 3.1819,
+      "sum_def_score": 0.7506,
+      "sum_vaep_def_p90": 0.2663,
+      "avg_pass_comp": 84.69,
+      "avg_minutes": 842.0
+    },
+    {
+      "formation": "4-3-3",
+      "def_weight": 3.394,
+      "sum_vaep_p90": 4.1598,
+      "sum_off_score": 5.433,
+      "sum_xt_p90": 3.1851,
+      "sum_def_score": 0.8398,
+      "sum_vaep_def_p90": 0.3191,
+      "avg_pass_comp": 85.41,
+      "avg_minutes": 865.5
+    },
+    {
+      "formation": "4-3-3",
+      "def_weight": 3.671,
+      "sum_vaep_p90": 4.1598,
+      "sum_off_score": 5.433,
+      "sum_xt_p90": 3.1851,
+      "sum_def_score": 0.8398,
+      "sum_vaep_def_p90": 0.3191,
+      "avg_pass_comp": 85.41,
+      "avg_minutes": 865.5
+    },
+    {
+      "formation": "4-3-3",
+      "def_weight": 3.947,
+      "sum_vaep_p90": 3.5236,
+      "sum_off_score": 4.2362,
+      "sum_xt_p90": 2.5001,
+      "sum_def_score": 1.0929,
+      "sum_vaep_def_p90": 0.5373,
+      "avg_pass_comp": 86.11,
+      "avg_minutes": 582.9
+    },
+    {
+      "formation": "4-3-3",
+      "def_weight": 4.224,
+      "sum_vaep_p90": 3.4033,
+      "sum_off_score": 4.0192,
+      "sum_xt_p90": 2.4317,
+      "sum_def_score": 1.1304,
+      "sum_vaep_def_p90": 0.5997,
+      "avg_pass_comp": 85.61,
+      "avg_minutes": 540.0
+    },
+    {
+      "formation": "4-3-3",
+      "def_weight": 4.5,
+      "sum_vaep_p90": 3.4033,
+      "sum_off_score": 4.0192,
+      "sum_xt_p90": 2.4317,
+      "sum_def_score": 1.1304,
+      "sum_vaep_def_p90": 0.5997,
+      "avg_pass_comp": 85.61,
+      "avg_minutes": 540.0
+    },
+    {
+      "formation": "3-4-2-1",
+      "def_weight": -0.2,
+      "sum_vaep_p90": 5.6095,
+      "sum_off_score": 7.5229,
+      "sum_xt_p90": 2.9702,
+      "sum_def_score": -0.2157,
+      "sum_vaep_def_p90": -0.4282,
+      "avg_pass_comp": 79.25,
+      "avg_minutes": 676.1
+    },
+    {
+      "formation": "3-4-2-1",
+      "def_weight": 0.076,
+      "sum_vaep_p90": 5.6095,
+      "sum_off_score": 7.5229,
+      "sum_xt_p90": 2.9702,
+      "sum_def_score": -0.2157,
+      "sum_vaep_def_p90": -0.4282,
+      "avg_pass_comp": 79.25,
+      "avg_minutes": 676.1
+    },
+    {
+      "formation": "3-4-2-1",
+      "def_weight": 0.353,
+      "sum_vaep_p90": 5.4544,
+      "sum_off_score": 7.2515,
+      "sum_xt_p90": 3.1359,
+      "sum_def_score": 0.0588,
+      "sum_vaep_def_p90": -0.2291,
+      "avg_pass_comp": 80.76,
+      "avg_minutes": 717.7
+    },
+    {
+      "formation": "3-4-2-1",
+      "def_weight": 0.629,
+      "sum_vaep_p90": 5.261,
+      "sum_off_score": 6.9664,
+      "sum_xt_p90": 3.2732,
+      "sum_def_score": 0.2782,
+      "sum_vaep_def_p90": -0.0688,
+      "avg_pass_comp": 81.94,
+      "avg_minutes": 764.3
+    },
+    {
+      "formation": "3-4-2-1",
+      "def_weight": 0.906,
+      "sum_vaep_p90": 5.2522,
+      "sum_off_score": 6.8879,
+      "sum_xt_p90": 3.2215,
+      "sum_def_score": 0.3289,
+      "sum_vaep_def_p90": -0.0249,
+      "avg_pass_comp": 82.08,
+      "avg_minutes": 717.6
+    },
+    {
+      "formation": "3-4-2-1",
+      "def_weight": 1.182,
+      "sum_vaep_p90": 5.2522,
+      "sum_off_score": 6.8879,
+      "sum_xt_p90": 3.2215,
+      "sum_def_score": 0.3289,
+      "sum_vaep_def_p90": -0.0249,
+      "avg_pass_comp": 82.08,
+      "avg_minutes": 717.6
+    },
+    {
+      "formation": "3-4-2-1",
+      "def_weight": 1.459,
+      "sum_vaep_p90": 5.0243,
+      "sum_off_score": 6.8273,
+      "sum_xt_p90": 3.5365,
+      "sum_def_score": 0.3839,
+      "sum_vaep_def_p90": -0.0347,
+      "avg_pass_comp": 83.37,
+      "avg_minutes": 728.3
+    },
+    {
+      "formation": "3-4-2-1",
+      "def_weight": 1.735,
+      "sum_vaep_p90": 4.8806,
+      "sum_off_score": 6.4638,
+      "sum_xt_p90": 3.281,
+      "sum_def_score": 0.5529,
+      "sum_vaep_def_p90": 0.0573,
+      "avg_pass_comp": 84.91,
+      "avg_minutes": 891.3
+    },
+    {
+      "formation": "3-4-2-1",
+      "def_weight": 2.012,
+      "sum_vaep_p90": 4.8806,
+      "sum_off_score": 6.4638,
+      "sum_xt_p90": 3.281,
+      "sum_def_score": 0.5529,
+      "sum_vaep_def_p90": 0.0573,
+      "avg_pass_comp": 84.91,
+      "avg_minutes": 891.3
+    },
+    {
+      "formation": "3-4-2-1",
+      "def_weight": 2.288,
+      "sum_vaep_p90": 4.3183,
+      "sum_off_score": 5.619,
+      "sum_xt_p90": 3.2259,
+      "sum_def_score": 0.8181,
+      "sum_vaep_def_p90": 0.3122,
+      "avg_pass_comp": 85.12,
+      "avg_minutes": 852.8
+    },
+    {
+      "formation": "3-4-2-1",
+      "def_weight": 2.565,
+      "sum_vaep_p90": 4.3183,
+      "sum_off_score": 5.619,
+      "sum_xt_p90": 3.2259,
+      "sum_def_score": 0.8181,
+      "sum_vaep_def_p90": 0.3122,
+      "avg_pass_comp": 85.12,
+      "avg_minutes": 852.8
+    },
+    {
+      "formation": "3-4-2-1",
+      "def_weight": 2.841,
+      "sum_vaep_p90": 4.3183,
+      "sum_off_score": 5.619,
+      "sum_xt_p90": 3.2259,
+      "sum_def_score": 0.8181,
+      "sum_vaep_def_p90": 0.3122,
+      "avg_pass_comp": 85.12,
+      "avg_minutes": 852.8
+    },
+    {
+      "formation": "3-4-2-1",
+      "def_weight": 3.118,
+      "sum_vaep_p90": 4.3183,
+      "sum_off_score": 5.619,
+      "sum_xt_p90": 3.2259,
+      "sum_def_score": 0.8181,
+      "sum_vaep_def_p90": 0.3122,
+      "avg_pass_comp": 85.12,
+      "avg_minutes": 852.8
+    },
+    {
+      "formation": "3-4-2-1",
+      "def_weight": 3.394,
+      "sum_vaep_p90": 4.3183,
+      "sum_off_score": 5.619,
+      "sum_xt_p90": 3.2259,
+      "sum_def_score": 0.8181,
+      "sum_vaep_def_p90": 0.3122,
+      "avg_pass_comp": 85.12,
+      "avg_minutes": 852.8
+    },
+    {
+      "formation": "3-4-2-1",
+      "def_weight": 3.671,
+      "sum_vaep_p90": 3.9801,
+      "sum_off_score": 4.8908,
+      "sum_xt_p90": 2.7375,
+      "sum_def_score": 0.9781,
+      "sum_vaep_def_p90": 0.4578,
+      "avg_pass_comp": 85.41,
+      "avg_minutes": 869.0
+    },
+    {
+      "formation": "3-4-2-1",
+      "def_weight": 3.947,
+      "sum_vaep_p90": 3.5831,
+      "sum_off_score": 4.2266,
+      "sum_xt_p90": 2.432,
+      "sum_def_score": 1.1216,
+      "sum_vaep_def_p90": 0.5723,
+      "avg_pass_comp": 85.99,
+      "avg_minutes": 597.4
+    },
+    {
+      "formation": "3-4-2-1",
+      "def_weight": 4.224,
+      "sum_vaep_p90": 3.5831,
+      "sum_off_score": 4.2266,
+      "sum_xt_p90": 2.432,
+      "sum_def_score": 1.1216,
+      "sum_vaep_def_p90": 0.5723,
+      "avg_pass_comp": 85.99,
+      "avg_minutes": 597.4
+    },
+    {
+      "formation": "3-4-2-1",
+      "def_weight": 4.5,
+      "sum_vaep_p90": 3.5831,
+      "sum_off_score": 4.2266,
+      "sum_xt_p90": 2.432,
+      "sum_def_score": 1.1216,
+      "sum_vaep_def_p90": 0.5723,
+      "avg_pass_comp": 85.99,
+      "avg_minutes": 597.4
+    },
+    {
+      "formation": "4-2-3-1",
+      "def_weight": -0.2,
+      "sum_vaep_p90": 5.9638,
+      "sum_off_score": 8.0378,
+      "sum_xt_p90": 3.1299,
+      "sum_def_score": -0.3497,
+      "sum_vaep_def_p90": -0.509,
+      "avg_pass_comp": 78.19,
+      "avg_minutes": 667.4
+    },
+    {
+      "formation": "4-2-3-1",
+      "def_weight": 0.076,
+      "sum_vaep_p90": 5.8633,
+      "sum_off_score": 7.9055,
+      "sum_xt_p90": 3.3839,
+      "sum_def_score": -0.149,
+      "sum_vaep_def_p90": -0.3502,
+      "avg_pass_comp": 79.02,
+      "avg_minutes": 699.0
+    },
+    {
+      "formation": "4-2-3-1",
+      "def_weight": 0.353,
+      "sum_vaep_p90": 5.8633,
+      "sum_off_score": 7.9055,
+      "sum_xt_p90": 3.3839,
+      "sum_def_score": -0.149,
+      "sum_vaep_def_p90": -0.3502,
+      "avg_pass_comp": 79.02,
+      "avg_minutes": 699.0
+    },
+    {
+      "formation": "4-2-3-1",
+      "def_weight": 0.629,
+      "sum_vaep_p90": 5.6611,
+      "sum_off_score": 7.5418,
+      "sum_xt_p90": 3.4695,
+      "sum_def_score": 0.121,
+      "sum_vaep_def_p90": -0.146,
+      "avg_pass_comp": 80.34,
+      "avg_minutes": 698.9
+    },
+    {
+      "formation": "4-2-3-1",
+      "def_weight": 0.906,
+      "sum_vaep_p90": 5.6611,
+      "sum_off_score": 7.5418,
+      "sum_xt_p90": 3.4695,
+      "sum_def_score": 0.121,
+      "sum_vaep_def_p90": -0.146,
+      "avg_pass_comp": 80.34,
+      "avg_minutes": 698.9
+    },
+    {
+      "formation": "4-2-3-1",
+      "def_weight": 1.182,
+      "sum_vaep_p90": 5.5,
+      "sum_off_score": 7.3995,
+      "sum_xt_p90": 3.639,
+      "sum_def_score": 0.1953,
+      "sum_vaep_def_p90": -0.08,
+      "avg_pass_comp": 80.51,
+      "avg_minutes": 673.0
+    },
+    {
+      "formation": "4-2-3-1",
+      "def_weight": 1.459,
+      "sum_vaep_p90": 5.5,
+      "sum_off_score": 7.3995,
+      "sum_xt_p90": 3.639,
+      "sum_def_score": 0.1953,
+      "sum_vaep_def_p90": -0.08,
+      "avg_pass_comp": 80.51,
+      "avg_minutes": 673.0
+    },
+    {
+      "formation": "4-2-3-1",
+      "def_weight": 1.735,
+      "sum_vaep_p90": 5.3563,
+      "sum_off_score": 7.0361,
+      "sum_xt_p90": 3.3835,
+      "sum_def_score": 0.3643,
+      "sum_vaep_def_p90": 0.012,
+      "avg_pass_comp": 82.05,
+      "avg_minutes": 836.0
+    },
+    {
+      "formation": "4-2-3-1",
+      "def_weight": 2.012,
+      "sum_vaep_p90": 5.3563,
+      "sum_off_score": 7.0361,
+      "sum_xt_p90": 3.3835,
+      "sum_def_score": 0.3643,
+      "sum_vaep_def_p90": 0.012,
+      "avg_pass_comp": 82.05,
+      "avg_minutes": 836.0
+    },
+    {
+      "formation": "4-2-3-1",
+      "def_weight": 2.288,
+      "sum_vaep_p90": 4.794,
+      "sum_off_score": 6.1913,
+      "sum_xt_p90": 3.3284,
+      "sum_def_score": 0.6295,
+      "sum_vaep_def_p90": 0.2669,
+      "avg_pass_comp": 82.25,
+      "avg_minutes": 797.5
+    },
+    {
+      "formation": "4-2-3-1",
+      "def_weight": 2.565,
+      "sum_vaep_p90": 4.794,
+      "sum_off_score": 6.1913,
+      "sum_xt_p90": 3.3284,
+      "sum_def_score": 0.6295,
+      "sum_vaep_def_p90": 0.2669,
+      "avg_pass_comp": 82.25,
+      "avg_minutes": 797.5
+    },
+    {
+      "formation": "4-2-3-1",
+      "def_weight": 2.841,
+      "sum_vaep_p90": 4.7482,
+      "sum_off_score": 6.1307,
+      "sum_xt_p90": 3.2918,
+      "sum_def_score": 0.6527,
+      "sum_vaep_def_p90": 0.2633,
+      "avg_pass_comp": 82.79,
+      "avg_minutes": 854.2
+    },
+    {
+      "formation": "4-2-3-1",
+      "def_weight": 3.118,
+      "sum_vaep_p90": 4.7482,
+      "sum_off_score": 6.1307,
+      "sum_xt_p90": 3.2918,
+      "sum_def_score": 0.6527,
+      "sum_vaep_def_p90": 0.2633,
+      "avg_pass_comp": 82.79,
+      "avg_minutes": 854.2
+    },
+    {
+      "formation": "4-2-3-1",
+      "def_weight": 3.394,
+      "sum_vaep_p90": 4.7482,
+      "sum_off_score": 6.1307,
+      "sum_xt_p90": 3.2918,
+      "sum_def_score": 0.6527,
+      "sum_vaep_def_p90": 0.2633,
+      "avg_pass_comp": 82.79,
+      "avg_minutes": 854.2
+    },
+    {
+      "formation": "4-2-3-1",
+      "def_weight": 3.671,
+      "sum_vaep_p90": 4.5761,
+      "sum_off_score": 5.68,
+      "sum_xt_p90": 2.9084,
+      "sum_def_score": 0.752,
+      "sum_vaep_def_p90": 0.3501,
+      "avg_pass_comp": 83.04,
+      "avg_minutes": 856.6
+    },
+    {
+      "formation": "4-2-3-1",
+      "def_weight": 3.947,
+      "sum_vaep_p90": 3.9593,
+      "sum_off_score": 4.8976,
+      "sum_xt_p90": 2.7077,
+      "sum_def_score": 0.9381,
+      "sum_vaep_def_p90": 0.4154,
+      "avg_pass_comp": 85.45,
+      "avg_minutes": 814.7
+    },
+    {
+      "formation": "4-2-3-1",
+      "def_weight": 4.224,
+      "sum_vaep_p90": 3.839,
+      "sum_off_score": 4.6806,
+      "sum_xt_p90": 2.6393,
+      "sum_def_score": 0.9756,
+      "sum_vaep_def_p90": 0.4778,
+      "avg_pass_comp": 84.96,
+      "avg_minutes": 771.8
+    },
+    {
+      "formation": "4-2-3-1",
+      "def_weight": 4.5,
+      "sum_vaep_p90": 3.839,
+      "sum_off_score": 4.6806,
+      "sum_xt_p90": 2.6393,
+      "sum_def_score": 0.9756,
+      "sum_vaep_def_p90": 0.4778,
+      "avg_pass_comp": 84.96,
+      "avg_minutes": 771.8
+    }
+  ],
+  "milp_pool": [
+    {
+      "clean_name": "Lionel Messi",
+      "team": "Argentina",
+      "role_bucket": "CF",
+      "minutes": 731,
+      "vaep_p90": 1.0536,
+      "vaep_off_p90": 1.3192,
+      "vaep_def_p90": -0.2656,
+      "total_xt_p90": 0.389,
+      "pass_comp_pct": 82.4798
+    },
+    {
+      "clean_name": "Xherdan Shaqiri",
+      "team": "Switzerland",
+      "role_bucket": "AM/W",
+      "minutes": 298,
+      "vaep_p90": 0.8945,
+      "vaep_off_p90": 1.1135,
+      "vaep_def_p90": -0.219,
+      "total_xt_p90": 0.2418,
+      "pass_comp_pct": 65.4676
+    },
+    {
+      "clean_name": "Ritsu Doan",
+      "team": "Japan",
+      "role_bucket": "AM/W",
+      "minutes": 398,
+      "vaep_p90": 0.7679,
+      "vaep_off_p90": 0.7508,
+      "vaep_def_p90": 0.0171,
+      "total_xt_p90": 0.2336,
+      "pass_comp_pct": 65.9574
+    },
+    {
+      "clean_name": "Bruno Fernandes",
+      "team": "Portugal",
+      "role_bucket": "AM/W",
+      "minutes": 764,
+      "vaep_p90": 0.7011,
+      "vaep_off_p90": 0.7598,
+      "vaep_def_p90": -0.0587,
+      "total_xt_p90": 0.3791,
+      "pass_comp_pct": 77.2727
+    },
+    {
+      "clean_name": "Salem Al Dawsari",
+      "team": "Saudi Arabia",
+      "role_bucket": "AM/W",
+      "minutes": 297,
+      "vaep_p90": 0.6923,
+      "vaep_off_p90": 0.7071,
+      "vaep_def_p90": -0.0148,
+      "total_xt_p90": 0.3274,
+      "pass_comp_pct": 78.6325
+    },
+    {
+      "clean_name": "Wout Weghorst",
+      "team": "Netherlands",
+      "role_bucket": "CF",
+      "minutes": 409,
+      "vaep_p90": 0.669,
+      "vaep_off_p90": 0.8341,
+      "vaep_def_p90": -0.1651,
+      "total_xt_p90": -0.0054,
+      "pass_comp_pct": 70.4545
+    },
+    {
+      "clean_name": "Ferran Torres",
+      "team": "Spain",
+      "role_bucket": "AM/W",
+      "minutes": 375,
+      "vaep_p90": 0.656,
+      "vaep_off_p90": 0.6925,
+      "vaep_def_p90": -0.0365,
+      "total_xt_p90": 0.1372,
+      "pass_comp_pct": 73.2824
+    },
+    {
+      "clean_name": "Ivan Schranz",
+      "team": "Slovakia",
+      "role_bucket": "AM/W",
+      "minutes": 328,
+      "vaep_p90": 0.6301,
+      "vaep_off_p90": 0.6246,
+      "vaep_def_p90": 0.0055,
+      "total_xt_p90": 0.034,
+      "pass_comp_pct": 76.6667
+    },
+    {
+      "clean_name": "Kylian Mbapp\u00e9",
+      "team": "France",
+      "role_bucket": "AM/W",
+      "minutes": 1110,
+      "vaep_p90": 0.6184,
+      "vaep_off_p90": 0.6975,
+      "vaep_def_p90": -0.0791,
+      "total_xt_p90": 0.2859,
+      "pass_comp_pct": 81.5348
+    },
+    {
+      "clean_name": "Georges Mikautadze",
+      "team": "Georgia",
+      "role_bucket": "CF",
+      "minutes": 351,
+      "vaep_p90": 0.6145,
+      "vaep_off_p90": 0.6489,
+      "vaep_def_p90": -0.0344,
+      "total_xt_p90": 0.063,
+      "pass_comp_pct": 76.3889
+    },
+    {
+      "clean_name": "Cody Gakpo",
+      "team": "Netherlands",
+      "role_bucket": "AM/W",
+      "minutes": 996,
+      "vaep_p90": 0.5836,
+      "vaep_off_p90": 0.6093,
+      "vaep_def_p90": -0.0257,
+      "total_xt_p90": 0.2746,
+      "pass_comp_pct": 66.436
+    },
+    {
+      "clean_name": "Florian Wirtz",
+      "team": "Bayer Leverkusen",
+      "role_bucket": "AM/W",
+      "minutes": 2695,
+      "vaep_p90": 0.5481,
+      "vaep_off_p90": 0.5802,
+      "vaep_def_p90": -0.0321,
+      "total_xt_p90": 0.3384,
+      "pass_comp_pct": 84.335
+    },
+    {
+      "clean_name": "Lamine Yamal",
+      "team": "Spain",
+      "role_bucket": "AM/W",
+      "minutes": 505,
+      "vaep_p90": 0.54,
+      "vaep_off_p90": 0.5327,
+      "vaep_def_p90": 0.0073,
+      "total_xt_p90": 0.5486,
+      "pass_comp_pct": 78.9216
+    },
+    {
+      "clean_name": "Niclas F\u00fcllkrug",
+      "team": "Germany",
+      "role_bucket": "CF",
+      "minutes": 452,
+      "vaep_p90": 0.5319,
+      "vaep_off_p90": 0.5761,
+      "vaep_def_p90": -0.0442,
+      "total_xt_p90": -0.0167,
+      "pass_comp_pct": 70.7965
+    },
+    {
+      "clean_name": "Rafael Le\u00e3o",
+      "team": "Portugal",
+      "role_bucket": "AM/W",
+      "minutes": 400,
+      "vaep_p90": 0.5259,
+      "vaep_off_p90": 0.5431,
+      "vaep_def_p90": -0.0172,
+      "total_xt_p90": 0.3435,
+      "pass_comp_pct": 75.3165
+    },
+    {
+      "clean_name": "Juli\u00e1n \u00c1lvarez",
+      "team": "Argentina",
+      "role_bucket": "CF",
+      "minutes": 464,
+      "vaep_p90": 0.5218,
+      "vaep_off_p90": 0.5312,
+      "vaep_def_p90": -0.0094,
+      "total_xt_p90": 0.0368,
+      "pass_comp_pct": 75.0
+    },
+    {
+      "clean_name": "Luis Ch\u00e1vez",
+      "team": "Mexico",
+      "role_bucket": "CM",
+      "minutes": 290,
+      "vaep_p90": 0.5097,
+      "vaep_off_p90": 0.5484,
+      "vaep_def_p90": -0.0386,
+      "total_xt_p90": 0.2342,
+      "pass_comp_pct": 72.2222
+    },
+    {
+      "clean_name": "Richarlison",
+      "team": "Brazil",
+      "role_bucket": "CF",
+      "minutes": 323,
+      "vaep_p90": 0.5071,
+      "vaep_off_p90": 0.5336,
+      "vaep_def_p90": -0.0264,
+      "total_xt_p90": 0.0198,
+      "pass_comp_pct": 72.2222
+    },
+    {
+      "clean_name": "Neymar",
+      "team": "Brazil",
+      "role_bucket": "AM/W",
+      "minutes": 279,
+      "vaep_p90": 0.4998,
+      "vaep_off_p90": 0.5858,
+      "vaep_def_p90": -0.0859,
+      "total_xt_p90": 0.3817,
+      "pass_comp_pct": 78.8462
+    },
+    {
+      "clean_name": "Arda G\u00fcler",
+      "team": "Turkey",
+      "role_bucket": "CF",
+      "minutes": 346,
+      "vaep_p90": 0.4913,
+      "vaep_off_p90": 0.502,
+      "vaep_def_p90": -0.0107,
+      "total_xt_p90": 0.3339,
+      "pass_comp_pct": 84.5361
+    },
+    {
+      "clean_name": "R\u0103zvan Marin",
+      "team": "Romania",
+      "role_bucket": "CM",
+      "minutes": 364,
+      "vaep_p90": 0.4831,
+      "vaep_off_p90": 0.4797,
+      "vaep_def_p90": 0.0034,
+      "total_xt_p90": 0.0377,
+      "pass_comp_pct": 80.9091
+    },
+    {
+      "clean_name": "\u00c1ngel Di Mar\u00eda",
+      "team": "Argentina",
+      "role_bucket": "CM",
+      "minutes": 299,
+      "vaep_p90": 0.4813,
+      "vaep_off_p90": 0.5288,
+      "vaep_def_p90": -0.0475,
+      "total_xt_p90": 0.4289,
+      "pass_comp_pct": 76.8293
+    },
+    {
+      "clean_name": "Jordan Henderson",
+      "team": "England",
+      "role_bucket": "CM",
+      "minutes": 276,
+      "vaep_p90": 0.4672,
+      "vaep_off_p90": 0.4471,
+      "vaep_def_p90": 0.0201,
+      "total_xt_p90": 0.1237,
+      "pass_comp_pct": 84.9398
+    },
+    {
+      "clean_name": "\u00c1lex Grimaldo",
+      "team": "Bayer Leverkusen",
+      "role_bucket": "FB",
+      "minutes": 3002,
+      "vaep_p90": 0.4669,
+      "vaep_off_p90": 0.472,
+      "vaep_def_p90": -0.0052,
+      "total_xt_p90": 0.3614,
+      "pass_comp_pct": 82.7221
+    },
+    {
+      "clean_name": "Bukayo Saka",
+      "team": "England",
+      "role_bucket": "AM/W",
+      "minutes": 915,
+      "vaep_p90": 0.4549,
+      "vaep_off_p90": 0.5027,
+      "vaep_def_p90": -0.0479,
+      "total_xt_p90": 0.273,
+      "pass_comp_pct": 81.2169
+    },
+    {
+      "clean_name": "Vin\u00edcius Jr.",
+      "team": "Brazil",
+      "role_bucket": "CM",
+      "minutes": 294,
+      "vaep_p90": 0.4549,
+      "vaep_off_p90": 0.492,
+      "vaep_def_p90": -0.0371,
+      "total_xt_p90": 0.3081,
+      "pass_comp_pct": 76.9231
+    },
+    {
+      "clean_name": "Nathan Tella",
+      "team": "Bayer Leverkusen",
+      "role_bucket": "FB",
+      "minutes": 858,
+      "vaep_p90": 0.4517,
+      "vaep_off_p90": 0.458,
+      "vaep_def_p90": -0.0063,
+      "total_xt_p90": 0.239,
+      "pass_comp_pct": 81.2865
+    },
+    {
+      "clean_name": "Raphinha",
+      "team": "Brazil",
+      "role_bucket": "AM/W",
+      "minutes": 320,
+      "vaep_p90": 0.4419,
+      "vaep_off_p90": 0.4423,
+      "vaep_def_p90": -0.0004,
+      "total_xt_p90": 0.6027,
+      "pass_comp_pct": 76.6667
+    },
+    {
+      "clean_name": "Romano Schmid",
+      "team": "Austria",
+      "role_bucket": "CM",
+      "minutes": 322,
+      "vaep_p90": 0.4382,
+      "vaep_off_p90": 0.4181,
+      "vaep_def_p90": 0.0201,
+      "total_xt_p90": 0.2447,
+      "pass_comp_pct": 74.5763
+    },
+    {
+      "clean_name": "Victor Boniface",
+      "team": "Bayer Leverkusen",
+      "role_bucket": "CF",
+      "minutes": 1560,
+      "vaep_p90": 0.4236,
+      "vaep_off_p90": 0.4915,
+      "vaep_def_p90": -0.0679,
+      "total_xt_p90": 0.1622,
+      "pass_comp_pct": 73.913
+    },
+    {
+      "clean_name": "Erik Jan\u017ea",
+      "team": "Slovenia",
+      "role_bucket": "FB",
+      "minutes": 270,
+      "vaep_p90": 0.4154,
+      "vaep_off_p90": 0.4511,
+      "vaep_def_p90": -0.0358,
+      "total_xt_p90": 0.2127,
+      "pass_comp_pct": 67.2414
+    },
+    {
+      "clean_name": "Samet Akaydin",
+      "team": "Turkey",
+      "role_bucket": "CB",
+      "minutes": 342,
+      "vaep_p90": 0.4094,
+      "vaep_off_p90": 0.3358,
+      "vaep_def_p90": 0.0736,
+      "total_xt_p90": 0.1002,
+      "pass_comp_pct": 89.8551
+    },
+    {
+      "clean_name": "Rapha\u00ebl Guerreiro",
+      "team": "Portugal",
+      "role_bucket": "FB",
+      "minutes": 313,
+      "vaep_p90": 0.4019,
+      "vaep_off_p90": 0.4037,
+      "vaep_def_p90": -0.0018,
+      "total_xt_p90": 0.2573,
+      "pass_comp_pct": 86.0
+    },
+    {
+      "clean_name": "Vladim\u00edr Coufal",
+      "team": "Czech Republic",
+      "role_bucket": "FB",
+      "minutes": 285,
+      "vaep_p90": 0.399,
+      "vaep_off_p90": 0.296,
+      "vaep_def_p90": 0.103,
+      "total_xt_p90": 0.5719,
+      "pass_comp_pct": 70.6667
+    },
+    {
+      "clean_name": "Khvicha Kvaratskhelia",
+      "team": "Georgia",
+      "role_bucket": "CF",
+      "minutes": 348,
+      "vaep_p90": 0.3949,
+      "vaep_off_p90": 0.4169,
+      "vaep_def_p90": -0.022,
+      "total_xt_p90": 0.2467,
+      "pass_comp_pct": 79.7753
+    },
+    {
+      "clean_name": "Nico Williams",
+      "team": "Spain",
+      "role_bucket": "AM/W",
+      "minutes": 647,
+      "vaep_p90": 0.3899,
+      "vaep_off_p90": 0.42,
+      "vaep_def_p90": -0.0302,
+      "total_xt_p90": 0.3302,
+      "pass_comp_pct": 81.8505
+    },
+    {
+      "clean_name": "Tom\u00e1\u0161 Sou\u010dek",
+      "team": "Czech Republic",
+      "role_bucket": "CM",
+      "minutes": 285,
+      "vaep_p90": 0.3849,
+      "vaep_off_p90": 0.3753,
+      "vaep_def_p90": 0.0096,
+      "total_xt_p90": 0.0345,
+      "pass_comp_pct": 80.6818
+    },
+    {
+      "clean_name": "Du\u0161an Tadi\u0107",
+      "team": "Serbia",
+      "role_bucket": "AM/W",
+      "minutes": 430,
+      "vaep_p90": 0.3808,
+      "vaep_off_p90": 0.3589,
+      "vaep_def_p90": 0.0219,
+      "total_xt_p90": 0.4177,
+      "pass_comp_pct": 72.1698
+    },
+    {
+      "clean_name": "Mehdi Taremi",
+      "team": "Iran",
+      "role_bucket": "AM/W",
+      "minutes": 304,
+      "vaep_p90": 0.3785,
+      "vaep_off_p90": 0.4224,
+      "vaep_def_p90": -0.0439,
+      "total_xt_p90": 0.0479,
+      "pass_comp_pct": 74.3902
+    },
+    {
+      "clean_name": "Xavi Simons",
+      "team": "Netherlands",
+      "role_bucket": "AM/W",
+      "minutes": 609,
+      "vaep_p90": 0.3652,
+      "vaep_off_p90": 0.3612,
+      "vaep_def_p90": 0.0041,
+      "total_xt_p90": 0.2063,
+      "pass_comp_pct": 82.9268
+    },
+    {
+      "clean_name": "Lovro Majer",
+      "team": "Croatia",
+      "role_bucket": "AM/W",
+      "minutes": 387,
+      "vaep_p90": 0.3645,
+      "vaep_off_p90": 0.4986,
+      "vaep_def_p90": -0.1341,
+      "total_xt_p90": 0.136,
+      "pass_comp_pct": 83.6134
+    },
+    {
+      "clean_name": "Christian Pulisic",
+      "team": "United States",
+      "role_bucket": "AM/W",
+      "minutes": 340,
+      "vaep_p90": 0.3578,
+      "vaep_off_p90": 0.4071,
+      "vaep_def_p90": -0.0494,
+      "total_xt_p90": 0.2039,
+      "pass_comp_pct": 60.4317
+    },
+    {
+      "clean_name": "Young-Gwon Kim",
+      "team": "South Korea",
+      "role_bucket": "CB",
+      "minutes": 366,
+      "vaep_p90": 0.356,
+      "vaep_off_p90": 0.3922,
+      "vaep_def_p90": -0.0362,
+      "total_xt_p90": 0.096,
+      "pass_comp_pct": 85.7143
+    },
+    {
+      "clean_name": "Kai Havertz",
+      "team": "Germany",
+      "role_bucket": "CF",
+      "minutes": 508,
+      "vaep_p90": 0.3518,
+      "vaep_off_p90": 0.4145,
+      "vaep_def_p90": -0.0627,
+      "total_xt_p90": 0.1484,
+      "pass_comp_pct": 82.8767
+    },
+    {
+      "clean_name": "Toni Kroos",
+      "team": "Germany",
+      "role_bucket": "CM",
+      "minutes": 487,
+      "vaep_p90": 0.3516,
+      "vaep_off_p90": 0.3655,
+      "vaep_def_p90": -0.0139,
+      "total_xt_p90": 0.5103,
+      "pass_comp_pct": 89.7248
+    },
+    {
+      "clean_name": "Dani Olmo",
+      "team": "Spain",
+      "role_bucket": "AM/W",
+      "minutes": 988,
+      "vaep_p90": 0.3455,
+      "vaep_off_p90": 0.3472,
+      "vaep_def_p90": -0.0017,
+      "total_xt_p90": 0.1546,
+      "pass_comp_pct": 80.6236
+    },
+    {
+      "clean_name": "Randal Kolo Muani",
+      "team": "France",
+      "role_bucket": "AM/W",
+      "minutes": 409,
+      "vaep_p90": 0.3396,
+      "vaep_off_p90": 0.5196,
+      "vaep_def_p90": -0.18,
+      "total_xt_p90": 0.0501,
+      "pass_comp_pct": 71.4286
+    },
+    {
+      "clean_name": "Isma\u00efla Sarr",
+      "team": "Senegal",
+      "role_bucket": "AM/W",
+      "minutes": 357,
+      "vaep_p90": 0.338,
+      "vaep_off_p90": 0.3217,
+      "vaep_def_p90": 0.0162,
+      "total_xt_p90": 0.2414,
+      "pass_comp_pct": 70.3704
+    },
+    {
+      "clean_name": "Nico Schlotterbeck",
+      "team": "Germany",
+      "role_bucket": "CB",
+      "minutes": 384,
+      "vaep_p90": 0.338,
+      "vaep_off_p90": 0.2721,
+      "vaep_def_p90": 0.066,
+      "total_xt_p90": 0.1677,
+      "pass_comp_pct": 89.2638
+    },
+    {
+      "clean_name": "Exequiel Palacios",
+      "team": "Bayer Leverkusen",
+      "role_bucket": "CM",
+      "minutes": 1929,
+      "vaep_p90": 0.3376,
+      "vaep_off_p90": 0.2931,
+      "vaep_def_p90": 0.0445,
+      "total_xt_p90": 0.1734,
+      "pass_comp_pct": 92.2439
+    },
+    {
+      "clean_name": "Piotr Zieli\u0144ski",
+      "team": "Poland",
+      "role_bucket": "CM",
+      "minutes": 582,
+      "vaep_p90": 0.3335,
+      "vaep_off_p90": 0.2988,
+      "vaep_def_p90": 0.0347,
+      "total_xt_p90": 0.3286,
+      "pass_comp_pct": 82.1192
+    },
+    {
+      "clean_name": "Dominik Szoboszlai",
+      "team": "Hungary",
+      "role_bucket": "AM/W",
+      "minutes": 290,
+      "vaep_p90": 0.3306,
+      "vaep_off_p90": 0.3859,
+      "vaep_def_p90": -0.0554,
+      "total_xt_p90": 0.2573,
+      "pass_comp_pct": 73.7179
+    },
+    {
+      "clean_name": "Fabi\u00e1n Ruiz",
+      "team": "Spain",
+      "role_bucket": "CM",
+      "minutes": 552,
+      "vaep_p90": 0.3232,
+      "vaep_off_p90": 0.2956,
+      "vaep_def_p90": 0.0277,
+      "total_xt_p90": 0.1659,
+      "pass_comp_pct": 88.7872
+    },
+    {
+      "clean_name": "Enzo Fernandez",
+      "team": "Argentina",
+      "role_bucket": "CM",
+      "minutes": 601,
+      "vaep_p90": 0.3229,
+      "vaep_off_p90": 0.3581,
+      "vaep_def_p90": -0.0351,
+      "total_xt_p90": 0.1129,
+      "pass_comp_pct": 88.5106
+    },
+    {
+      "clean_name": "Robert Andrich",
+      "team": "Bayer Leverkusen",
+      "role_bucket": "CM",
+      "minutes": 2092,
+      "vaep_p90": 0.3223,
+      "vaep_off_p90": 0.2915,
+      "vaep_def_p90": 0.0308,
+      "total_xt_p90": 0.1311,
+      "pass_comp_pct": 90.3746
+    },
+    {
+      "clean_name": "Christian Eriksen",
+      "team": "Denmark",
+      "role_bucket": "AM/W",
+      "minutes": 644,
+      "vaep_p90": 0.3184,
+      "vaep_off_p90": 0.3242,
+      "vaep_def_p90": -0.0058,
+      "total_xt_p90": 0.4119,
+      "pass_comp_pct": 79.4248
+    },
+    {
+      "clean_name": "Casemiro",
+      "team": "Brazil",
+      "role_bucket": "CM",
+      "minutes": 410,
+      "vaep_p90": 0.3177,
+      "vaep_off_p90": 0.3944,
+      "vaep_def_p90": -0.0767,
+      "total_xt_p90": 0.0875,
+      "pass_comp_pct": 84.1085
+    },
+    {
+      "clean_name": "\u0130lkay G\u00fcndo\u011fan",
+      "team": "Germany",
+      "role_bucket": "AM/W",
+      "minutes": 565,
+      "vaep_p90": 0.3175,
+      "vaep_off_p90": 0.3168,
+      "vaep_def_p90": 0.0007,
+      "total_xt_p90": 0.1177,
+      "pass_comp_pct": 88.5196
+    },
+    {
+      "clean_name": "Robert Lewandowski",
+      "team": "Poland",
+      "role_bucket": "CF",
+      "minutes": 516,
+      "vaep_p90": 0.317,
+      "vaep_off_p90": 0.3559,
+      "vaep_def_p90": -0.0389,
+      "total_xt_p90": 0.105,
+      "pass_comp_pct": 74.359
+    },
+    {
+      "clean_name": "Olivier Giroud",
+      "team": "France",
+      "role_bucket": "CF",
+      "minutes": 494,
+      "vaep_p90": 0.3088,
+      "vaep_off_p90": 0.34,
+      "vaep_def_p90": -0.0312,
+      "total_xt_p90": 0.0206,
+      "pass_comp_pct": 65.9091
+    },
+    {
+      "clean_name": "Kevin De Bruyne",
+      "team": "Belgium",
+      "role_bucket": "AM/W",
+      "minutes": 660,
+      "vaep_p90": 0.3081,
+      "vaep_off_p90": 0.3348,
+      "vaep_def_p90": -0.0267,
+      "total_xt_p90": 0.3907,
+      "pass_comp_pct": 73.6413
+    },
+    {
+      "clean_name": "Hakim Ziyech",
+      "team": "Morocco",
+      "role_bucket": "AM/W",
+      "minutes": 660,
+      "vaep_p90": 0.3063,
+      "vaep_off_p90": 0.3953,
+      "vaep_def_p90": -0.0889,
+      "total_xt_p90": 0.1679,
+      "pass_comp_pct": 70.0
+    },
+    {
+      "clean_name": "C\u00e9sar Castro",
+      "team": "Mexico",
+      "role_bucket": "CB",
+      "minutes": 281,
+      "vaep_p90": 0.3044,
+      "vaep_off_p90": 0.2629,
+      "vaep_def_p90": 0.0415,
+      "total_xt_p90": 0.0825,
+      "pass_comp_pct": 84.8958
+    },
+    {
+      "clean_name": "Hakan \u00c7alhano\u011flu",
+      "team": "Turkey",
+      "role_bucket": "CM",
+      "minutes": 364,
+      "vaep_p90": 0.2982,
+      "vaep_off_p90": 0.2869,
+      "vaep_def_p90": 0.0114,
+      "total_xt_p90": 0.1064,
+      "pass_comp_pct": 88.7597
+    },
+    {
+      "clean_name": "Breel Embolo",
+      "team": "Switzerland",
+      "role_bucket": "CF",
+      "minutes": 618,
+      "vaep_p90": 0.2977,
+      "vaep_off_p90": 0.2833,
+      "vaep_def_p90": 0.0144,
+      "total_xt_p90": 0.0606,
+      "pass_comp_pct": 79.8246
+    },
+    {
+      "clean_name": "Mert M\u00fcld\u00fcr",
+      "team": "Turkey",
+      "role_bucket": "FB",
+      "minutes": 351,
+      "vaep_p90": 0.2976,
+      "vaep_off_p90": 0.2584,
+      "vaep_def_p90": 0.0391,
+      "total_xt_p90": 0.0985,
+      "pass_comp_pct": 80.117
+    },
+    {
+      "clean_name": "Jude Bellingham",
+      "team": "England",
+      "role_bucket": "AM/W",
+      "minutes": 1099,
+      "vaep_p90": 0.2961,
+      "vaep_off_p90": 0.3194,
+      "vaep_def_p90": -0.0233,
+      "total_xt_p90": 0.0679,
+      "pass_comp_pct": 86.1111
+    },
+    {
+      "clean_name": "Rodri",
+      "team": "Spain",
+      "role_bucket": "CB",
+      "minutes": 951,
+      "vaep_p90": 0.2922,
+      "vaep_off_p90": 0.2298,
+      "vaep_def_p90": 0.0624,
+      "total_xt_p90": 0.1311,
+      "pass_comp_pct": 94.6188
+    },
+    {
+      "clean_name": "Nicol\u00f2 Barella",
+      "team": "Italy",
+      "role_bucket": "CM",
+      "minutes": 340,
+      "vaep_p90": 0.2904,
+      "vaep_off_p90": 0.2994,
+      "vaep_def_p90": -0.009,
+      "total_xt_p90": 0.0612,
+      "pass_comp_pct": 91.0112
+    },
+    {
+      "clean_name": "Ondrej Duda",
+      "team": "Slovakia",
+      "role_bucket": "CM",
+      "minutes": 322,
+      "vaep_p90": 0.2889,
+      "vaep_off_p90": 0.2745,
+      "vaep_def_p90": 0.0144,
+      "total_xt_p90": 0.0462,
+      "pass_comp_pct": 78.2857
+    },
+    {
+      "clean_name": "Jeremie Frimpong",
+      "team": "Bayer Leverkusen",
+      "role_bucket": "FB",
+      "minutes": 2322,
+      "vaep_p90": 0.2871,
+      "vaep_off_p90": 0.2853,
+      "vaep_def_p90": 0.0018,
+      "total_xt_p90": 0.321,
+      "pass_comp_pct": 79.2293
+    },
+    {
+      "clean_name": "Marcos Corr\u00eaa",
+      "team": "Brazil",
+      "role_bucket": "CB",
+      "minutes": 455,
+      "vaep_p90": 0.2797,
+      "vaep_off_p90": 0.3653,
+      "vaep_def_p90": -0.0857,
+      "total_xt_p90": 0.1604,
+      "pass_comp_pct": 96.1003
+    },
+    {
+      "clean_name": "Kalidou Koulibaly",
+      "team": "Senegal",
+      "role_bucket": "CB",
+      "minutes": 384,
+      "vaep_p90": 0.2759,
+      "vaep_off_p90": 0.259,
+      "vaep_def_p90": 0.017,
+      "total_xt_p90": 0.0747,
+      "pass_comp_pct": 77.551
+    },
+    {
+      "clean_name": "Mohamed Salisu",
+      "team": "Ghana",
+      "role_bucket": "CB",
+      "minutes": 299,
+      "vaep_p90": 0.2758,
+      "vaep_off_p90": 0.3057,
+      "vaep_def_p90": -0.0299,
+      "total_xt_p90": 0.0802,
+      "pass_comp_pct": 71.1409
+    },
+    {
+      "clean_name": "Jamal Musiala",
+      "team": "Germany",
+      "role_bucket": "AM/W",
+      "minutes": 805,
+      "vaep_p90": 0.2751,
+      "vaep_off_p90": 0.2921,
+      "vaep_def_p90": -0.017,
+      "total_xt_p90": 0.318,
+      "pass_comp_pct": 85.044
+    },
+    {
+      "clean_name": "Scott McTominay",
+      "team": "Scotland",
+      "role_bucket": "AM/W",
+      "minutes": 287,
+      "vaep_p90": 0.274,
+      "vaep_off_p90": 0.3101,
+      "vaep_def_p90": -0.0361,
+      "total_xt_p90": 0.0502,
+      "pass_comp_pct": 70.0
+    },
+    {
+      "clean_name": "Joshua Kimmich",
+      "team": "Germany",
+      "role_bucket": "FB",
+      "minutes": 887,
+      "vaep_p90": 0.2739,
+      "vaep_off_p90": 0.2727,
+      "vaep_def_p90": 0.0012,
+      "total_xt_p90": 0.3489,
+      "pass_comp_pct": 87.1375
+    },
+    {
+      "clean_name": "Amine Adli",
+      "team": "Bayer Leverkusen",
+      "role_bucket": "AM/W",
+      "minutes": 948,
+      "vaep_p90": 0.2718,
+      "vaep_off_p90": 0.3028,
+      "vaep_def_p90": -0.031,
+      "total_xt_p90": 0.2347,
+      "pass_comp_pct": 80.4301
+    },
+    {
+      "clean_name": "Mois\u00e9s Caicedo",
+      "team": "Ecuador",
+      "role_bucket": "CM",
+      "minutes": 273,
+      "vaep_p90": 0.2712,
+      "vaep_off_p90": 0.2826,
+      "vaep_def_p90": -0.0114,
+      "total_xt_p90": 0.0112,
+      "pass_comp_pct": 83.1169
+    },
+    {
+      "clean_name": "Nicolae Stanciu",
+      "team": "Romania",
+      "role_bucket": "CM",
+      "minutes": 353,
+      "vaep_p90": 0.2634,
+      "vaep_off_p90": 0.2738,
+      "vaep_def_p90": -0.0104,
+      "total_xt_p90": 0.1514,
+      "pass_comp_pct": 73.913
+    },
+    {
+      "clean_name": "Alphonso Davies",
+      "team": "Canada",
+      "role_bucket": "AM/W",
+      "minutes": 381,
+      "vaep_p90": 0.2611,
+      "vaep_off_p90": 0.2643,
+      "vaep_def_p90": -0.0032,
+      "total_xt_p90": 0.1842,
+      "pass_comp_pct": 79.5455
+    },
+    {
+      "clean_name": "Luka Modri\u0107",
+      "team": "Croatia",
+      "role_bucket": "CM",
+      "minutes": 909,
+      "vaep_p90": 0.2569,
+      "vaep_off_p90": 0.3469,
+      "vaep_def_p90": -0.09,
+      "total_xt_p90": 0.2704,
+      "pass_comp_pct": 84.6253
+    },
+    {
+      "clean_name": "Frenkie de Jong",
+      "team": "Netherlands",
+      "role_bucket": "CM",
+      "minutes": 492,
+      "vaep_p90": 0.2534,
+      "vaep_off_p90": 0.225,
+      "vaep_def_p90": 0.0284,
+      "total_xt_p90": 0.0721,
+      "pass_comp_pct": 89.8352
+    },
+    {
+      "clean_name": "Yeltsin Tejeda",
+      "team": "Costa Rica",
+      "role_bucket": "CM",
+      "minutes": 281,
+      "vaep_p90": 0.2521,
+      "vaep_off_p90": 0.2739,
+      "vaep_def_p90": -0.0218,
+      "total_xt_p90": 0.0593,
+      "pass_comp_pct": 80.6122
+    },
+    {
+      "clean_name": "Jonathan Tah",
+      "team": "Bayer Leverkusen",
+      "role_bucket": "CB",
+      "minutes": 3053,
+      "vaep_p90": 0.2498,
+      "vaep_off_p90": 0.2245,
+      "vaep_def_p90": 0.0253,
+      "total_xt_p90": 0.1224,
+      "pass_comp_pct": 94.9264
+    },
+    {
+      "clean_name": "Ousmane Demb\u00e9l\u00e9",
+      "team": "France",
+      "role_bucket": "AM/W",
+      "minutes": 784,
+      "vaep_p90": 0.2484,
+      "vaep_off_p90": 0.3317,
+      "vaep_def_p90": -0.0833,
+      "total_xt_p90": 0.4425,
+      "pass_comp_pct": 73.5135
+    },
+    {
+      "clean_name": "Michel Aebischer",
+      "team": "Switzerland",
+      "role_bucket": "FB",
+      "minutes": 508,
+      "vaep_p90": 0.2468,
+      "vaep_off_p90": 0.2429,
+      "vaep_def_p90": 0.0039,
+      "total_xt_p90": 0.0841,
+      "pass_comp_pct": 88.8889
+    },
+    {
+      "clean_name": "Aymeric Laporte",
+      "team": "Spain",
+      "role_bucket": "CB",
+      "minutes": 866,
+      "vaep_p90": 0.2412,
+      "vaep_off_p90": 0.2185,
+      "vaep_def_p90": 0.0227,
+      "total_xt_p90": 0.2172,
+      "pass_comp_pct": 93.6819
+    },
+    {
+      "clean_name": "Josip Stani\u0161i\u0107",
+      "team": "Bayer Leverkusen",
+      "role_bucket": "CB",
+      "minutes": 1616,
+      "vaep_p90": 0.2399,
+      "vaep_off_p90": 0.2133,
+      "vaep_def_p90": 0.0266,
+      "total_xt_p90": 0.1433,
+      "pass_comp_pct": 88.3665
+    },
+    {
+      "clean_name": "Stefan de Vrij",
+      "team": "Netherlands",
+      "role_bucket": "CB",
+      "minutes": 563,
+      "vaep_p90": 0.2385,
+      "vaep_off_p90": 0.2382,
+      "vaep_def_p90": 0.0003,
+      "total_xt_p90": 0.1002,
+      "pass_comp_pct": 92.3077
+    },
+    {
+      "clean_name": "Harry Kane",
+      "team": "England",
+      "role_bucket": "CF",
+      "minutes": 1184,
+      "vaep_p90": 0.2362,
+      "vaep_off_p90": 0.2603,
+      "vaep_def_p90": -0.0241,
+      "total_xt_p90": 0.0449,
+      "pass_comp_pct": 64.3478
+    },
+    {
+      "clean_name": "Petar Stojanovi\u0107",
+      "team": "Slovenia",
+      "role_bucket": "CM",
+      "minutes": 313,
+      "vaep_p90": 0.2307,
+      "vaep_off_p90": 0.164,
+      "vaep_def_p90": 0.0668,
+      "total_xt_p90": 0.1018,
+      "pass_comp_pct": 71.8182
+    },
+    {
+      "clean_name": "Bernardo Silva",
+      "team": "Portugal",
+      "role_bucket": "CM",
+      "minutes": 810,
+      "vaep_p90": 0.2298,
+      "vaep_off_p90": 0.3494,
+      "vaep_def_p90": -0.1196,
+      "total_xt_p90": 0.0551,
+      "pass_comp_pct": 89.2473
+    },
+    {
+      "clean_name": "Ruben Vargas",
+      "team": "Switzerland",
+      "role_bucket": "AM/W",
+      "minutes": 634,
+      "vaep_p90": 0.2261,
+      "vaep_off_p90": 0.2289,
+      "vaep_def_p90": -0.0028,
+      "total_xt_p90": 0.1843,
+      "pass_comp_pct": 72.1774
+    },
+    {
+      "clean_name": "Marcel Sabitzer",
+      "team": "Austria",
+      "role_bucket": "AM/W",
+      "minutes": 567,
+      "vaep_p90": 0.225,
+      "vaep_off_p90": 0.2545,
+      "vaep_def_p90": -0.0295,
+      "total_xt_p90": 0.1785,
+      "pass_comp_pct": 67.9825
+    },
+    {
+      "clean_name": "Ko Itakura",
+      "team": "Japan",
+      "role_bucket": "CB",
+      "minutes": 367,
+      "vaep_p90": 0.2247,
+      "vaep_off_p90": 0.1309,
+      "vaep_def_p90": 0.0938,
+      "total_xt_p90": 0.05,
+      "pass_comp_pct": 90.8497
+    },
+    {
+      "clean_name": "J\u00e9r\u00e9my Doku",
+      "team": "Belgium",
+      "role_bucket": "AM/W",
+      "minutes": 336,
+      "vaep_p90": 0.2243,
+      "vaep_off_p90": 0.3513,
+      "vaep_def_p90": -0.127,
+      "total_xt_p90": 0.4613,
+      "pass_comp_pct": 77.8626
+    },
+    {
+      "clean_name": "Pablo Gavira",
+      "team": "Spain",
+      "role_bucket": "CM",
+      "minutes": 288,
+      "vaep_p90": 0.2236,
+      "vaep_off_p90": 0.2028,
+      "vaep_def_p90": 0.0208,
+      "total_xt_p90": 0.0866,
+      "pass_comp_pct": 88.2353
+    },
+    {
+      "clean_name": "Youssouf Sabaly",
+      "team": "Senegal",
+      "role_bucket": "FB",
+      "minutes": 384,
+      "vaep_p90": 0.2224,
+      "vaep_off_p90": 0.1839,
+      "vaep_def_p90": 0.0385,
+      "total_xt_p90": 0.2405,
+      "pass_comp_pct": 86.4865
+    },
+    {
+      "clean_name": "Toby Alderweireld",
+      "team": "Belgium",
+      "role_bucket": "CB",
+      "minutes": 283,
+      "vaep_p90": 0.218,
+      "vaep_off_p90": 0.1998,
+      "vaep_def_p90": 0.0182,
+      "total_xt_p90": 0.1271,
+      "pass_comp_pct": 91.3858
+    },
+    {
+      "clean_name": "Andreas Christensen",
+      "team": "Denmark",
+      "role_bucket": "CB",
+      "minutes": 642,
+      "vaep_p90": 0.2179,
+      "vaep_off_p90": 0.1878,
+      "vaep_def_p90": 0.03,
+      "total_xt_p90": 0.079,
+      "pass_comp_pct": 94.4215
+    },
+    {
+      "clean_name": "Remo Freuler",
+      "team": "Switzerland",
+      "role_bucket": "CM",
+      "minutes": 787,
+      "vaep_p90": 0.2155,
+      "vaep_off_p90": 0.2052,
+      "vaep_def_p90": 0.0104,
+      "total_xt_p90": 0.0543,
+      "pass_comp_pct": 86.9452
+    },
+    {
+      "clean_name": "Leroy San\u00e9",
+      "team": "Germany",
+      "role_bucket": "AM/W",
+      "minutes": 528,
+      "vaep_p90": 0.2136,
+      "vaep_off_p90": 0.226,
+      "vaep_def_p90": -0.0124,
+      "total_xt_p90": 0.3117,
+      "pass_comp_pct": 80.9524
+    },
+    {
+      "clean_name": "Granit Xhaka",
+      "team": "Bayer Leverkusen",
+      "role_bucket": "CM",
+      "minutes": 3783,
+      "vaep_p90": 0.2136,
+      "vaep_off_p90": 0.1926,
+      "vaep_def_p90": 0.021,
+      "total_xt_p90": 0.1515,
+      "pass_comp_pct": 91.9392
+    },
+    {
+      "clean_name": "Min Kim",
+      "team": "South Korea",
+      "role_bucket": "CB",
+      "minutes": 473,
+      "vaep_p90": 0.2125,
+      "vaep_off_p90": 0.1827,
+      "vaep_def_p90": 0.0298,
+      "total_xt_p90": 0.1247,
+      "pass_comp_pct": 90.411
+    },
+    {
+      "clean_name": "Alessandro Bastoni",
+      "team": "Italy",
+      "role_bucket": "CB",
+      "minutes": 380,
+      "vaep_p90": 0.2121,
+      "vaep_off_p90": 0.2032,
+      "vaep_def_p90": 0.0089,
+      "total_xt_p90": 0.1291,
+      "pass_comp_pct": 92.2388
+    },
+    {
+      "clean_name": "Antoine Griezmann",
+      "team": "France",
+      "role_bucket": "AM/W",
+      "minutes": 981,
+      "vaep_p90": 0.206,
+      "vaep_off_p90": 0.2035,
+      "vaep_def_p90": 0.0026,
+      "total_xt_p90": 0.328,
+      "pass_comp_pct": 78.2692
+    },
+    {
+      "clean_name": "Odilon Kossonou",
+      "team": "Bayer Leverkusen",
+      "role_bucket": "CB",
+      "minutes": 1876,
+      "vaep_p90": 0.206,
+      "vaep_off_p90": 0.1787,
+      "vaep_def_p90": 0.0273,
+      "total_xt_p90": 0.1645,
+      "pass_comp_pct": 90.5767
+    },
+    {
+      "clean_name": "Kl\u00e9per Ferreira",
+      "team": "Portugal",
+      "role_bucket": "CB",
+      "minutes": 786,
+      "vaep_p90": 0.2035,
+      "vaep_off_p90": 0.2043,
+      "vaep_def_p90": -0.0008,
+      "total_xt_p90": 0.1192,
+      "pass_comp_pct": 90.1146
+    },
+    {
+      "clean_name": "\u00c1lvaro Morata",
+      "team": "Spain",
+      "role_bucket": "CF",
+      "minutes": 621,
+      "vaep_p90": 0.2017,
+      "vaep_off_p90": 0.2238,
+      "vaep_def_p90": -0.0221,
+      "total_xt_p90": 0.0094,
+      "pass_comp_pct": 69.7368
+    },
+    {
+      "clean_name": "Lucas Paquet\u00e1",
+      "team": "Brazil",
+      "role_bucket": "CM",
+      "minutes": 311,
+      "vaep_p90": 0.2009,
+      "vaep_off_p90": 0.1959,
+      "vaep_def_p90": 0.005,
+      "total_xt_p90": 0.0721,
+      "pass_comp_pct": 85.1485
+    },
+    {
+      "clean_name": "David Raum",
+      "team": "Germany",
+      "role_bucket": "FB",
+      "minutes": 601,
+      "vaep_p90": 0.1968,
+      "vaep_off_p90": 0.2315,
+      "vaep_def_p90": -0.0348,
+      "total_xt_p90": 0.3429,
+      "pass_comp_pct": 76.1574
+    },
+    {
+      "clean_name": "Sergino Dest",
+      "team": "United States",
+      "role_bucket": "FB",
+      "minutes": 298,
+      "vaep_p90": 0.1965,
+      "vaep_off_p90": 0.175,
+      "vaep_def_p90": 0.0215,
+      "total_xt_p90": 0.3566,
+      "pass_comp_pct": 86.5672
+    },
+    {
+      "clean_name": "Aur\u00e9lien Tchouam\u00e9ni",
+      "team": "France",
+      "role_bucket": "CM",
+      "minutes": 1137,
+      "vaep_p90": 0.194,
+      "vaep_off_p90": 0.2164,
+      "vaep_def_p90": -0.0225,
+      "total_xt_p90": 0.1387,
+      "pass_comp_pct": 92.2444
+    },
+    {
+      "clean_name": "Andrija \u017divkovi\u0107",
+      "team": "Serbia",
+      "role_bucket": "FB",
+      "minutes": 452,
+      "vaep_p90": 0.1934,
+      "vaep_off_p90": 0.2,
+      "vaep_def_p90": -0.0066,
+      "total_xt_p90": 0.3319,
+      "pass_comp_pct": 78.1893
+    },
+    {
+      "clean_name": "Alistair Johnston",
+      "team": "Canada",
+      "role_bucket": "FB",
+      "minutes": 283,
+      "vaep_p90": 0.1934,
+      "vaep_off_p90": 0.1889,
+      "vaep_def_p90": 0.0045,
+      "total_xt_p90": 0.2196,
+      "pass_comp_pct": 83.4225
+    },
+    {
+      "clean_name": "Gue-Sung Cho",
+      "team": "South Korea",
+      "role_bucket": "CF",
+      "minutes": 289,
+      "vaep_p90": 0.1898,
+      "vaep_off_p90": 0.2149,
+      "vaep_def_p90": -0.0252,
+      "total_xt_p90": -0.0112,
+      "pass_comp_pct": 65.0
+    },
+    {
+      "clean_name": "Boualem Khoukhi",
+      "team": "Qatar",
+      "role_bucket": "CB",
+      "minutes": 286,
+      "vaep_p90": 0.1818,
+      "vaep_off_p90": 0.1969,
+      "vaep_def_p90": -0.0151,
+      "total_xt_p90": 0.1313,
+      "pass_comp_pct": 86.0825
+    },
+    {
+      "clean_name": "Edmond Tapsoba",
+      "team": "Bayer Leverkusen",
+      "role_bucket": "CB",
+      "minutes": 2168,
+      "vaep_p90": 0.1817,
+      "vaep_off_p90": 0.1754,
+      "vaep_def_p90": 0.0063,
+      "total_xt_p90": 0.2194,
+      "pass_comp_pct": 91.6238
+    },
+    {
+      "clean_name": "Federico Valverde",
+      "team": "Uruguay",
+      "role_bucket": "CM",
+      "minutes": 296,
+      "vaep_p90": 0.1808,
+      "vaep_off_p90": 0.1423,
+      "vaep_def_p90": 0.0385,
+      "total_xt_p90": 0.2317,
+      "pass_comp_pct": 81.7204
+    },
+    {
+      "clean_name": "Kamal Miller",
+      "team": "Canada",
+      "role_bucket": "CB",
+      "minutes": 283,
+      "vaep_p90": 0.1799,
+      "vaep_off_p90": 0.1499,
+      "vaep_def_p90": 0.03,
+      "total_xt_p90": 0.1471,
+      "pass_comp_pct": 92.4623
+    },
+    {
+      "clean_name": "Timi El\u0161nik",
+      "team": "Slovenia",
+      "role_bucket": "CM",
+      "minutes": 359,
+      "vaep_p90": 0.1796,
+      "vaep_off_p90": 0.1383,
+      "vaep_def_p90": 0.0414,
+      "total_xt_p90": 0.1312,
+      "pass_comp_pct": 75.2137
+    },
+    {
+      "clean_name": "Tijjani Reijnders",
+      "team": "Netherlands",
+      "role_bucket": "CM",
+      "minutes": 511,
+      "vaep_p90": 0.1795,
+      "vaep_off_p90": 0.1065,
+      "vaep_def_p90": 0.0729,
+      "total_xt_p90": 0.1269,
+      "pass_comp_pct": 92.2222
+    },
+    {
+      "clean_name": "Jo\u00e3o Sequeira",
+      "team": "Portugal",
+      "role_bucket": "AM/W",
+      "minutes": 448,
+      "vaep_p90": 0.1777,
+      "vaep_off_p90": 0.3047,
+      "vaep_def_p90": -0.1271,
+      "total_xt_p90": 0.1794,
+      "pass_comp_pct": 80.8081
+    },
+    {
+      "clean_name": "Romain Sa\u00efss",
+      "team": "Morocco",
+      "role_bucket": "CB",
+      "minutes": 470,
+      "vaep_p90": 0.1762,
+      "vaep_off_p90": 0.1803,
+      "vaep_def_p90": -0.0041,
+      "total_xt_p90": 0.09,
+      "pass_comp_pct": 81.8653
+    },
+    {
+      "clean_name": "Strahinja Pavlovi\u0107",
+      "team": "Serbia",
+      "role_bucket": "CB",
+      "minutes": 534,
+      "vaep_p90": 0.1758,
+      "vaep_off_p90": 0.2244,
+      "vaep_def_p90": -0.0486,
+      "total_xt_p90": 0.1349,
+      "pass_comp_pct": 77.5758
+    },
+    {
+      "clean_name": "Rapha\u00ebl Varane",
+      "team": "France",
+      "role_bucket": "CB",
+      "minutes": 522,
+      "vaep_p90": 0.1719,
+      "vaep_off_p90": 0.047,
+      "vaep_def_p90": 0.1248,
+      "total_xt_p90": 0.0627,
+      "pass_comp_pct": 89.6429
+    },
+    {
+      "clean_name": "Mateo Kova\u010di\u0107",
+      "team": "Croatia",
+      "role_bucket": "CM",
+      "minutes": 867,
+      "vaep_p90": 0.1689,
+      "vaep_off_p90": 0.1559,
+      "vaep_def_p90": 0.013,
+      "total_xt_p90": 0.18,
+      "pass_comp_pct": 91.8269
+    },
+    {
+      "clean_name": "Jean-Eric Choupo-Moting",
+      "team": "Cameroon",
+      "role_bucket": "CF",
+      "minutes": 280,
+      "vaep_p90": 0.1684,
+      "vaep_off_p90": 0.1772,
+      "vaep_def_p90": -0.0087,
+      "total_xt_p90": 0.1328,
+      "pass_comp_pct": 69.4444
+    },
+    {
+      "clean_name": "Eduardo Camavinga",
+      "team": "France",
+      "role_bucket": "FB",
+      "minutes": 362,
+      "vaep_p90": 0.168,
+      "vaep_off_p90": 0.1483,
+      "vaep_def_p90": 0.0197,
+      "total_xt_p90": 0.1144,
+      "pass_comp_pct": 89.4737
+    },
+    {
+      "clean_name": "Maximilian W\u00f6ber",
+      "team": "Austria",
+      "role_bucket": "CB",
+      "minutes": 278,
+      "vaep_p90": 0.168,
+      "vaep_off_p90": 0.1882,
+      "vaep_def_p90": -0.0202,
+      "total_xt_p90": 0.1986,
+      "pass_comp_pct": 84.6591
+    },
+    {
+      "clean_name": "Daley Blind",
+      "team": "Netherlands",
+      "role_bucket": "FB",
+      "minutes": 447,
+      "vaep_p90": 0.1677,
+      "vaep_off_p90": 0.2116,
+      "vaep_def_p90": -0.0439,
+      "total_xt_p90": 0.1493,
+      "pass_comp_pct": 85.5263
+    },
+    {
+      "clean_name": "Leon Goretzka",
+      "team": "Germany",
+      "role_bucket": "CM",
+      "minutes": 338,
+      "vaep_p90": 0.1623,
+      "vaep_off_p90": 0.0802,
+      "vaep_def_p90": 0.082,
+      "total_xt_p90": 0.0642,
+      "pass_comp_pct": 85.7988
+    },
+    {
+      "clean_name": "\u017dan Karni\u010dnik",
+      "team": "Slovenia",
+      "role_bucket": "FB",
+      "minutes": 401,
+      "vaep_p90": 0.1616,
+      "vaep_off_p90": 0.1379,
+      "vaep_def_p90": 0.0237,
+      "total_xt_p90": 0.0596,
+      "pass_comp_pct": 78.4211
+    },
+    {
+      "clean_name": "Youssef En-Nesyri",
+      "team": "Morocco",
+      "role_bucket": "CF",
+      "minutes": 539,
+      "vaep_p90": 0.1611,
+      "vaep_off_p90": 0.1862,
+      "vaep_def_p90": -0.0252,
+      "total_xt_p90": -0.0195,
+      "pass_comp_pct": 63.1579
+    },
+    {
+      "clean_name": "Sergej Milinkovi\u0107-Savi\u0107",
+      "team": "Serbia",
+      "role_bucket": "AM/W",
+      "minutes": 371,
+      "vaep_p90": 0.1609,
+      "vaep_off_p90": 0.1525,
+      "vaep_def_p90": 0.0084,
+      "total_xt_p90": 0.1113,
+      "pass_comp_pct": 77.9487
+    },
+    {
+      "clean_name": "Wataru Endo",
+      "team": "Japan",
+      "role_bucket": "CM",
+      "minutes": 320,
+      "vaep_p90": 0.1599,
+      "vaep_off_p90": 0.1393,
+      "vaep_def_p90": 0.0207,
+      "total_xt_p90": 0.1393,
+      "pass_comp_pct": 81.8182
+    },
+    {
+      "clean_name": "Wout Faes",
+      "team": "Belgium",
+      "role_bucket": "CB",
+      "minutes": 362,
+      "vaep_p90": 0.1556,
+      "vaep_off_p90": 0.0721,
+      "vaep_def_p90": 0.0834,
+      "total_xt_p90": 0.0954,
+      "pass_comp_pct": 87.8049
+    },
+    {
+      "clean_name": "Denis Vavro",
+      "team": "Slovakia",
+      "role_bucket": "CB",
+      "minutes": 390,
+      "vaep_p90": 0.1547,
+      "vaep_off_p90": 0.123,
+      "vaep_def_p90": 0.0317,
+      "total_xt_p90": 0.103,
+      "pass_comp_pct": 80.2281
+    },
+    {
+      "clean_name": "Harry Souttar",
+      "team": "Australia",
+      "role_bucket": "CB",
+      "minutes": 386,
+      "vaep_p90": 0.1539,
+      "vaep_off_p90": 0.1309,
+      "vaep_def_p90": 0.0229,
+      "total_xt_p90": 0.1026,
+      "pass_comp_pct": 82.8221
+    },
+    {
+      "clean_name": "Niklas S\u00fcle",
+      "team": "Germany",
+      "role_bucket": "CB",
+      "minutes": 285,
+      "vaep_p90": 0.1525,
+      "vaep_off_p90": 0.1474,
+      "vaep_def_p90": 0.0051,
+      "total_xt_p90": 0.1595,
+      "pass_comp_pct": 92.4603
+    },
+    {
+      "clean_name": "Bruno Petkovi\u0107",
+      "team": "Croatia",
+      "role_bucket": "CF",
+      "minutes": 324,
+      "vaep_p90": 0.1519,
+      "vaep_off_p90": 0.1881,
+      "vaep_def_p90": -0.0362,
+      "total_xt_p90": 0.0969,
+      "pass_comp_pct": 60.396
+    },
+    {
+      "clean_name": "Antonio R\u00fcdiger",
+      "team": "Germany",
+      "role_bucket": "CB",
+      "minutes": 793,
+      "vaep_p90": 0.1493,
+      "vaep_off_p90": 0.1256,
+      "vaep_def_p90": 0.0236,
+      "total_xt_p90": 0.2103,
+      "pass_comp_pct": 91.4634
+    },
+    {
+      "clean_name": "Tyler Adams",
+      "team": "United States",
+      "role_bucket": "CM",
+      "minutes": 389,
+      "vaep_p90": 0.1479,
+      "vaep_off_p90": 0.0866,
+      "vaep_def_p90": 0.0613,
+      "total_xt_p90": 0.0553,
+      "pass_comp_pct": 91.4498
+    },
+    {
+      "clean_name": "Mykola Matvienko",
+      "team": "Ukraine",
+      "role_bucket": "CB",
+      "minutes": 283,
+      "vaep_p90": 0.1472,
+      "vaep_off_p90": 0.1849,
+      "vaep_def_p90": -0.0377,
+      "total_xt_p90": 0.189,
+      "pass_comp_pct": 93.3921
+    },
+    {
+      "clean_name": "Marius Marin",
+      "team": "Romania",
+      "role_bucket": "CM",
+      "minutes": 300,
+      "vaep_p90": 0.1464,
+      "vaep_off_p90": 0.1109,
+      "vaep_def_p90": 0.0355,
+      "total_xt_p90": 0.0767,
+      "pass_comp_pct": 81.3725
+    },
+    {
+      "clean_name": "Serge Gnabry",
+      "team": "Germany",
+      "role_bucket": "AM/W",
+      "minutes": 330,
+      "vaep_p90": 0.1461,
+      "vaep_off_p90": 0.1972,
+      "vaep_def_p90": -0.0511,
+      "total_xt_p90": 0.2175,
+      "pass_comp_pct": 75.5245
+    },
+    {
+      "clean_name": "Milan \u0160kriniar",
+      "team": "Slovakia",
+      "role_bucket": "CB",
+      "minutes": 399,
+      "vaep_p90": 0.1453,
+      "vaep_off_p90": 0.1074,
+      "vaep_def_p90": 0.0379,
+      "total_xt_p90": 0.1208,
+      "pass_comp_pct": 90.8451
+    },
+    {
+      "clean_name": "Matty Cash",
+      "team": "Poland",
+      "role_bucket": "FB",
+      "minutes": 371,
+      "vaep_p90": 0.1452,
+      "vaep_off_p90": 0.1256,
+      "vaep_def_p90": 0.0196,
+      "total_xt_p90": 0.1624,
+      "pass_comp_pct": 77.5641
+    },
+    {
+      "clean_name": "Josip Juranovi\u0107",
+      "team": "Croatia",
+      "role_bucket": "FB",
+      "minutes": 806,
+      "vaep_p90": 0.1449,
+      "vaep_off_p90": 0.108,
+      "vaep_def_p90": 0.0369,
+      "total_xt_p90": 0.3093,
+      "pass_comp_pct": 80.1556
+    },
+    {
+      "clean_name": "Jonas Hofmann",
+      "team": "Bayer Leverkusen",
+      "role_bucket": "AM/W",
+      "minutes": 2252,
+      "vaep_p90": 0.1442,
+      "vaep_off_p90": 0.151,
+      "vaep_def_p90": -0.0068,
+      "total_xt_p90": 0.2533,
+      "pass_comp_pct": 81.0724
+    },
+    {
+      "clean_name": "Christoph Baumgartner",
+      "team": "Austria",
+      "role_bucket": "AM/W",
+      "minutes": 322,
+      "vaep_p90": 0.1441,
+      "vaep_off_p90": 0.2164,
+      "vaep_def_p90": -0.0724,
+      "total_xt_p90": 0.2716,
+      "pass_comp_pct": 69.9115
+    },
+    {
+      "clean_name": "Jo\u0161ko Gvardiol",
+      "team": "Croatia",
+      "role_bucket": "CB",
+      "minutes": 1013,
+      "vaep_p90": 0.1436,
+      "vaep_off_p90": 0.1438,
+      "vaep_def_p90": -0.0002,
+      "total_xt_p90": 0.1228,
+      "pass_comp_pct": 91.3433
+    },
+    {
+      "clean_name": "Manuel Akanji",
+      "team": "Switzerland",
+      "role_bucket": "CB",
+      "minutes": 870,
+      "vaep_p90": 0.1432,
+      "vaep_off_p90": 0.1978,
+      "vaep_def_p90": -0.0546,
+      "total_xt_p90": 0.121,
+      "pass_comp_pct": 91.1565
+    },
+    {
+      "clean_name": "Daniel Amartey",
+      "team": "Ghana",
+      "role_bucket": "CB",
+      "minutes": 286,
+      "vaep_p90": 0.1424,
+      "vaep_off_p90": 0.0817,
+      "vaep_def_p90": 0.0607,
+      "total_xt_p90": 0.1001,
+      "pass_comp_pct": 92.1429
+    },
+    {
+      "clean_name": "Andrej Kramari\u0107",
+      "team": "Croatia",
+      "role_bucket": "CF",
+      "minutes": 769,
+      "vaep_p90": 0.1403,
+      "vaep_off_p90": 0.1492,
+      "vaep_def_p90": -0.0089,
+      "total_xt_p90": 0.0479,
+      "pass_comp_pct": 83.1081
+    },
+    {
+      "clean_name": "Illia Zabarnyi",
+      "team": "Ukraine",
+      "role_bucket": "CB",
+      "minutes": 283,
+      "vaep_p90": 0.1385,
+      "vaep_off_p90": 0.1128,
+      "vaep_def_p90": 0.0257,
+      "total_xt_p90": 0.1332,
+      "pass_comp_pct": 86.5
+    },
+    {
+      "clean_name": "Joachim Andersen",
+      "team": "Denmark",
+      "role_bucket": "CB",
+      "minutes": 665,
+      "vaep_p90": 0.1377,
+      "vaep_off_p90": 0.1132,
+      "vaep_def_p90": 0.0246,
+      "total_xt_p90": 0.1699,
+      "pass_comp_pct": 83.6735
+    },
+    {
+      "clean_name": "N'Golo Kant\u00e9",
+      "team": "France",
+      "role_bucket": "CM",
+      "minutes": 524,
+      "vaep_p90": 0.1368,
+      "vaep_off_p90": 0.1194,
+      "vaep_def_p90": 0.0174,
+      "total_xt_p90": 0.1262,
+      "pass_comp_pct": 89.8148
+    },
+    {
+      "clean_name": "Theo Hern\u00e1ndez",
+      "team": "France",
+      "role_bucket": "FB",
+      "minutes": 1139,
+      "vaep_p90": 0.1339,
+      "vaep_off_p90": 0.1709,
+      "vaep_def_p90": -0.037,
+      "total_xt_p90": 0.1654,
+      "pass_comp_pct": 89.4882
+    },
+    {
+      "clean_name": "Silvan Widmer",
+      "team": "Switzerland",
+      "role_bucket": "FB",
+      "minutes": 623,
+      "vaep_p90": 0.1339,
+      "vaep_off_p90": 0.0802,
+      "vaep_def_p90": 0.0536,
+      "total_xt_p90": 0.1163,
+      "pass_comp_pct": 78.7975
+    },
+    {
+      "clean_name": "Fabian Sch\u00e4r",
+      "team": "Switzerland",
+      "role_bucket": "CB",
+      "minutes": 642,
+      "vaep_p90": 0.1307,
+      "vaep_off_p90": 0.2199,
+      "vaep_def_p90": -0.0892,
+      "total_xt_p90": 0.1452,
+      "pass_comp_pct": 80.3571
+    },
+    {
+      "clean_name": "Kristjan Asllani",
+      "team": "Albania",
+      "role_bucket": "CM",
+      "minutes": 286,
+      "vaep_p90": 0.1288,
+      "vaep_off_p90": 0.1594,
+      "vaep_def_p90": -0.0306,
+      "total_xt_p90": 0.2366,
+      "pass_comp_pct": 82.9016
+    },
+    {
+      "clean_name": "Luke Shaw",
+      "team": "England",
+      "role_bucket": "FB",
+      "minutes": 612,
+      "vaep_p90": 0.1272,
+      "vaep_off_p90": 0.1059,
+      "vaep_def_p90": 0.0213,
+      "total_xt_p90": 0.2116,
+      "pass_comp_pct": 85.102
+    },
+    {
+      "clean_name": "Jerdy Schouten",
+      "team": "Netherlands",
+      "role_bucket": "CM",
+      "minutes": 516,
+      "vaep_p90": 0.1269,
+      "vaep_off_p90": 0.0931,
+      "vaep_def_p90": 0.0338,
+      "total_xt_p90": 0.1334,
+      "pass_comp_pct": 92.6829
+    },
+    {
+      "clean_name": "Guram Kashia",
+      "team": "Georgia",
+      "role_bucket": "CB",
+      "minutes": 377,
+      "vaep_p90": 0.1267,
+      "vaep_off_p90": 0.0492,
+      "vaep_def_p90": 0.0775,
+      "total_xt_p90": 0.033,
+      "pass_comp_pct": 85.5932
+    },
+    {
+      "clean_name": "Nicol\u00e1s Otamendi",
+      "team": "Argentina",
+      "role_bucket": "CB",
+      "minutes": 730,
+      "vaep_p90": 0.1256,
+      "vaep_off_p90": 0.1333,
+      "vaep_def_p90": -0.0076,
+      "total_xt_p90": 0.102,
+      "pass_comp_pct": 93.4513
+    },
+    {
+      "clean_name": "Nicolas Seiwald",
+      "team": "Austria",
+      "role_bucket": "CM",
+      "minutes": 516,
+      "vaep_p90": 0.1255,
+      "vaep_off_p90": 0.0777,
+      "vaep_def_p90": 0.0479,
+      "total_xt_p90": 0.098,
+      "pass_comp_pct": 86.1953
+    },
+    {
+      "clean_name": "Youssouf Fofana",
+      "team": "France",
+      "role_bucket": "CM",
+      "minutes": 295,
+      "vaep_p90": 0.1244,
+      "vaep_off_p90": 0.321,
+      "vaep_def_p90": -0.1966,
+      "total_xt_p90": 0.1079,
+      "pass_comp_pct": 84.507
+    },
+    {
+      "clean_name": "John Stones",
+      "team": "England",
+      "role_bucket": "CB",
+      "minutes": 1154,
+      "vaep_p90": 0.1239,
+      "vaep_off_p90": 0.0793,
+      "vaep_def_p90": 0.0446,
+      "total_xt_p90": 0.1072,
+      "pass_comp_pct": 94.6429
+    },
+    {
+      "clean_name": "R\u00faben Neves",
+      "team": "Portugal",
+      "role_bucket": "CM",
+      "minutes": 395,
+      "vaep_p90": 0.123,
+      "vaep_off_p90": 0.1402,
+      "vaep_def_p90": -0.0172,
+      "total_xt_p90": 0.1492,
+      "pass_comp_pct": 89.3899
+    },
+    {
+      "clean_name": "Pedri",
+      "team": "Spain",
+      "role_bucket": "CM",
+      "minutes": 549,
+      "vaep_p90": 0.1228,
+      "vaep_off_p90": 0.123,
+      "vaep_def_p90": -0.0002,
+      "total_xt_p90": 0.2793,
+      "pass_comp_pct": 92.278
+    },
+    {
+      "clean_name": "Thiago Silva",
+      "team": "Brazil",
+      "role_bucket": "CB",
+      "minutes": 410,
+      "vaep_p90": 0.1208,
+      "vaep_off_p90": 0.1168,
+      "vaep_def_p90": 0.004,
+      "total_xt_p90": 0.1957,
+      "pass_comp_pct": 95.5224
+    },
+    {
+      "clean_name": "Sofiane Boufal",
+      "team": "Morocco",
+      "role_bucket": "AM/W",
+      "minutes": 461,
+      "vaep_p90": 0.1171,
+      "vaep_off_p90": 0.1154,
+      "vaep_def_p90": 0.0017,
+      "total_xt_p90": 0.1693,
+      "pass_comp_pct": 79.8507
+    },
+    {
+      "clean_name": "Ngoran Collins",
+      "team": "Cameroon",
+      "role_bucket": "FB",
+      "minutes": 279,
+      "vaep_p90": 0.1171,
+      "vaep_off_p90": 0.0513,
+      "vaep_def_p90": 0.0658,
+      "total_xt_p90": 0.1172,
+      "pass_comp_pct": 67.7632
+    },
+    {
+      "clean_name": "Harry Maguire",
+      "team": "England",
+      "role_bucket": "CB",
+      "minutes": 445,
+      "vaep_p90": 0.1153,
+      "vaep_off_p90": 0.1185,
+      "vaep_def_p90": -0.0032,
+      "total_xt_p90": 0.1469,
+      "pass_comp_pct": 86.5196
+    },
+    {
+      "clean_name": "Tom\u00e1\u0161 Hole\u0161",
+      "team": "Czech Republic",
+      "role_bucket": "CB",
+      "minutes": 279,
+      "vaep_p90": 0.1144,
+      "vaep_off_p90": 0.0626,
+      "vaep_def_p90": 0.0517,
+      "total_xt_p90": 0.1385,
+      "pass_comp_pct": 78.2609
+    },
+    {
+      "clean_name": "Riccardo Calafiori",
+      "team": "Italy",
+      "role_bucket": "CB",
+      "minutes": 288,
+      "vaep_p90": 0.114,
+      "vaep_off_p90": 0.1054,
+      "vaep_def_p90": 0.0085,
+      "total_xt_p90": 0.1766,
+      "pass_comp_pct": 92.437
+    },
+    {
+      "clean_name": "Giorgi Kochorashvili",
+      "team": "Georgia",
+      "role_bucket": "CM",
+      "minutes": 377,
+      "vaep_p90": 0.1124,
+      "vaep_off_p90": 0.0226,
+      "vaep_def_p90": 0.0898,
+      "total_xt_p90": 0.1308,
+      "pass_comp_pct": 90.9091
+    },
+    {
+      "clean_name": "Jos\u00e9 Iglesias",
+      "team": "Spain",
+      "role_bucket": "CB",
+      "minutes": 274,
+      "vaep_p90": 0.112,
+      "vaep_off_p90": 0.0845,
+      "vaep_def_p90": 0.0275,
+      "total_xt_p90": 0.0765,
+      "pass_comp_pct": 92.7007
+    },
+    {
+      "clean_name": "Ellyes Skhiri",
+      "team": "Tunisia",
+      "role_bucket": "CM",
+      "minutes": 386,
+      "vaep_p90": 0.112,
+      "vaep_off_p90": 0.0596,
+      "vaep_def_p90": 0.0524,
+      "total_xt_p90": 0.0584,
+      "pass_comp_pct": 87.4346
+    },
+    {
+      "clean_name": "Dani Carvajal",
+      "team": "Spain",
+      "role_bucket": "FB",
+      "minutes": 635,
+      "vaep_p90": 0.1111,
+      "vaep_off_p90": 0.0902,
+      "vaep_def_p90": 0.021,
+      "total_xt_p90": 0.0865,
+      "pass_comp_pct": 90.0
+    },
+    {
+      "clean_name": "Kaan Ayhan",
+      "team": "Turkey",
+      "role_bucket": "CM",
+      "minutes": 362,
+      "vaep_p90": 0.1108,
+      "vaep_off_p90": -0.0091,
+      "vaep_def_p90": 0.1198,
+      "total_xt_p90": 0.0218,
+      "pass_comp_pct": 87.1658
+    },
+    {
+      "clean_name": "Timothy Weah",
+      "team": "United States",
+      "role_bucket": "AM/W",
+      "minutes": 310,
+      "vaep_p90": 0.1074,
+      "vaep_off_p90": 0.1154,
+      "vaep_def_p90": -0.008,
+      "total_xt_p90": 0.0756,
+      "pass_comp_pct": 83.4862
+    },
+    {
+      "clean_name": "Marc Gu\u00e9hi",
+      "team": "England",
+      "role_bucket": "CB",
+      "minutes": 589,
+      "vaep_p90": 0.1071,
+      "vaep_off_p90": 0.1079,
+      "vaep_def_p90": -0.0008,
+      "total_xt_p90": 0.0874,
+      "pass_comp_pct": 93.3628
+    },
+    {
+      "clean_name": "Maximilian Mittelst\u00e4dt",
+      "team": "Germany",
+      "role_bucket": "FB",
+      "minutes": 482,
+      "vaep_p90": 0.1058,
+      "vaep_off_p90": 0.1055,
+      "vaep_def_p90": 0.0003,
+      "total_xt_p90": 0.2335,
+      "pass_comp_pct": 84.3373
+    },
+    {
+      "clean_name": "Nahuel Molina",
+      "team": "Argentina",
+      "role_bucket": "FB",
+      "minutes": 590,
+      "vaep_p90": 0.1051,
+      "vaep_off_p90": 0.0925,
+      "vaep_def_p90": 0.0125,
+      "total_xt_p90": 0.124,
+      "pass_comp_pct": 82.2222
+    },
+    {
+      "clean_name": "Andrei Ratiu",
+      "team": "Romania",
+      "role_bucket": "FB",
+      "minutes": 375,
+      "vaep_p90": 0.105,
+      "vaep_off_p90": -0.0092,
+      "vaep_def_p90": 0.1142,
+      "total_xt_p90": 0.108,
+      "pass_comp_pct": 82.2581
+    },
+    {
+      "clean_name": "Rodrigo De Paul",
+      "team": "Argentina",
+      "role_bucket": "CM",
+      "minutes": 623,
+      "vaep_p90": 0.1043,
+      "vaep_off_p90": 0.0603,
+      "vaep_def_p90": 0.044,
+      "total_xt_p90": 0.0717,
+      "pass_comp_pct": 84.3694
+    },
+    {
+      "clean_name": "Steven Vitoria",
+      "team": "Canada",
+      "role_bucket": "CB",
+      "minutes": 283,
+      "vaep_p90": 0.1035,
+      "vaep_off_p90": 0.0975,
+      "vaep_def_p90": 0.0059,
+      "total_xt_p90": 0.0749,
+      "pass_comp_pct": 87.4317
+    },
+    {
+      "clean_name": "Joe Rodon",
+      "team": "Wales",
+      "role_bucket": "CB",
+      "minutes": 295,
+      "vaep_p90": 0.1028,
+      "vaep_off_p90": 0.0436,
+      "vaep_def_p90": 0.0591,
+      "total_xt_p90": 0.0225,
+      "pass_comp_pct": 90.7407
+    },
+    {
+      "clean_name": "Pierre-Emile H\u00f8jbjerg",
+      "team": "Denmark",
+      "role_bucket": "CM",
+      "minutes": 644,
+      "vaep_p90": 0.1024,
+      "vaep_off_p90": 0.0767,
+      "vaep_def_p90": 0.0257,
+      "total_xt_p90": 0.1611,
+      "pass_comp_pct": 89.0805
+    },
+    {
+      "clean_name": "Dejan Lovren",
+      "team": "Croatia",
+      "role_bucket": "CB",
+      "minutes": 626,
+      "vaep_p90": 0.1021,
+      "vaep_off_p90": 0.0632,
+      "vaep_def_p90": 0.0389,
+      "total_xt_p90": 0.0911,
+      "pass_comp_pct": 89.6476
+    },
+    {
+      "clean_name": "Seyed Hosseini",
+      "team": "Iran",
+      "role_bucket": "CB",
+      "minutes": 295,
+      "vaep_p90": 0.1012,
+      "vaep_off_p90": 0.0317,
+      "vaep_def_p90": 0.0694,
+      "total_xt_p90": 0.0409,
+      "pass_comp_pct": 80.5556
+    },
+    {
+      "clean_name": "Virgil van Dijk",
+      "team": "Netherlands",
+      "role_bucket": "CB",
+      "minutes": 1069,
+      "vaep_p90": 0.1012,
+      "vaep_off_p90": 0.1253,
+      "vaep_def_p90": -0.0241,
+      "total_xt_p90": 0.0977,
+      "pass_comp_pct": 90.1099
+    },
+    {
+      "clean_name": "Mathew Leckie",
+      "team": "Australia",
+      "role_bucket": "CM",
+      "minutes": 336,
+      "vaep_p90": 0.101,
+      "vaep_off_p90": 0.1474,
+      "vaep_def_p90": -0.0464,
+      "total_xt_p90": 0.0801,
+      "pass_comp_pct": 66.9903
+    },
+    {
+      "clean_name": "Ivan Peri\u0161i\u0107",
+      "team": "Croatia",
+      "role_bucket": "AM/W",
+      "minutes": 831,
+      "vaep_p90": 0.1,
+      "vaep_off_p90": 0.1578,
+      "vaep_def_p90": -0.0577,
+      "total_xt_p90": 0.1725,
+      "pass_comp_pct": 70.0272
+    },
+    {
+      "clean_name": "Piero Hincapi\u00e9",
+      "team": "Bayer Leverkusen",
+      "role_bucket": "CB",
+      "minutes": 1823,
+      "vaep_p90": 0.0989,
+      "vaep_off_p90": 0.0815,
+      "vaep_def_p90": 0.0174,
+      "total_xt_p90": 0.1325,
+      "pass_comp_pct": 91.5536
+    },
+    {
+      "clean_name": "Lasha Dvali",
+      "team": "Georgia",
+      "role_bucket": "CB",
+      "minutes": 377,
+      "vaep_p90": 0.0987,
+      "vaep_off_p90": 0.0482,
+      "vaep_def_p90": 0.0505,
+      "total_xt_p90": 0.0625,
+      "pass_comp_pct": 85.3147
+    },
+    {
+      "clean_name": "Kieran Trippier",
+      "team": "England",
+      "role_bucket": "FB",
+      "minutes": 671,
+      "vaep_p90": 0.0959,
+      "vaep_off_p90": 0.1111,
+      "vaep_def_p90": -0.0153,
+      "total_xt_p90": 0.1923,
+      "pass_comp_pct": 87.2263
+    },
+    {
+      "clean_name": "Dayot Upamecano",
+      "team": "France",
+      "role_bucket": "CB",
+      "minutes": 1266,
+      "vaep_p90": 0.0957,
+      "vaep_off_p90": 0.0896,
+      "vaep_def_p90": 0.0061,
+      "total_xt_p90": 0.0902,
+      "pass_comp_pct": 90.0468
+    },
+    {
+      "clean_name": "R\u00faben Dias",
+      "team": "Portugal",
+      "role_bucket": "CB",
+      "minutes": 823,
+      "vaep_p90": 0.0951,
+      "vaep_off_p90": 0.0815,
+      "vaep_def_p90": 0.0136,
+      "total_xt_p90": 0.1239,
+      "pass_comp_pct": 93.006
+    },
+    {
+      "clean_name": "Tim Ream",
+      "team": "United States",
+      "role_bucket": "CB",
+      "minutes": 389,
+      "vaep_p90": 0.0946,
+      "vaep_off_p90": 0.0547,
+      "vaep_def_p90": 0.0399,
+      "total_xt_p90": 0.0932,
+      "pass_comp_pct": 89.2593
+    },
+    {
+      "clean_name": "Adrien Rabiot",
+      "team": "France",
+      "role_bucket": "CM",
+      "minutes": 895,
+      "vaep_p90": 0.0941,
+      "vaep_off_p90": 0.075,
+      "vaep_def_p90": 0.0191,
+      "total_xt_p90": 0.1054,
+      "pass_comp_pct": 88.4615
+    },
+    {
+      "clean_name": "Bar\u0131\u015f Alper Y\u0131lmaz",
+      "team": "Turkey",
+      "role_bucket": "AM/W",
+      "minutes": 478,
+      "vaep_p90": 0.093,
+      "vaep_off_p90": 0.1012,
+      "vaep_def_p90": -0.0082,
+      "total_xt_p90": 0.1747,
+      "pass_comp_pct": 77.1429
+    },
+    {
+      "clean_name": "Akram Afif",
+      "team": "Qatar",
+      "role_bucket": "CF",
+      "minutes": 286,
+      "vaep_p90": 0.0924,
+      "vaep_off_p90": 0.1002,
+      "vaep_def_p90": -0.0077,
+      "total_xt_p90": 0.195,
+      "pass_comp_pct": 84.9398
+    },
+    {
+      "clean_name": "Woo-Young Jung",
+      "team": "South Korea",
+      "role_bucket": "CM",
+      "minutes": 318,
+      "vaep_p90": 0.0913,
+      "vaep_off_p90": 0.0866,
+      "vaep_def_p90": 0.0047,
+      "total_xt_p90": 0.091,
+      "pass_comp_pct": 86.0577
+    },
+    {
+      "clean_name": "Josip \u0160utalo",
+      "team": "Croatia",
+      "role_bucket": "CB",
+      "minutes": 377,
+      "vaep_p90": 0.0911,
+      "vaep_off_p90": 0.0288,
+      "vaep_def_p90": 0.0623,
+      "total_xt_p90": 0.0636,
+      "pass_comp_pct": 94.717
+    },
+    {
+      "clean_name": "Jules Kound\u00e9",
+      "team": "France",
+      "role_bucket": "FB",
+      "minutes": 1109,
+      "vaep_p90": 0.0889,
+      "vaep_off_p90": 0.1001,
+      "vaep_def_p90": -0.0113,
+      "total_xt_p90": 0.1446,
+      "pass_comp_pct": 83.7571
+    },
+    {
+      "clean_name": "Walker Zimmerman",
+      "team": "United States",
+      "role_bucket": "CB",
+      "minutes": 305,
+      "vaep_p90": 0.0883,
+      "vaep_off_p90": 0.1041,
+      "vaep_def_p90": -0.0157,
+      "total_xt_p90": 0.0591,
+      "pass_comp_pct": 90.9871
+    },
+    {
+      "clean_name": "Jo\u00e3o Cancelo",
+      "team": "Portugal",
+      "role_bucket": "FB",
+      "minutes": 678,
+      "vaep_p90": 0.0861,
+      "vaep_off_p90": 0.08,
+      "vaep_def_p90": 0.0061,
+      "total_xt_p90": 0.1749,
+      "pass_comp_pct": 84.9524
+    },
+    {
+      "clean_name": "Aaron Mooy",
+      "team": "Australia",
+      "role_bucket": "CM",
+      "minutes": 386,
+      "vaep_p90": 0.085,
+      "vaep_off_p90": 0.0731,
+      "vaep_def_p90": 0.0119,
+      "total_xt_p90": 0.0763,
+      "pass_comp_pct": 78.0822
+    },
+    {
+      "clean_name": "A\u00efssa La\u00efdouni",
+      "team": "Tunisia",
+      "role_bucket": "CM",
+      "minutes": 372,
+      "vaep_p90": 0.0849,
+      "vaep_off_p90": 0.0328,
+      "vaep_def_p90": 0.0521,
+      "total_xt_p90": 0.077,
+      "pass_comp_pct": 81.3187
+    },
+    {
+      "clean_name": "Abd\u00fclkerim Bardakc\u0131",
+      "team": "Turkey",
+      "role_bucket": "CB",
+      "minutes": 381,
+      "vaep_p90": 0.0844,
+      "vaep_off_p90": 0.0888,
+      "vaep_def_p90": -0.0044,
+      "total_xt_p90": 0.1774,
+      "pass_comp_pct": 86.1111
+    },
+    {
+      "clean_name": "Chris Mepham",
+      "team": "Wales",
+      "role_bucket": "CB",
+      "minutes": 295,
+      "vaep_p90": 0.0826,
+      "vaep_off_p90": 0.074,
+      "vaep_def_p90": 0.0086,
+      "total_xt_p90": 0.067,
+      "pass_comp_pct": 84.1176
+    },
+    {
+      "clean_name": "Stefan Posch",
+      "team": "Austria",
+      "role_bucket": "FB",
+      "minutes": 383,
+      "vaep_p90": 0.0823,
+      "vaep_off_p90": 0.0758,
+      "vaep_def_p90": 0.0064,
+      "total_xt_p90": 0.1822,
+      "pass_comp_pct": 76.1905
+    },
+    {
+      "clean_name": "Stanislav Lobotka",
+      "team": "Slovakia",
+      "role_bucket": "CM",
+      "minutes": 407,
+      "vaep_p90": 0.082,
+      "vaep_off_p90": 0.0397,
+      "vaep_def_p90": 0.0423,
+      "total_xt_p90": 0.0396,
+      "pass_comp_pct": 94.6502
+    },
+    {
+      "clean_name": "Yunus Musah",
+      "team": "United States",
+      "role_bucket": "CM",
+      "minutes": 361,
+      "vaep_p90": 0.0801,
+      "vaep_off_p90": 0.0917,
+      "vaep_def_p90": -0.0115,
+      "total_xt_p90": 0.0861,
+      "pass_comp_pct": 84.6154
+    },
+    {
+      "clean_name": "Felix Caicedo",
+      "team": "Ecuador",
+      "role_bucket": "CB",
+      "minutes": 287,
+      "vaep_p90": 0.0797,
+      "vaep_off_p90": 0.0758,
+      "vaep_def_p90": 0.0039,
+      "total_xt_p90": 0.0846,
+      "pass_comp_pct": 79.8995
+    },
+    {
+      "clean_name": "Patrik Schick",
+      "team": "Bayer Leverkusen",
+      "role_bucket": "CF",
+      "minutes": 1210,
+      "vaep_p90": 0.0795,
+      "vaep_off_p90": 0.0959,
+      "vaep_def_p90": -0.0164,
+      "total_xt_p90": -0.0042,
+      "pass_comp_pct": 80.7547
+    },
+    {
+      "clean_name": "Andy Robertson",
+      "team": "Scotland",
+      "role_bucket": "FB",
+      "minutes": 270,
+      "vaep_p90": 0.0794,
+      "vaep_off_p90": 0.1101,
+      "vaep_def_p90": -0.0307,
+      "total_xt_p90": 0.1758,
+      "pass_comp_pct": 76.2295
+    },
+    {
+      "clean_name": "Vitor Ferreira",
+      "team": "Portugal",
+      "role_bucket": "CM",
+      "minutes": 481,
+      "vaep_p90": 0.0787,
+      "vaep_off_p90": 0.0485,
+      "vaep_def_p90": 0.0302,
+      "total_xt_p90": 0.22,
+      "pass_comp_pct": 90.8046
+    },
+    {
+      "clean_name": "Kyle Walker",
+      "team": "England",
+      "role_bucket": "FB",
+      "minutes": 937,
+      "vaep_p90": 0.0784,
+      "vaep_off_p90": 0.0601,
+      "vaep_def_p90": 0.0183,
+      "total_xt_p90": 0.104,
+      "pass_comp_pct": 88.7686
+    },
+    {
+      "clean_name": "Son Heung-Min",
+      "team": "South Korea",
+      "role_bucket": "AM/W",
+      "minutes": 386,
+      "vaep_p90": 0.078,
+      "vaep_off_p90": 0.0908,
+      "vaep_def_p90": -0.0128,
+      "total_xt_p90": 0.2573,
+      "pass_comp_pct": 68.8525
+    },
+    {
+      "clean_name": "Ferdi Kad\u0131o\u011flu",
+      "team": "Turkey",
+      "role_bucket": "FB",
+      "minutes": 478,
+      "vaep_p90": 0.078,
+      "vaep_off_p90": 0.0551,
+      "vaep_def_p90": 0.0228,
+      "total_xt_p90": 0.1187,
+      "pass_comp_pct": 84.8057
+    },
+    {
+      "clean_name": "Saud Hamid",
+      "team": "Saudi Arabia",
+      "role_bucket": "FB",
+      "minutes": 297,
+      "vaep_p90": 0.0765,
+      "vaep_off_p90": 0.0778,
+      "vaep_def_p90": -0.0014,
+      "total_xt_p90": 0.1272,
+      "pass_comp_pct": 76.4706
+    },
+    {
+      "clean_name": "\u00c9der Milit\u00e3o",
+      "team": "Brazil",
+      "role_bucket": "FB",
+      "minutes": 360,
+      "vaep_p90": 0.0763,
+      "vaep_off_p90": 0.0482,
+      "vaep_def_p90": 0.0281,
+      "total_xt_p90": 0.1237,
+      "pass_comp_pct": 90.6137
+    },
+    {
+      "clean_name": "Jan Vertonghen",
+      "team": "Belgium",
+      "role_bucket": "CB",
+      "minutes": 555,
+      "vaep_p90": 0.0744,
+      "vaep_off_p90": 0.0401,
+      "vaep_def_p90": 0.0343,
+      "total_xt_p90": 0.0635,
+      "pass_comp_pct": 91.3136
+    },
+    {
+      "clean_name": "Gonzalo Plata",
+      "team": "Ecuador",
+      "role_bucket": "CM",
+      "minutes": 275,
+      "vaep_p90": 0.0743,
+      "vaep_off_p90": 0.0865,
+      "vaep_def_p90": -0.0122,
+      "total_xt_p90": 0.1152,
+      "pass_comp_pct": 75.0
+    },
+    {
+      "clean_name": "Vanja Drku\u0161i\u0107",
+      "team": "Slovenia",
+      "role_bucket": "CB",
+      "minutes": 389,
+      "vaep_p90": 0.0725,
+      "vaep_off_p90": 0.0317,
+      "vaep_def_p90": 0.0408,
+      "total_xt_p90": 0.0473,
+      "pass_comp_pct": 77.6699
+    },
+    {
+      "clean_name": "Jan Mlakar",
+      "team": "Slovenia",
+      "role_bucket": "CM",
+      "minutes": 285,
+      "vaep_p90": 0.0715,
+      "vaep_off_p90": 0.0047,
+      "vaep_def_p90": 0.0667,
+      "total_xt_p90": 0.078,
+      "pass_comp_pct": 58.4615
+    },
+    {
+      "clean_name": "Jannik Vestergaard",
+      "team": "Denmark",
+      "role_bucket": "CB",
+      "minutes": 376,
+      "vaep_p90": 0.0713,
+      "vaep_off_p90": 0.0679,
+      "vaep_def_p90": 0.0034,
+      "total_xt_p90": 0.1064,
+      "pass_comp_pct": 92.4812
+    },
+    {
+      "clean_name": "Boulaye Dia",
+      "team": "Senegal",
+      "role_bucket": "CF",
+      "minutes": 323,
+      "vaep_p90": 0.0711,
+      "vaep_off_p90": 0.0834,
+      "vaep_def_p90": -0.0123,
+      "total_xt_p90": -0.0312,
+      "pass_comp_pct": 73.5849
+    },
+    {
+      "clean_name": "Mario Mitaj",
+      "team": "Albania",
+      "role_bucket": "FB",
+      "minutes": 286,
+      "vaep_p90": 0.0699,
+      "vaep_off_p90": -0.0394,
+      "vaep_def_p90": 0.1093,
+      "total_xt_p90": 0.0559,
+      "pass_comp_pct": 88.5135
+    },
+    {
+      "clean_name": "Alexis Mac Allister",
+      "team": "Argentina",
+      "role_bucket": "CM",
+      "minutes": 538,
+      "vaep_p90": 0.0698,
+      "vaep_off_p90": 0.0438,
+      "vaep_def_p90": 0.026,
+      "total_xt_p90": -0.0055,
+      "pass_comp_pct": 89.2989
+    },
+    {
+      "clean_name": "Axel Witsel",
+      "team": "Belgium",
+      "role_bucket": "CM",
+      "minutes": 283,
+      "vaep_p90": 0.0697,
+      "vaep_off_p90": 0.0014,
+      "vaep_def_p90": 0.0683,
+      "total_xt_p90": 0.0193,
+      "pass_comp_pct": 96.0227
+    },
+    {
+      "clean_name": "Ismail Jakobs",
+      "team": "Senegal",
+      "role_bucket": "FB",
+      "minutes": 286,
+      "vaep_p90": 0.0695,
+      "vaep_off_p90": 0.1227,
+      "vaep_def_p90": -0.0532,
+      "total_xt_p90": 0.2675,
+      "pass_comp_pct": 66.879
+    },
+    {
+      "clean_name": "Milos Veljkovic",
+      "team": "Serbia",
+      "role_bucket": "CB",
+      "minutes": 690,
+      "vaep_p90": 0.0673,
+      "vaep_off_p90": 0.0774,
+      "vaep_def_p90": -0.0101,
+      "total_xt_p90": 0.1173,
+      "pass_comp_pct": 90.0648
+    },
+    {
+      "clean_name": "Roland Sallai",
+      "team": "Hungary",
+      "role_bucket": "AM/W",
+      "minutes": 342,
+      "vaep_p90": 0.0659,
+      "vaep_off_p90": 0.0643,
+      "vaep_def_p90": 0.0016,
+      "total_xt_p90": 0.1816,
+      "pass_comp_pct": 79.3478
+    },
+    {
+      "clean_name": "\u00d3scar Gait\u00e1n",
+      "team": "Costa Rica",
+      "role_bucket": "CB",
+      "minutes": 294,
+      "vaep_p90": 0.0659,
+      "vaep_off_p90": 0.0031,
+      "vaep_def_p90": 0.0628,
+      "total_xt_p90": 0.0129,
+      "pass_comp_pct": 70.1031
+    },
+    {
+      "clean_name": "Nikola Milenkovi\u0107",
+      "team": "Serbia",
+      "role_bucket": "CB",
+      "minutes": 576,
+      "vaep_p90": 0.0648,
+      "vaep_off_p90": 0.0461,
+      "vaep_def_p90": 0.0187,
+      "total_xt_p90": 0.0744,
+      "pass_comp_pct": 90.4145
+    },
+    {
+      "clean_name": "Ladislav Krej\u010d\u00ed",
+      "team": "Czech Republic",
+      "role_bucket": "CB",
+      "minutes": 285,
+      "vaep_p90": 0.0637,
+      "vaep_off_p90": 0.0526,
+      "vaep_def_p90": 0.0112,
+      "total_xt_p90": 0.0418,
+      "pass_comp_pct": 83.4532
+    },
+    {
+      "clean_name": "Cristian Romero",
+      "team": "Argentina",
+      "role_bucket": "CB",
+      "minutes": 562,
+      "vaep_p90": 0.0631,
+      "vaep_off_p90": 0.0802,
+      "vaep_def_p90": -0.0171,
+      "total_xt_p90": 0.0882,
+      "pass_comp_pct": 88.7097
+    },
+    {
+      "clean_name": "Alexander Bah",
+      "team": "Denmark",
+      "role_bucket": "FB",
+      "minutes": 337,
+      "vaep_p90": 0.063,
+      "vaep_off_p90": 0.0289,
+      "vaep_def_p90": 0.0341,
+      "total_xt_p90": 0.2002,
+      "pass_comp_pct": 77.6744
+    },
+    {
+      "clean_name": "Willi Orban",
+      "team": "Hungary",
+      "role_bucket": "CB",
+      "minutes": 385,
+      "vaep_p90": 0.0618,
+      "vaep_off_p90": 0.0092,
+      "vaep_def_p90": 0.0527,
+      "total_xt_p90": 0.0763,
+      "pass_comp_pct": 87.0536
+    },
+    {
+      "clean_name": "Arlind Ajeti",
+      "team": "Albania",
+      "role_bucket": "CB",
+      "minutes": 286,
+      "vaep_p90": 0.0612,
+      "vaep_off_p90": 0.0604,
+      "vaep_def_p90": 0.0008,
+      "total_xt_p90": 0.027,
+      "pass_comp_pct": 84.1121
+    },
+    {
+      "clean_name": "Robin Le Normand",
+      "team": "Spain",
+      "role_bucket": "CB",
+      "minutes": 460,
+      "vaep_p90": 0.06,
+      "vaep_off_p90": 0.028,
+      "vaep_def_p90": 0.032,
+      "total_xt_p90": 0.0861,
+      "pass_comp_pct": 92.5926
+    },
+    {
+      "clean_name": "Declan Rice",
+      "team": "England",
+      "role_bucket": "CM",
+      "minutes": 1145,
+      "vaep_p90": 0.0593,
+      "vaep_off_p90": 0.0199,
+      "vaep_def_p90": 0.0394,
+      "total_xt_p90": 0.0813,
+      "pass_comp_pct": 91.9861
+    },
+    {
+      "clean_name": "Jos\u00e9 Gim\u00e9nez",
+      "team": "Uruguay",
+      "role_bucket": "CB",
+      "minutes": 296,
+      "vaep_p90": 0.0581,
+      "vaep_off_p90": 0.0531,
+      "vaep_def_p90": 0.0051,
+      "total_xt_p90": 0.1202,
+      "pass_comp_pct": 83.8323
+    },
+    {
+      "clean_name": "Adam Hlo\u017eek",
+      "team": "Bayer Leverkusen",
+      "role_bucket": "CF",
+      "minutes": 597,
+      "vaep_p90": 0.0572,
+      "vaep_off_p90": 0.0677,
+      "vaep_def_p90": -0.0105,
+      "total_xt_p90": 0.1139,
+      "pass_comp_pct": 85.9649
+    },
+    {
+      "clean_name": "Yahia allah",
+      "team": "Morocco",
+      "role_bucket": "FB",
+      "minutes": 334,
+      "vaep_p90": 0.0556,
+      "vaep_off_p90": 0.0061,
+      "vaep_def_p90": 0.0495,
+      "total_xt_p90": 0.192,
+      "pass_comp_pct": 70.2899
+    },
+    {
+      "clean_name": "Jos\u00e9 Teixeira",
+      "team": "Portugal",
+      "role_bucket": "FB",
+      "minutes": 420,
+      "vaep_p90": 0.0553,
+      "vaep_off_p90": 0.0289,
+      "vaep_def_p90": 0.0264,
+      "total_xt_p90": 0.1002,
+      "pass_comp_pct": 85.8921
+    },
+    {
+      "clean_name": "Mario Pa\u0161ali\u0107",
+      "team": "Croatia",
+      "role_bucket": "AM/W",
+      "minutes": 412,
+      "vaep_p90": 0.0547,
+      "vaep_off_p90": 0.1362,
+      "vaep_def_p90": -0.0815,
+      "total_xt_p90": 0.0925,
+      "pass_comp_pct": 83.7037
+    },
+    {
+      "clean_name": "Denis Dr\u0103gu\u015f",
+      "team": "Romania",
+      "role_bucket": "CF",
+      "minutes": 282,
+      "vaep_p90": 0.0546,
+      "vaep_off_p90": 0.0842,
+      "vaep_def_p90": -0.0296,
+      "total_xt_p90": 0.0677,
+      "pass_comp_pct": 64.2857
+    },
+    {
+      "clean_name": "Ricardo Rodr\u00edguez",
+      "team": "Switzerland",
+      "role_bucket": "CB",
+      "minutes": 864,
+      "vaep_p90": 0.0545,
+      "vaep_off_p90": 0.057,
+      "vaep_def_p90": -0.0025,
+      "total_xt_p90": 0.129,
+      "pass_comp_pct": 80.3313
+    },
+    {
+      "clean_name": "Montassar Talbi",
+      "team": "Tunisia",
+      "role_bucket": "CB",
+      "minutes": 295,
+      "vaep_p90": 0.0541,
+      "vaep_off_p90": 0.0552,
+      "vaep_def_p90": -0.0011,
+      "total_xt_p90": 0.0718,
+      "pass_comp_pct": 86.4662
+    },
+    {
+      "clean_name": "Ibrahima Konat\u00e9",
+      "team": "France",
+      "role_bucket": "CB",
+      "minutes": 320,
+      "vaep_p90": 0.0509,
+      "vaep_off_p90": 0.0832,
+      "vaep_def_p90": -0.0323,
+      "total_xt_p90": 0.2011,
+      "pass_comp_pct": 91.6667
+    },
+    {
+      "clean_name": "Dan Ndoye",
+      "team": "Switzerland",
+      "role_bucket": "FB",
+      "minutes": 401,
+      "vaep_p90": 0.0509,
+      "vaep_off_p90": 0.0689,
+      "vaep_def_p90": -0.018,
+      "total_xt_p90": 0.1884,
+      "pass_comp_pct": 78.3784
+    },
+    {
+      "clean_name": "Nathan Ak\u00e9",
+      "team": "Netherlands",
+      "role_bucket": "FB",
+      "minutes": 967,
+      "vaep_p90": 0.0505,
+      "vaep_off_p90": 0.0132,
+      "vaep_def_p90": 0.0373,
+      "total_xt_p90": 0.1126,
+      "pass_comp_pct": 90.6902
+    },
+    {
+      "clean_name": "Berat Djimsiti",
+      "team": "Albania",
+      "role_bucket": "CB",
+      "minutes": 286,
+      "vaep_p90": 0.049,
+      "vaep_off_p90": 0.0274,
+      "vaep_def_p90": 0.0216,
+      "total_xt_p90": 0.0324,
+      "pass_comp_pct": 90.2098
+    },
+    {
+      "clean_name": "Jakub Kiwior",
+      "team": "Poland",
+      "role_bucket": "CB",
+      "minutes": 656,
+      "vaep_p90": 0.0475,
+      "vaep_off_p90": 0.0518,
+      "vaep_def_p90": -0.0043,
+      "total_xt_p90": 0.1159,
+      "pass_comp_pct": 84.6154
+    },
+    {
+      "clean_name": "Otar Kakabadze",
+      "team": "Georgia",
+      "role_bucket": "FB",
+      "minutes": 369,
+      "vaep_p90": 0.0472,
+      "vaep_off_p90": 0.0126,
+      "vaep_def_p90": 0.0345,
+      "total_xt_p90": 0.1265,
+      "pass_comp_pct": 72.6744
+    },
+    {
+      "clean_name": "Sa\u0161a Luki\u0107",
+      "team": "Serbia",
+      "role_bucket": "CM",
+      "minutes": 457,
+      "vaep_p90": 0.0441,
+      "vaep_off_p90": 0.0333,
+      "vaep_def_p90": 0.0108,
+      "total_xt_p90": 0.064,
+      "pass_comp_pct": 91.3462
+    },
+    {
+      "clean_name": "Jack Hendry",
+      "team": "Scotland",
+      "role_bucket": "CB",
+      "minutes": 280,
+      "vaep_p90": 0.0436,
+      "vaep_off_p90": 0.0347,
+      "vaep_def_p90": 0.009,
+      "total_xt_p90": 0.0551,
+      "pass_comp_pct": 81.3953
+    },
+    {
+      "clean_name": "Kenan Yildiz",
+      "team": "Turkey",
+      "role_bucket": "AM/W",
+      "minutes": 339,
+      "vaep_p90": 0.0427,
+      "vaep_off_p90": 0.0479,
+      "vaep_def_p90": -0.0052,
+      "total_xt_p90": 0.1215,
+      "pass_comp_pct": 84.5455
+    },
+    {
+      "clean_name": "Azzedine Ounahi",
+      "team": "Morocco",
+      "role_bucket": "CM",
+      "minutes": 570,
+      "vaep_p90": 0.0409,
+      "vaep_off_p90": 0.0094,
+      "vaep_def_p90": 0.0315,
+      "total_xt_p90": 0.0953,
+      "pass_comp_pct": 82.7715
+    },
+    {
+      "clean_name": "Sofyan Amrabat",
+      "team": "Morocco",
+      "role_bucket": "CM",
+      "minutes": 687,
+      "vaep_p90": 0.0398,
+      "vaep_off_p90": 0.021,
+      "vaep_def_p90": 0.0188,
+      "total_xt_p90": 0.046,
+      "pass_comp_pct": 84.8297
+    },
+    {
+      "clean_name": "Jurri\u00ebn Timber",
+      "team": "Netherlands",
+      "role_bucket": "CB",
+      "minutes": 407,
+      "vaep_p90": 0.0381,
+      "vaep_off_p90": 0.054,
+      "vaep_def_p90": -0.0159,
+      "total_xt_p90": 0.1088,
+      "pass_comp_pct": 90.5063
+    },
+    {
+      "clean_name": "Jawad Yamiq",
+      "team": "Morocco",
+      "role_bucket": "CB",
+      "minutes": 323,
+      "vaep_p90": 0.0372,
+      "vaep_off_p90": 0.0429,
+      "vaep_def_p90": -0.0058,
+      "total_xt_p90": 0.0509,
+      "pass_comp_pct": 89.375
+    },
+    {
+      "clean_name": "Abdelkarim Fadlalla",
+      "team": "Qatar",
+      "role_bucket": "CB",
+      "minutes": 279,
+      "vaep_p90": 0.0363,
+      "vaep_off_p90": 0.1188,
+      "vaep_def_p90": -0.0825,
+      "total_xt_p90": 0.1743,
+      "pass_comp_pct": 79.1139
+    },
+    {
+      "clean_name": "Morteza Pouraliganji",
+      "team": "Iran",
+      "role_bucket": "CB",
+      "minutes": 297,
+      "vaep_p90": 0.0355,
+      "vaep_off_p90": 0.0575,
+      "vaep_def_p90": -0.022,
+      "total_xt_p90": 0.0867,
+      "pass_comp_pct": 72.6562
+    },
+    {
+      "clean_name": "Hwang In-Beom",
+      "team": "South Korea",
+      "role_bucket": "CM",
+      "minutes": 356,
+      "vaep_p90": 0.0352,
+      "vaep_off_p90": 0.0392,
+      "vaep_def_p90": -0.0041,
+      "total_xt_p90": 0.0789,
+      "pass_comp_pct": 80.5668
+    },
+    {
+      "clean_name": "Memphis Depay",
+      "team": "Netherlands",
+      "role_bucket": "CF",
+      "minutes": 762,
+      "vaep_p90": 0.0344,
+      "vaep_off_p90": 0.0788,
+      "vaep_def_p90": -0.0445,
+      "total_xt_p90": 0.2077,
+      "pass_comp_pct": 70.9898
+    },
+    {
+      "clean_name": "Denzel Dumfries",
+      "team": "Netherlands",
+      "role_bucket": "FB",
+      "minutes": 968,
+      "vaep_p90": 0.0338,
+      "vaep_off_p90": 0.0269,
+      "vaep_def_p90": 0.0069,
+      "total_xt_p90": 0.1408,
+      "pass_comp_pct": 75.9674
+    },
+    {
+      "clean_name": "Moon-Hwan Kim",
+      "team": "South Korea",
+      "role_bucket": "FB",
+      "minutes": 386,
+      "vaep_p90": 0.0325,
+      "vaep_off_p90": 0.0018,
+      "vaep_def_p90": 0.0307,
+      "total_xt_p90": 0.1221,
+      "pass_comp_pct": 84.7107
+    },
+    {
+      "clean_name": "Zambo Anguissa",
+      "team": "Cameroon",
+      "role_bucket": "CM",
+      "minutes": 272,
+      "vaep_p90": 0.0323,
+      "vaep_off_p90": 0.0298,
+      "vaep_def_p90": 0.0026,
+      "total_xt_p90": 0.045,
+      "pass_comp_pct": 85.8209
+    },
+    {
+      "clean_name": "Andrei Andonie",
+      "team": "Romania",
+      "role_bucket": "CB",
+      "minutes": 364,
+      "vaep_p90": 0.032,
+      "vaep_off_p90": 0.0053,
+      "vaep_def_p90": 0.0268,
+      "total_xt_p90": 0.0411,
+      "pass_comp_pct": 76.3514
+    },
+    {
+      "clean_name": "Abdou Diallo",
+      "team": "Senegal",
+      "role_bucket": "CB",
+      "minutes": 343,
+      "vaep_p90": 0.0314,
+      "vaep_off_p90": 0.0596,
+      "vaep_def_p90": -0.0282,
+      "total_xt_p90": 0.1164,
+      "pass_comp_pct": 77.5956
+    },
+    {
+      "clean_name": "Achraf Hakimi",
+      "team": "Morocco",
+      "role_bucket": "FB",
+      "minutes": 655,
+      "vaep_p90": 0.0303,
+      "vaep_off_p90": 0.0971,
+      "vaep_def_p90": -0.0668,
+      "total_xt_p90": 0.2199,
+      "pass_comp_pct": 82.6316
+    },
+    {
+      "clean_name": "Danilo Silva",
+      "team": "Brazil",
+      "role_bucket": "FB",
+      "minutes": 292,
+      "vaep_p90": 0.0294,
+      "vaep_off_p90": 0.0225,
+      "vaep_def_p90": 0.0068,
+      "total_xt_p90": 0.1332,
+      "pass_comp_pct": 86.8914
+    },
+    {
+      "clean_name": "Dennis Man",
+      "team": "Romania",
+      "role_bucket": "CM",
+      "minutes": 271,
+      "vaep_p90": 0.0289,
+      "vaep_off_p90": 0.0198,
+      "vaep_def_p90": 0.009,
+      "total_xt_p90": 0.1659,
+      "pass_comp_pct": 65.0
+    },
+    {
+      "clean_name": "Marcelo Brozovi\u0107",
+      "team": "Croatia",
+      "role_bucket": "CM",
+      "minutes": 806,
+      "vaep_p90": 0.0285,
+      "vaep_off_p90": 0.0965,
+      "vaep_def_p90": -0.0681,
+      "total_xt_p90": 0.0492,
+      "pass_comp_pct": 89.6792
+    },
+    {
+      "clean_name": "H\u00e9ctor Herrera",
+      "team": "Mexico",
+      "role_bucket": "CB",
+      "minutes": 290,
+      "vaep_p90": 0.0264,
+      "vaep_off_p90": 0.0038,
+      "vaep_def_p90": 0.0226,
+      "total_xt_p90": 0.131,
+      "pass_comp_pct": 86.911
+    },
+    {
+      "clean_name": "Selim Amallah",
+      "team": "Morocco",
+      "role_bucket": "CM",
+      "minutes": 406,
+      "vaep_p90": 0.0257,
+      "vaep_off_p90": -0.0668,
+      "vaep_def_p90": 0.0926,
+      "total_xt_p90": 0.026,
+      "pass_comp_pct": 79.5455
+    },
+    {
+      "clean_name": "Philipp Mwene",
+      "team": "Austria",
+      "role_bucket": "FB",
+      "minutes": 279,
+      "vaep_p90": 0.0257,
+      "vaep_off_p90": -0.007,
+      "vaep_def_p90": 0.0327,
+      "total_xt_p90": 0.1395,
+      "pass_comp_pct": 81.0606
+    },
+    {
+      "clean_name": "Timothy Castagne",
+      "team": "Belgium",
+      "role_bucket": "FB",
+      "minutes": 660,
+      "vaep_p90": 0.0246,
+      "vaep_off_p90": -0.0024,
+      "vaep_def_p90": 0.027,
+      "total_xt_p90": 0.0561,
+      "pass_comp_pct": 85.4762
+    },
+    {
+      "clean_name": "Przemys\u0142aw Frankowski",
+      "team": "Poland",
+      "role_bucket": "CM",
+      "minutes": 529,
+      "vaep_p90": 0.0235,
+      "vaep_off_p90": 0.0214,
+      "vaep_def_p90": 0.002,
+      "total_xt_p90": 0.1172,
+      "pass_comp_pct": 72.1393
+    },
+    {
+      "clean_name": "Antonee Robinson",
+      "team": "United States",
+      "role_bucket": "FB",
+      "minutes": 383,
+      "vaep_p90": 0.0232,
+      "vaep_off_p90": 0.0203,
+      "vaep_def_p90": 0.0029,
+      "total_xt_p90": 0.2048,
+      "pass_comp_pct": 72.9167
+    },
+    {
+      "clean_name": "William Saliba",
+      "team": "France",
+      "role_bucket": "CB",
+      "minutes": 633,
+      "vaep_p90": 0.0232,
+      "vaep_off_p90": 0.0144,
+      "vaep_def_p90": 0.0088,
+      "total_xt_p90": 0.0501,
+      "pass_comp_pct": 96.0199
+    },
+    {
+      "clean_name": "Phil Foden",
+      "team": "England",
+      "role_bucket": "AM/W",
+      "minutes": 738,
+      "vaep_p90": 0.0222,
+      "vaep_off_p90": 0.0415,
+      "vaep_def_p90": -0.0193,
+      "total_xt_p90": 0.1491,
+      "pass_comp_pct": 82.0774
+    },
+    {
+      "clean_name": "Jan Bednarek",
+      "team": "Poland",
+      "role_bucket": "CB",
+      "minutes": 294,
+      "vaep_p90": 0.0184,
+      "vaep_off_p90": -0.0765,
+      "vaep_def_p90": 0.0949,
+      "total_xt_p90": 0.0472,
+      "pass_comp_pct": 88.0734
+    },
+    {
+      "clean_name": "Nuno Mendes",
+      "team": "Portugal",
+      "role_bucket": "FB",
+      "minutes": 470,
+      "vaep_p90": 0.0179,
+      "vaep_off_p90": 0.1803,
+      "vaep_def_p90": -0.1624,
+      "total_xt_p90": 0.1792,
+      "pass_comp_pct": 88.7218
+    },
+    {
+      "clean_name": "Florian Grillitsch",
+      "team": "Austria",
+      "role_bucket": "CM",
+      "minutes": 288,
+      "vaep_p90": 0.0145,
+      "vaep_off_p90": 0.0173,
+      "vaep_def_p90": -0.0029,
+      "total_xt_p90": 0.1239,
+      "pass_comp_pct": 86.6337
+    },
+    {
+      "clean_name": "Mohammed Kanoo",
+      "team": "Saudi Arabia",
+      "role_bucket": "CF",
+      "minutes": 297,
+      "vaep_p90": 0.0133,
+      "vaep_off_p90": -0.0294,
+      "vaep_def_p90": 0.0427,
+      "total_xt_p90": 0.0592,
+      "pass_comp_pct": 81.3793
+    },
+    {
+      "clean_name": "Junya Ito",
+      "team": "Japan",
+      "role_bucket": "AM/W",
+      "minutes": 346,
+      "vaep_p90": 0.0133,
+      "vaep_off_p90": 0.0016,
+      "vaep_def_p90": 0.0117,
+      "total_xt_p90": 0.1979,
+      "pass_comp_pct": 64.2857
+    },
+    {
+      "clean_name": "Maya Yoshida",
+      "team": "Japan",
+      "role_bucket": "CB",
+      "minutes": 414,
+      "vaep_p90": 0.0113,
+      "vaep_off_p90": 0.1711,
+      "vaep_def_p90": -0.1598,
+      "total_xt_p90": 0.0532,
+      "pass_comp_pct": 88.5463
+    },
+    {
+      "clean_name": "Kamil Glik",
+      "team": "Poland",
+      "role_bucket": "CB",
+      "minutes": 387,
+      "vaep_p90": 0.0088,
+      "vaep_off_p90": 0.0095,
+      "vaep_def_p90": -0.0007,
+      "total_xt_p90": 0.019,
+      "pass_comp_pct": 93.8462
+    },
+    {
+      "clean_name": "Yassine Meriah",
+      "team": "Tunisia",
+      "role_bucket": "CB",
+      "minutes": 288,
+      "vaep_p90": 0.0086,
+      "vaep_off_p90": 0.0413,
+      "vaep_def_p90": -0.0326,
+      "total_xt_p90": 0.0607,
+      "pass_comp_pct": 82.1429
+    },
+    {
+      "clean_name": "Marc Cucurella",
+      "team": "Spain",
+      "role_bucket": "FB",
+      "minutes": 569,
+      "vaep_p90": 0.0067,
+      "vaep_off_p90": -0.006,
+      "vaep_def_p90": 0.0127,
+      "total_xt_p90": 0.0789,
+      "pass_comp_pct": 91.3043
+    },
+    {
+      "clean_name": "Fabian Rieder",
+      "team": "Switzerland",
+      "role_bucket": "AM/W",
+      "minutes": 296,
+      "vaep_p90": 0.0058,
+      "vaep_off_p90": -0.0273,
+      "vaep_def_p90": 0.0331,
+      "total_xt_p90": 0.2151,
+      "pass_comp_pct": 64.6552
+    },
+    {
+      "clean_name": "Nico Elvedi",
+      "team": "Switzerland",
+      "role_bucket": "CB",
+      "minutes": 284,
+      "vaep_p90": 0.0041,
+      "vaep_off_p90": 0.0176,
+      "vaep_def_p90": -0.0135,
+      "total_xt_p90": 0.0535,
+      "pass_comp_pct": 91.4773
+    },
+    {
+      "clean_name": "Joakim M\u00e6hle",
+      "team": "Denmark",
+      "role_bucket": "FB",
+      "minutes": 650,
+      "vaep_p90": 0.0031,
+      "vaep_off_p90": 0.0137,
+      "vaep_def_p90": -0.0106,
+      "total_xt_p90": 0.1077,
+      "pass_comp_pct": 82.6979
+    },
+    {
+      "clean_name": "Nicola Zalewski",
+      "team": "Poland",
+      "role_bucket": "FB",
+      "minutes": 316,
+      "vaep_p90": 0.0,
+      "vaep_off_p90": 0.0466,
+      "vaep_def_p90": -0.0465,
+      "total_xt_p90": 0.1375,
+      "pass_comp_pct": 73.5537
+    },
+    {
+      "clean_name": "Thomas Partey",
+      "team": "Ghana",
+      "role_bucket": "CM",
+      "minutes": 299,
+      "vaep_p90": 0.0,
+      "vaep_off_p90": 0.0274,
+      "vaep_def_p90": -0.0274,
+      "total_xt_p90": 0.1064,
+      "pass_comp_pct": 84.5304
+    },
+    {
+      "clean_name": "Adam Gnezda \u010cerin",
+      "team": "Slovenia",
+      "role_bucket": "CM",
+      "minutes": 408,
+      "vaep_p90": -0.0005,
+      "vaep_off_p90": -0.0176,
+      "vaep_def_p90": 0.0171,
+      "total_xt_p90": 0.0727,
+      "pass_comp_pct": 78.7879
+    },
+    {
+      "clean_name": "Idrissa Gueye",
+      "team": "Senegal",
+      "role_bucket": "AM/W",
+      "minutes": 290,
+      "vaep_p90": -0.0018,
+      "vaep_off_p90": -0.0454,
+      "vaep_def_p90": 0.0437,
+      "total_xt_p90": 0.0667,
+      "pass_comp_pct": 80.916
+    },
+    {
+      "clean_name": "Noussair Mazraoui",
+      "team": "Morocco",
+      "role_bucket": "FB",
+      "minutes": 464,
+      "vaep_p90": -0.0032,
+      "vaep_off_p90": -0.0001,
+      "vaep_def_p90": -0.0031,
+      "total_xt_p90": 0.1074,
+      "pass_comp_pct": 85.0746
+    },
+    {
+      "clean_name": "Grzegorz Krychowiak",
+      "team": "Poland",
+      "role_bucket": "CM",
+      "minutes": 338,
+      "vaep_p90": -0.004,
+      "vaep_off_p90": -0.0141,
+      "vaep_def_p90": 0.0101,
+      "total_xt_p90": 0.0575,
+      "pass_comp_pct": 76.378
+    },
+    {
+      "clean_name": "Pervis Estupi\u00f1\u00e1n",
+      "team": "Ecuador",
+      "role_bucket": "FB",
+      "minutes": 287,
+      "vaep_p90": -0.0057,
+      "vaep_off_p90": 0.0627,
+      "vaep_def_p90": -0.0684,
+      "total_xt_p90": 0.2611,
+      "pass_comp_pct": 78.0749
+    },
+    {
+      "clean_name": "Jackson Irvine",
+      "team": "Australia",
+      "role_bucket": "CF",
+      "minutes": 372,
+      "vaep_p90": -0.009,
+      "vaep_off_p90": -0.0218,
+      "vaep_def_p90": 0.0128,
+      "total_xt_p90": 0.0474,
+      "pass_comp_pct": 82.9457
+    },
+    {
+      "clean_name": "Leandro Trossard",
+      "team": "Belgium",
+      "role_bucket": "AM/W",
+      "minutes": 272,
+      "vaep_p90": -0.0113,
+      "vaep_off_p90": 0.0187,
+      "vaep_def_p90": -0.03,
+      "total_xt_p90": 0.2026,
+      "pass_comp_pct": 78.4615
+    },
+    {
+      "clean_name": "Hidemasa Morita",
+      "team": "Japan",
+      "role_bucket": "CM",
+      "minutes": 290,
+      "vaep_p90": -0.0156,
+      "vaep_off_p90": -0.0113,
+      "vaep_def_p90": -0.0043,
+      "total_xt_p90": 0.0993,
+      "pass_comp_pct": 79.5031
+    },
+    {
+      "clean_name": "Borna Sosa",
+      "team": "Croatia",
+      "role_bucket": "FB",
+      "minutes": 444,
+      "vaep_p90": -0.0159,
+      "vaep_off_p90": 0.0377,
+      "vaep_def_p90": -0.0536,
+      "total_xt_p90": 0.1583,
+      "pass_comp_pct": 80.2158
+    },
+    {
+      "clean_name": "Kobbie Mainoo",
+      "team": "England",
+      "role_bucket": "CM",
+      "minutes": 372,
+      "vaep_p90": -0.0204,
+      "vaep_off_p90": -0.0104,
+      "vaep_def_p90": -0.01,
+      "total_xt_p90": 0.0062,
+      "pass_comp_pct": 90.6404
+    },
+    {
+      "clean_name": "Nicol\u00e1s Tagliafico",
+      "team": "Argentina",
+      "role_bucket": "FB",
+      "minutes": 378,
+      "vaep_p90": -0.0207,
+      "vaep_off_p90": -0.073,
+      "vaep_def_p90": 0.0523,
+      "total_xt_p90": 0.0554,
+      "pass_comp_pct": 84.0659
+    },
+    {
+      "clean_name": "Yannick Carrasco",
+      "team": "Belgium",
+      "role_bucket": "AM/W",
+      "minutes": 334,
+      "vaep_p90": -0.0207,
+      "vaep_off_p90": -0.005,
+      "vaep_def_p90": -0.0157,
+      "total_xt_p90": 0.1609,
+      "pass_comp_pct": 85.9155
+    },
+    {
+      "clean_name": "Giovanni Di Lorenzo",
+      "team": "Italy",
+      "role_bucket": "FB",
+      "minutes": 380,
+      "vaep_p90": -0.0243,
+      "vaep_off_p90": -0.0389,
+      "vaep_def_p90": 0.0146,
+      "total_xt_p90": 0.1277,
+      "pass_comp_pct": 88.162
+    },
+    {
+      "clean_name": "Philipp Lienhart",
+      "team": "Austria",
+      "role_bucket": "CB",
+      "minutes": 307,
+      "vaep_p90": -0.0244,
+      "vaep_off_p90": -0.0178,
+      "vaep_def_p90": -0.0066,
+      "total_xt_p90": 0.0699,
+      "pass_comp_pct": 87.3563
+    },
+    {
+      "clean_name": "D\u00e1vid Hancko",
+      "team": "Slovakia",
+      "role_bucket": "FB",
+      "minutes": 377,
+      "vaep_p90": -0.0245,
+      "vaep_off_p90": 0.0114,
+      "vaep_def_p90": -0.0359,
+      "total_xt_p90": 0.087,
+      "pass_comp_pct": 72.3404
+    },
+    {
+      "clean_name": "Pedro Correia",
+      "team": "Qatar",
+      "role_bucket": "CB",
+      "minutes": 272,
+      "vaep_p90": -0.0245,
+      "vaep_off_p90": -0.0501,
+      "vaep_def_p90": 0.0256,
+      "total_xt_p90": 0.0095,
+      "pass_comp_pct": 72.1739
+    },
+    {
+      "clean_name": "Konrad Laimer",
+      "team": "Austria",
+      "role_bucket": "CM",
+      "minutes": 358,
+      "vaep_p90": -0.0249,
+      "vaep_off_p90": -0.0245,
+      "vaep_def_p90": -0.0004,
+      "total_xt_p90": 0.0437,
+      "pass_comp_pct": 88.3598
+    },
+    {
+      "clean_name": "Lisandro Mart\u00ednez",
+      "team": "Argentina",
+      "role_bucket": "CB",
+      "minutes": 322,
+      "vaep_p90": -0.0252,
+      "vaep_off_p90": -0.0305,
+      "vaep_def_p90": 0.0053,
+      "total_xt_p90": 0.0674,
+      "pass_comp_pct": 85.7143
+    },
+    {
+      "clean_name": "Jaka Bijol",
+      "team": "Slovenia",
+      "role_bucket": "CB",
+      "minutes": 408,
+      "vaep_p90": -0.029,
+      "vaep_off_p90": -0.0463,
+      "vaep_def_p90": 0.0173,
+      "total_xt_p90": 0.0288,
+      "pass_comp_pct": 80.292
+    },
+    {
+      "clean_name": "Nampalys Mendy",
+      "team": "Senegal",
+      "role_bucket": "CM",
+      "minutes": 284,
+      "vaep_p90": -0.0297,
+      "vaep_off_p90": -0.0508,
+      "vaep_def_p90": 0.021,
+      "total_xt_p90": 0.0135,
+      "pass_comp_pct": 89.5062
+    },
+    {
+      "clean_name": "Sergio Burgos",
+      "team": "Spain",
+      "role_bucket": "CM",
+      "minutes": 378,
+      "vaep_p90": -0.0364,
+      "vaep_off_p90": 0.1422,
+      "vaep_def_p90": -0.1786,
+      "total_xt_p90": 0.0918,
+      "pass_comp_pct": 91.3793
+    },
+    {
+      "clean_name": "Kye Rowles",
+      "team": "Australia",
+      "role_bucket": "CB",
+      "minutes": 376,
+      "vaep_p90": -0.0369,
+      "vaep_off_p90": 0.0023,
+      "vaep_def_p90": -0.0392,
+      "total_xt_p90": 0.0326,
+      "pass_comp_pct": 87.1795
+    },
+    {
+      "clean_name": "Andr\u00e1s Sch\u00e4fer",
+      "team": "Hungary",
+      "role_bucket": "CM",
+      "minutes": 351,
+      "vaep_p90": -0.0374,
+      "vaep_off_p90": -0.0164,
+      "vaep_def_p90": -0.021,
+      "total_xt_p90": 0.0525,
+      "pass_comp_pct": 84.5161
+    },
+    {
+      "clean_name": "Angelo Qui\u00f1\u00f3nez",
+      "team": "Ecuador",
+      "role_bucket": "FB",
+      "minutes": 274,
+      "vaep_p90": -0.0403,
+      "vaep_off_p90": 0.0279,
+      "vaep_def_p90": -0.0682,
+      "total_xt_p90": 0.1247,
+      "pass_comp_pct": 75.1938
+    },
+    {
+      "clean_name": "Jin-Su Kim",
+      "team": "South Korea",
+      "role_bucket": "FB",
+      "minutes": 328,
+      "vaep_p90": -0.0411,
+      "vaep_off_p90": -0.0339,
+      "vaep_def_p90": -0.0072,
+      "total_xt_p90": 0.1724,
+      "pass_comp_pct": 72.3404
+    },
+    {
+      "clean_name": "Marko Arnautovi\u0107",
+      "team": "Austria",
+      "role_bucket": "CF",
+      "minutes": 286,
+      "vaep_p90": -0.0531,
+      "vaep_off_p90": -0.0075,
+      "vaep_def_p90": -0.0456,
+      "total_xt_p90": -0.0703,
+      "pass_comp_pct": 69.6429
+    },
+    {
+      "clean_name": "Robin Hran\u00e1\u010d",
+      "team": "Czech Republic",
+      "role_bucket": "CB",
+      "minutes": 285,
+      "vaep_p90": -0.0532,
+      "vaep_off_p90": -0.0781,
+      "vaep_def_p90": 0.0249,
+      "total_xt_p90": 0.0632,
+      "pass_comp_pct": 86.9565
+    },
+    {
+      "clean_name": "Nayef Aguerd",
+      "team": "Morocco",
+      "role_bucket": "CB",
+      "minutes": 353,
+      "vaep_p90": -0.0578,
+      "vaep_off_p90": -0.0511,
+      "vaep_def_p90": -0.0067,
+      "total_xt_p90": 0.0476,
+      "pass_comp_pct": 86.3636
+    },
+    {
+      "clean_name": "Juraj Kucka",
+      "team": "Slovakia",
+      "role_bucket": "CM",
+      "minutes": 347,
+      "vaep_p90": -0.0601,
+      "vaep_off_p90": -0.0323,
+      "vaep_def_p90": -0.0278,
+      "total_xt_p90": 0.0754,
+      "pass_comp_pct": 76.0
+    },
+    {
+      "clean_name": "Jes\u00fas Vasconcelos",
+      "team": "Mexico",
+      "role_bucket": "FB",
+      "minutes": 290,
+      "vaep_p90": -0.0663,
+      "vaep_off_p90": -0.0527,
+      "vaep_def_p90": -0.0137,
+      "total_xt_p90": 0.0536,
+      "pass_comp_pct": 70.2899
+    },
+    {
+      "clean_name": "Jae-Sung Lee",
+      "team": "South Korea",
+      "role_bucket": "AM/W",
+      "minutes": 368,
+      "vaep_p90": -0.0679,
+      "vaep_off_p90": -0.0804,
+      "vaep_def_p90": 0.0124,
+      "total_xt_p90": -0.0148,
+      "pass_comp_pct": 83.5443
+    },
+    {
+      "clean_name": "Nouhou Tolo",
+      "team": "Cameroon",
+      "role_bucket": "FB",
+      "minutes": 283,
+      "vaep_p90": -0.0695,
+      "vaep_off_p90": -0.0545,
+      "vaep_def_p90": -0.0149,
+      "total_xt_p90": 0.03,
+      "pass_comp_pct": 76.4151
+    },
+    {
+      "clean_name": "Daichi Kamada",
+      "team": "Japan",
+      "role_bucket": "AM/W",
+      "minutes": 323,
+      "vaep_p90": -0.0737,
+      "vaep_off_p90": -0.0723,
+      "vaep_def_p90": -0.0014,
+      "total_xt_p90": 0.0449,
+      "pass_comp_pct": 79.8077
+    },
+    {
+      "clean_name": "Bartosz Bereszy\u0144ski",
+      "team": "Poland",
+      "role_bucket": "FB",
+      "minutes": 359,
+      "vaep_p90": -0.0779,
+      "vaep_off_p90": -0.0722,
+      "vaep_def_p90": -0.0057,
+      "total_xt_p90": 0.0434,
+      "pass_comp_pct": 80.2632
+    },
+    {
+      "clean_name": "Marcos Acu\u00f1a",
+      "team": "Argentina",
+      "role_bucket": "FB",
+      "minutes": 392,
+      "vaep_p90": -0.0853,
+      "vaep_off_p90": -0.0833,
+      "vaep_def_p90": -0.002,
+      "total_xt_p90": 0.1398,
+      "pass_comp_pct": 78.341
+    },
+    {
+      "clean_name": "Jo\u00e3o Gon\u00e7alves",
+      "team": "Portugal",
+      "role_bucket": "CM",
+      "minutes": 366,
+      "vaep_p90": -0.0867,
+      "vaep_off_p90": -0.0581,
+      "vaep_def_p90": -0.0286,
+      "total_xt_p90": 0.0505,
+      "pass_comp_pct": 89.3023
+    },
+    {
+      "clean_name": "Aziz Behich",
+      "team": "Australia",
+      "role_bucket": "FB",
+      "minutes": 386,
+      "vaep_p90": -0.0891,
+      "vaep_off_p90": -0.0277,
+      "vaep_def_p90": -0.0613,
+      "total_xt_p90": 0.1118,
+      "pass_comp_pct": 75.4902
+    },
+    {
+      "clean_name": "Aleksandar Mitrovi\u0107",
+      "team": "Serbia",
+      "role_bucket": "CF",
+      "minutes": 517,
+      "vaep_p90": -0.0921,
+      "vaep_off_p90": -0.0853,
+      "vaep_def_p90": -0.0068,
+      "total_xt_p90": 0.0044,
+      "pass_comp_pct": 77.1186
+    },
+    {
+      "clean_name": "Joel Campbell",
+      "team": "Costa Rica",
+      "role_bucket": "CF",
+      "minutes": 294,
+      "vaep_p90": -0.0922,
+      "vaep_off_p90": -0.0327,
+      "vaep_def_p90": -0.0595,
+      "total_xt_p90": 0.0671,
+      "pass_comp_pct": 76.6423
+    },
+    {
+      "clean_name": "Peter Pekar\u00edk",
+      "team": "Slovakia",
+      "role_bucket": "FB",
+      "minutes": 372,
+      "vaep_p90": -0.0996,
+      "vaep_off_p90": -0.1216,
+      "vaep_def_p90": 0.022,
+      "total_xt_p90": 0.1063,
+      "pass_comp_pct": 86.7188
+    },
+    {
+      "clean_name": "Radu Dr\u0103gu\u0219in",
+      "team": "Romania",
+      "role_bucket": "CB",
+      "minutes": 375,
+      "vaep_p90": -0.1088,
+      "vaep_off_p90": -0.035,
+      "vaep_def_p90": -0.0737,
+      "total_xt_p90": 0.0358,
+      "pass_comp_pct": 82.8829
+    },
+    {
+      "clean_name": "Amadou Onana",
+      "team": "Belgium",
+      "role_bucket": "CM",
+      "minutes": 486,
+      "vaep_p90": -0.1101,
+      "vaep_off_p90": -0.1343,
+      "vaep_def_p90": 0.0241,
+      "total_xt_p90": 0.0219,
+      "pass_comp_pct": 90.9699
+    },
+    {
+      "clean_name": "Cristiano Ronaldo",
+      "team": "Portugal",
+      "role_bucket": "CF",
+      "minutes": 786,
+      "vaep_p90": -0.1151,
+      "vaep_off_p90": 0.0313,
+      "vaep_def_p90": -0.1464,
+      "total_xt_p90": 0.0271,
+      "pass_comp_pct": 79.0576
+    },
+    {
+      "clean_name": "Aaron Ramsey",
+      "team": "Wales",
+      "role_bucket": "CM",
+      "minutes": 276,
+      "vaep_p90": -0.144,
+      "vaep_off_p90": -0.1312,
+      "vaep_def_p90": -0.0128,
+      "total_xt_p90": -0.0023,
+      "pass_comp_pct": 78.1818
+    },
+    {
+      "clean_name": "Firas Albirakan",
+      "team": "Saudi Arabia",
+      "role_bucket": "CM",
+      "minutes": 281,
+      "vaep_p90": -0.149,
+      "vaep_off_p90": -0.0799,
+      "vaep_def_p90": -0.0691,
+      "total_xt_p90": -0.0198,
+      "pass_comp_pct": 66.6667
+    },
+    {
+      "clean_name": "Jonas Wind",
+      "team": "Denmark",
+      "role_bucket": "CF",
+      "minutes": 309,
+      "vaep_p90": -0.1613,
+      "vaep_off_p90": -0.1723,
+      "vaep_def_p90": 0.011,
+      "total_xt_p90": 0.0863,
+      "pass_comp_pct": 80.6122
+    },
+    {
+      "clean_name": "Marcus Thuram",
+      "team": "France",
+      "role_bucket": "CF",
+      "minutes": 416,
+      "vaep_p90": -0.172,
+      "vaep_off_p90": -0.172,
+      "vaep_def_p90": 0.0,
+      "total_xt_p90": 0.0462,
+      "pass_comp_pct": 77.2277
+    },
+    {
+      "clean_name": "Andra\u017e \u0160porar",
+      "team": "Slovenia",
+      "role_bucket": "CF",
+      "minutes": 345,
+      "vaep_p90": -0.1789,
+      "vaep_off_p90": -0.1668,
+      "vaep_def_p90": -0.0122,
+      "total_xt_p90": 0.0185,
+      "pass_comp_pct": 67.6471
+    },
+    {
+      "clean_name": "Benjamin \u0160e\u0161ko",
+      "team": "Slovenia",
+      "role_bucket": "CF",
+      "minutes": 424,
+      "vaep_p90": -0.1981,
+      "vaep_off_p90": -0.1912,
+      "vaep_def_p90": -0.0069,
+      "total_xt_p90": 0.0238,
+      "pass_comp_pct": 65.9091
+    },
+    {
+      "clean_name": "Steven Bergwijn",
+      "team": "Netherlands",
+      "role_bucket": "CF",
+      "minutes": 307,
+      "vaep_p90": -0.2004,
+      "vaep_off_p90": -0.1974,
+      "vaep_def_p90": -0.003,
+      "total_xt_p90": 0.1127,
+      "pass_comp_pct": 86.8852
+    },
+    {
+      "clean_name": "Thomas M\u00fcller",
+      "team": "Germany",
+      "role_bucket": "AM/W",
+      "minutes": 355,
+      "vaep_p90": -0.2512,
+      "vaep_off_p90": -0.2323,
+      "vaep_def_p90": -0.0189,
+      "total_xt_p90": 0.1954,
+      "pass_comp_pct": 76.6667
+    },
+    {
+      "clean_name": "Romelu Menama",
+      "team": "Belgium",
+      "role_bucket": "CF",
+      "minutes": 410,
+      "vaep_p90": -0.2685,
+      "vaep_off_p90": -0.2574,
+      "vaep_def_p90": -0.0111,
+      "total_xt_p90": -0.0412,
+      "pass_comp_pct": 67.6923
+    },
+    {
+      "clean_name": "Lautaro Mart\u00ednez",
+      "team": "Argentina",
+      "role_bucket": "CF",
+      "minutes": 273,
+      "vaep_p90": -0.3808,
+      "vaep_off_p90": -0.2213,
+      "vaep_def_p90": -0.1595,
+      "total_xt_p90": 0.0316,
+      "pass_comp_pct": 73.0159
+    },
+    {
+      "clean_name": "Rasmus H\u00f8jlund",
+      "team": "Denmark",
+      "role_bucket": "CF",
+      "minutes": 278,
+      "vaep_p90": -0.4109,
+      "vaep_off_p90": -0.3894,
+      "vaep_def_p90": -0.0215,
+      "total_xt_p90": -0.0379,
+      "pass_comp_pct": 79.6296
+    }
+  ],
+  "super_subs": [
+    {
+      "clean_name": "Romelu Menama",
+      "team": "Belgium",
+      "sub_apps": 2,
+      "sub_mins": 62.3,
+      "xg_p30": 0.811,
+      "press_p30": 3.852,
+      "prog_p30": 0.0,
+      "sub_goals": 0,
+      "super_sub_index": 3.438
+    },
+    {
+      "clean_name": "Exequiel Palacios",
+      "team": "Bayer Leverkusen",
+      "sub_apps": 3,
+      "sub_mins": 76.633,
+      "xg_p30": 0.334,
+      "press_p30": 7.047,
+      "prog_p30": 5.089,
+      "sub_goals": 1,
+      "super_sub_index": 2.219
+    },
+    {
+      "clean_name": "Lovro Majer",
+      "team": "Croatia",
+      "sub_apps": 5,
+      "sub_mins": 62.983,
+      "xg_p30": 0.349,
+      "press_p30": 7.621,
+      "prog_p30": 0.953,
+      "sub_goals": 1,
+      "super_sub_index": 1.576
+    },
+    {
+      "clean_name": "Donyell Malen",
+      "team": "Netherlands",
+      "sub_apps": 2,
+      "sub_mins": 82.283,
+      "xg_p30": 0.408,
+      "press_p30": 1.823,
+      "prog_p30": 2.188,
+      "sub_goals": 2,
+      "super_sub_index": 1.575
+    },
+    {
+      "clean_name": "Lautaro Mart\u00ednez",
+      "team": "Argentina",
+      "sub_apps": 3,
+      "sub_mins": 65.0,
+      "xg_p30": 0.428,
+      "press_p30": 2.769,
+      "prog_p30": 0.923,
+      "sub_goals": 0,
+      "super_sub_index": 1.532
+    },
+    {
+      "clean_name": "Florian Wirtz",
+      "team": "Bayer Leverkusen",
+      "sub_apps": 6,
+      "sub_mins": 196.517,
+      "xg_p30": 0.201,
+      "press_p30": 9.618,
+      "prog_p30": 2.901,
+      "sub_goals": 3,
+      "super_sub_index": 1.363
+    },
+    {
+      "clean_name": "Adam Hlo\u017eek",
+      "team": "Bayer Leverkusen",
+      "sub_apps": 18,
+      "sub_mins": 168.8,
+      "xg_p30": 0.267,
+      "press_p30": 8.175,
+      "prog_p30": 1.066,
+      "sub_goals": 1,
+      "super_sub_index": 1.228
+    },
+    {
+      "clean_name": "Randal Kolo Muani",
+      "team": "France",
+      "sub_apps": 5,
+      "sub_mins": 144.75,
+      "xg_p30": 0.21,
+      "press_p30": 11.399,
+      "prog_p30": 0.829,
+      "sub_goals": 1,
+      "super_sub_index": 1.186
+    },
+    {
+      "clean_name": "Bruno Guimar\u00e3es",
+      "team": "Brazil",
+      "sub_apps": 2,
+      "sub_mins": 82.917,
+      "xg_p30": 0.234,
+      "press_p30": 3.618,
+      "prog_p30": 3.98,
+      "sub_goals": 0,
+      "super_sub_index": 1.18
+    },
+    {
+      "clean_name": "Diogo Jota",
+      "team": "Portugal",
+      "sub_apps": 3,
+      "sub_mins": 81.233,
+      "xg_p30": 0.26,
+      "press_p30": 7.755,
+      "prog_p30": 1.108,
+      "sub_goals": 0,
+      "super_sub_index": 1.16
+    },
+    {
+      "clean_name": "Muhammed Akt\u00fcrko\u011flu",
+      "team": "Turkey",
+      "sub_apps": 4,
+      "sub_mins": 70.183,
+      "xg_p30": 0.277,
+      "press_p30": 5.557,
+      "prog_p30": 1.282,
+      "sub_goals": 1,
+      "super_sub_index": 1.076
+    },
+    {
+      "clean_name": "Michael Gregoritsch",
+      "team": "Austria",
+      "sub_apps": 3,
+      "sub_mins": 83.033,
+      "xg_p30": 0.296,
+      "press_p30": 4.697,
+      "prog_p30": 1.084,
+      "sub_goals": 1,
+      "super_sub_index": 1.059
+    },
+    {
+      "clean_name": "Jeremie Frimpong",
+      "team": "Bayer Leverkusen",
+      "sub_apps": 4,
+      "sub_mins": 99.95,
+      "xg_p30": 0.285,
+      "press_p30": 6.003,
+      "prog_p30": 0.6,
+      "sub_goals": 2,
+      "super_sub_index": 1.031
+    },
+    {
+      "clean_name": "Victor Boniface",
+      "team": "Bayer Leverkusen",
+      "sub_apps": 5,
+      "sub_mins": 130.1,
+      "xg_p30": 0.26,
+      "press_p30": 6.918,
+      "prog_p30": 0.461,
+      "sub_goals": 2,
+      "super_sub_index": 0.961
+    },
+    {
+      "clean_name": "Roman Yaremchuk",
+      "team": "Ukraine",
+      "sub_apps": 2,
+      "sub_mins": 60.367,
+      "xg_p30": 0.263,
+      "press_p30": 5.964,
+      "prog_p30": 0.497,
+      "sub_goals": 1,
+      "super_sub_index": 0.893
+    },
+    {
+      "clean_name": "Carlos Barrag\u00e1n",
+      "team": "Spain",
+      "sub_apps": 2,
+      "sub_mins": 73.933,
+      "xg_p30": 0.182,
+      "press_p30": 1.623,
+      "prog_p30": 4.869,
+      "sub_goals": 1,
+      "super_sub_index": 0.89
+    },
+    {
+      "clean_name": "Niclas F\u00fcllkrug",
+      "team": "Germany",
+      "sub_apps": 8,
+      "sub_mins": 244.6,
+      "xg_p30": 0.297,
+      "press_p30": 3.434,
+      "prog_p30": 0.736,
+      "sub_goals": 4,
+      "super_sub_index": 0.879
+    },
+    {
+      "clean_name": "Jonas Hofmann",
+      "team": "Bayer Leverkusen",
+      "sub_apps": 6,
+      "sub_mins": 113.483,
+      "xg_p30": 0.175,
+      "press_p30": 6.873,
+      "prog_p30": 2.115,
+      "sub_goals": 0,
+      "super_sub_index": 0.824
+    },
+    {
+      "clean_name": "Florian Wirtz",
+      "team": "Germany",
+      "sub_apps": 2,
+      "sub_mins": 63.9,
+      "xg_p30": 0.122,
+      "press_p30": 7.042,
+      "prog_p30": 3.286,
+      "sub_goals": 1,
+      "super_sub_index": 0.786
+    },
+    {
+      "clean_name": "Ritsu Doan",
+      "team": "Japan",
+      "sub_apps": 2,
+      "sub_mins": 79.367,
+      "xg_p30": 0.191,
+      "press_p30": 7.182,
+      "prog_p30": 1.134,
+      "sub_goals": 2,
+      "super_sub_index": 0.755
+    },
+    {
+      "clean_name": "Luka Su\u010di\u0107",
+      "team": "Croatia",
+      "sub_apps": 2,
+      "sub_mins": 83.133,
+      "xg_p30": 0.107,
+      "press_p30": 7.217,
+      "prog_p30": 3.248,
+      "sub_goals": 0,
+      "super_sub_index": 0.72
+    },
+    {
+      "clean_name": "Nathan Tella",
+      "team": "Bayer Leverkusen",
+      "sub_apps": 16,
+      "sub_mins": 294.083,
+      "xg_p30": 0.168,
+      "press_p30": 5.305,
+      "prog_p30": 2.142,
+      "sub_goals": 2,
+      "super_sub_index": 0.65
+    },
+    {
+      "clean_name": "Gustavo Molano",
+      "team": "Bayer Leverkusen",
+      "sub_apps": 7,
+      "sub_mins": 68.633,
+      "xg_p30": 0.033,
+      "press_p30": 9.179,
+      "prog_p30": 3.934,
+      "sub_goals": 0,
+      "super_sub_index": 0.648
+    },
+    {
+      "clean_name": "Marcus Rashford",
+      "team": "England",
+      "sub_apps": 4,
+      "sub_mins": 94.067,
+      "xg_p30": 0.23,
+      "press_p30": 3.508,
+      "prog_p30": 1.276,
+      "sub_goals": 1,
+      "super_sub_index": 0.64
+    },
+    {
+      "clean_name": "Leandro Paredes",
+      "team": "Argentina",
+      "sub_apps": 2,
+      "sub_mins": 73.917,
+      "xg_p30": 0.0,
+      "press_p30": 4.87,
+      "prog_p30": 6.9,
+      "sub_goals": 0,
+      "super_sub_index": 0.631
+    },
+    {
+      "clean_name": "Amine Adli",
+      "team": "Bayer Leverkusen",
+      "sub_apps": 15,
+      "sub_mins": 384.383,
+      "xg_p30": 0.137,
+      "press_p30": 7.336,
+      "prog_p30": 1.717,
+      "sub_goals": 2,
+      "super_sub_index": 0.597
+    },
+    {
+      "clean_name": "Haji Wright",
+      "team": "United States",
+      "sub_apps": 3,
+      "sub_mins": 77.75,
+      "xg_p30": 0.219,
+      "press_p30": 4.63,
+      "prog_p30": 0.772,
+      "sub_goals": 1,
+      "super_sub_index": 0.595
+    },
+    {
+      "clean_name": "Zakaria Aboukhlal",
+      "team": "Morocco",
+      "sub_apps": 4,
+      "sub_mins": 98.533,
+      "xg_p30": 0.182,
+      "press_p30": 5.176,
+      "prog_p30": 1.218,
+      "sub_goals": 1,
+      "super_sub_index": 0.536
+    },
+    {
+      "clean_name": "Dani Olmo",
+      "team": "Spain",
+      "sub_apps": 3,
+      "sub_mins": 163.483,
+      "xg_p30": 0.153,
+      "press_p30": 5.322,
+      "prog_p30": 1.468,
+      "sub_goals": 2,
+      "super_sub_index": 0.446
+    },
+    {
+      "clean_name": "Jack Grealish",
+      "team": "England",
+      "sub_apps": 5,
+      "sub_mins": 110.167,
+      "xg_p30": 0.171,
+      "press_p30": 4.902,
+      "prog_p30": 1.089,
+      "sub_goals": 1,
+      "super_sub_index": 0.429
+    },
+    {
+      "clean_name": "Lee Kang-In",
+      "team": "South Korea",
+      "sub_apps": 3,
+      "sub_mins": 86.167,
+      "xg_p30": 0.033,
+      "press_p30": 6.267,
+      "prog_p30": 4.178,
+      "sub_goals": 0,
+      "super_sub_index": 0.421
+    },
+    {
+      "clean_name": "Steven Berghuis",
+      "team": "Netherlands",
+      "sub_apps": 3,
+      "sub_mins": 114.667,
+      "xg_p30": 0.032,
+      "press_p30": 4.709,
+      "prog_p30": 4.709,
+      "sub_goals": 0,
+      "super_sub_index": 0.373
+    },
+    {
+      "clean_name": "Emre Can",
+      "team": "Germany",
+      "sub_apps": 3,
+      "sub_mins": 66.333,
+      "xg_p30": 0.023,
+      "press_p30": 3.618,
+      "prog_p30": 5.427,
+      "sub_goals": 1,
+      "super_sub_index": 0.356
+    },
+    {
+      "clean_name": "Abderrazak Hamdallah",
+      "team": "Morocco",
+      "sub_apps": 4,
+      "sub_mins": 85.25,
+      "xg_p30": 0.191,
+      "press_p30": 3.519,
+      "prog_p30": 0.704,
+      "sub_goals": 0,
+      "super_sub_index": 0.334
+    },
+    {
+      "clean_name": "Jakub Moder",
+      "team": "Poland",
+      "sub_apps": 2,
+      "sub_mins": 99.0,
+      "xg_p30": 0.148,
+      "press_p30": 3.333,
+      "prog_p30": 1.818,
+      "sub_goals": 0,
+      "super_sub_index": 0.302
+    },
+    {
+      "clean_name": "Ismael Kon\u00e9",
+      "team": "Canada",
+      "sub_apps": 3,
+      "sub_mins": 121.117,
+      "xg_p30": 0.0,
+      "press_p30": 4.211,
+      "prog_p30": 5.449,
+      "sub_goals": 0,
+      "super_sub_index": 0.299
+    },
+    {
+      "clean_name": "Zuriko Davitashvili",
+      "team": "Georgia",
+      "sub_apps": 3,
+      "sub_mins": 67.133,
+      "xg_p30": 0.074,
+      "press_p30": 9.831,
+      "prog_p30": 0.447,
+      "sub_goals": 0,
+      "super_sub_index": 0.267
+    },
+    {
+      "clean_name": "\u00c1lvaro Morata",
+      "team": "Spain",
+      "sub_apps": 4,
+      "sub_mins": 138.817,
+      "xg_p30": 0.153,
+      "press_p30": 4.106,
+      "prog_p30": 0.864,
+      "sub_goals": 2,
+      "super_sub_index": 0.224
+    },
+    {
+      "clean_name": "Enzo Fernandez",
+      "team": "Argentina",
+      "sub_apps": 2,
+      "sub_mins": 83.833,
+      "xg_p30": 0.026,
+      "press_p30": 3.579,
+      "prog_p30": 4.652,
+      "sub_goals": 1,
+      "super_sub_index": 0.224
+    },
+    {
+      "clean_name": "Mikel Oyarzabal",
+      "team": "Spain",
+      "sub_apps": 6,
+      "sub_mins": 134.233,
+      "xg_p30": 0.072,
+      "press_p30": 8.493,
+      "prog_p30": 0.894,
+      "sub_goals": 1,
+      "super_sub_index": 0.215
+    }
+  ]
+}

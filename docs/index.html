@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Causal Tactical Substitutions, Fatigue Decay &amp; MILP Squad Optimizer — Mostafa Saad</title>
+<style>
+  :root{--bg:#06080d;--card:#0e1420;--border:#1e293b;--text:#f8fafc;--muted:#94a3b8;--emerald:#10b981;--cyan:#38bdf8;--gold:#f59e0b;--rose:#f43f5e;}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,sans-serif;line-height:1.55;padding:24px}
+  .wrap{max-width:1280px;margin:0 auto}
+  header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;padding-bottom:20px;border-bottom:1px solid var(--border);margin-bottom:24px}
+  h1{font-size:1.75rem;letter-spacing:-0.02em}
+  .sub{color:var(--muted);font-size:0.95rem;margin-top:4px}
+  .links a{display:inline-block;padding:8px 14px;border-radius:8px;border:1px solid var(--border);color:var(--text);text-decoration:none;font-size:0.86rem;margin-left:8px;background:var(--card)}
+  .links a.primary{border-color:var(--emerald);color:var(--emerald)}
+  .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-bottom:26px}
+  .kpi{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px}
+  .kpi .lbl{color:var(--muted);font-size:0.78rem;text-transform:uppercase;letter-spacing:0.06em}
+  .kpi .val{font-size:1.65rem;font-weight:700;margin-top:6px;color:var(--emerald)}
+  .kpi .note{font-size:0.8rem;color:var(--muted);margin-top:4px}
+  .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+  .tab{padding:9px 16px;border-radius:8px;background:var(--card);border:1px solid var(--border);color:var(--muted);cursor:pointer;font-weight:600;font-size:0.88rem}
+  .tab.active{background:rgba(16,185,129,0.14);border-color:var(--emerald);color:var(--emerald)}
+  .panel{display:none}.panel.active{display:block}
+  .grid2{display:grid;grid-template-columns:1.1fr 1fr;gap:18px}
+  @media(max-width:900px){.grid2{grid-template-columns:1fr}}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px;margin-bottom:18px}
+  .card h2{font-size:1.08rem;margin-bottom:12px;color:var(--cyan)}
+  .controls{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:14px;align-items:center}
+  select,input[type=range],input[type=text]{background:#090d16;color:var(--text);border:1px solid var(--border);border-radius:8px;padding:7px 11px;font-size:0.88rem}
+  table{width:100%;border-collapse:collapse;font-size:0.86rem}
+  th,td{padding:9px 10px;text-align:left;border-bottom:1px solid #172033}
+  th{color:var(--muted);font-weight:600;font-size:0.78rem;text-transform:uppercase}
+  .badge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:0.74rem;font-weight:700}
+  .b-em{background:rgba(16,185,129,.16);color:var(--emerald)}.b-cy{background:rgba(56,189,248,.16);color:var(--cyan)}.b-gd{background:rgba(245,158,11,.16);color:var(--gold)}.b-rs{background:rgba(244,63,94,.16);color:var(--rose)}
+  .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(420px,1fr));gap:16px}
+  .fig-card{background:var(--card);border:1px solid var(--border);border-radius:12px;overflow:hidden}
+  .fig-card img{width:100%;display:block;cursor:zoom-in}
+  .fig-card .cap{padding:10px 14px;font-size:0.84rem;color:var(--muted)}
+  svg.pitch{width:100%;height:auto;background:#07120e;border-radius:10px;border:1px solid #1e3a2f}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Causal Substitutions, Fatigue Decay &amp; MILP Squad Optimizer</h1>
+      <div class="sub">149 Official StatsBomb Matches (WC 2022, Euro 2024 &amp; Invincible Leverkusen) · PSM-DiD Causal Inference + SciPy HiGHS MILP</div>
+    </div>
+    <div class="links">
+      <a class="primary" href="https://github.com/mostafasaad91/football-causal-fatigue-squad-optimizer" target="_blank">GitHub Repo</a>
+      <a href="https://mostafasaad91.github.io/?track=football" target="_blank">Football Portfolio</a>
+    </div>
+  </header>
+
+  <div class="kpis" id="kpis"></div>
+
+  <div class="tabs">
+    <button class="tab active" onclick="showTab('milp',this)">1. Live MILP Formation XI Explorer</button>
+    <button class="tab" onclick="showTab('causal',this)">2. Causal Substitution ATT &amp; Fatigue</button>
+    <button class="tab" onclick="showTab('subs',this)">3. Super-Sub Leaderboard</button>
+    <button class="tab" onclick="showTab('gallery',this)">4. All 10 AMOLED Visuals</button>
+  </div>
+
+  <div id="milp" class="panel active">
+    <div class="grid2">
+      <div class="card">
+        <h2>Interactive Optimal Starting XI Pitch (HiGHS 0-1 MILP)</h2>
+        <div class="controls">
+          <label>Formation:
+            <select id="formSel" onchange="renderXI()">
+              <option value="4-3-3">4-3-3 (Balanced Control)</option>
+              <option value="3-4-2-1">3-4-2-1 (Leverkusen Shape)</option>
+              <option value="4-2-3-1">4-2-3-1 (Max VAEP Attack)</option>
+            </select>
+          </label>
+          <span id="xiSummary" style="color:var(--emerald);font-weight:700;font-size:0.9rem"></span>
+        </div>
+        <svg id="pitchSvg" class="pitch" viewBox="0 0 400 540"></svg>
+      </div>
+      <div class="card">
+        <h2>Selected 10-Man Outfield Starting XI (Hard Constraints Verified)</h2>
+        <p style="color:var(--muted);font-size:0.83rem;margin-bottom:10px">Constraints: Exact tactical role slots · Max 2 players per team · Squad avg ≥420 min · Collective pass accuracy ≥78%.</p>
+        <table>
+          <thead><tr><th>Role</th><th>Player</th><th>Team</th><th>VAEP/90</th><th>xT/90</th><th>Pass %</th></tr></thead>
+          <tbody id="xiTable"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div id="causal" class="panel">
+    <div class="grid2">
+      <div class="card">
+        <h2>Causal Early-Substitution ATT (PSM-DiD &amp; Doubly-Robust IPW)</h2>
+        <table>
+          <thead><tr><th>Outcome (Post-68' vs Pre-55')</th><th>PSM-DiD ATT</th><th>95% Bootstrap CI</th><th>IPW ATT</th><th>Boot p</th></tr></thead>
+          <tbody id="attTable"></tbody>
+        </table>
+      </div>
+      <div class="card">
+        <h2>Fresh Substitutes (0-15m) vs Fatigued Starters (60'-90')</h2>
+        <table>
+          <thead><tr><th>Metric</th><th>Starters</th><th>Fresh Subs</th><th>Lift %</th><th>MWU p</th></tr></thead>
+          <tbody id="freshTable"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div id="subs" class="panel">
+    <div class="card">
+      <h2>Top-40 Real Super-Subs (Min 60 Sub Minutes · 2+ Sub Appearances)</h2>
+      <div class="controls"><input id="subSearch" type="text" placeholder="Filter player or team..." oninput="renderSubs()"></div>
+      <table>
+        <thead><tr><th>#</th><th>Player</th><th>Team</th><th>Apps</th><th>Sub Min</th><th>xG / 30m</th><th>Press / 30m</th><th>Goals</th><th>Super-Sub Index</th></tr></thead>
+        <tbody id="subTable"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div id="gallery" class="panel">
+    <div class="gallery" id="figGrid"></div>
+  </div>
+</div>
+
+<script>
+let DATA = null;
+const COORDS = {
+  "4-3-3": {CB:[[135,440],[265,440]], FB:[[60,360],[340,360]], CM:[[200,295],[110,225],[290,225]], "AM/W":[[80,120],[320,120]], CF:[[200,62]]},
+  "3-4-2-1": {CB:[[95,440],[200,455],[305,440]], FB:[[55,290],[345,290]], CM:[[145,315],[255,315]], "AM/W":[[120,165],[280,165]], CF:[[200,62]]},
+  "4-2-3-1": {CB:[[135,440],[265,440]], FB:[[60,360],[340,360]], CM:[[145,305],[255,305]], "AM/W":[[80,175],[200,195],[320,175]], CF:[[200,62]]}
+};
+const RCOL = {CB:"#38bdf8", FB:"#a78bfa", CM:"#f59e0b", "AM/W":"#10b981", CF:"#f43f5e"};
+const FIGS = [
+  ["01_minute_by_minute_fatigue_curves.png","01 · Minute-by-Minute Natural Cubic Spline Fatigue Decay (1'–90')"],
+  ["02_fresh_subs_vs_fatigued_starters.png","02 · The Fresh-Legs Effect: +63.1% Pressing Surge vs Fatigued Starters"],
+  ["03_positional_fatigue_decay_heatmap.png","03 · Positional Fatigue Decay Heatmap Across 15-Minute Intervals"],
+  ["04_psm_propensity_love_plot.png","04 · Causal Propensity Overlap & Covariate Balance Love Plot"],
+  ["05_causal_sub_did_att_forest.png","05 · Causal Early Substitution ATT Forest Plot (PSM-DiD & IPW)"],
+  ["06_score_state_tactical_elasticity.png","06 · Game-State Tactical Elasticity (Trailing vs Level vs Leading)"],
+  ["07_sub_timing_window_impact.png","07 · Substitution Timing Curve vs Post-68' Territorial & Pressing Lift"],
+  ["08_milp_optimal_xi_pitch_433_3421.png","08 · Exact HiGHS 0-1 MILP Optimal Starting XIs (4-3-3 vs 3-4-2-1)"],
+  ["09_milp_pareto_frontier_attack_defense.png","09 · Multi-Objective MILP Pareto Frontier: Attack vs Defense"],
+  ["10_super_sub_impact_leaderboard.png","10 · Super-Sub Impact Leaderboard & Archetype Matrix"]
+];
+
+function showTab(id, btn){
+  document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(b=>b.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  btn.classList.add('active');
+}
+
+function renderXI(){
+  const f = document.getElementById('formSel').value;
+  const xi = DATA.metrics.milp_squad_optimizer[f];
+  document.getElementById('xiSummary').textContent = `Σ VAEP/90 = ${xi.sum_vaep_p90.toFixed(2)} · Σ xT/90 = ${xi.sum_xt_p90.toFixed(2)} · Avg Pass ${xi.avg_pass_comp_pct}%`;
+  const tbody = document.getElementById('xiTable');
+  tbody.innerHTML = xi.players.map(p=>`<tr><td><span class="badge b-em">${p.role_bucket}</span></td><td><b>${p.clean_name}</b></td><td>${p.team}</td><td>${p.vaep_p90.toFixed(2)}</td><td>${p.total_xt_p90.toFixed(2)}</td><td>${p.pass_comp_pct.toFixed(1)}%</td></tr>`).join('');
+
+  const svg = document.getElementById('pitchSvg');
+  let html = `<rect x="14" y="14" width="372" height="512" fill="none" stroke="#2d5a47" stroke-width="2"/>
+    <line x1="14" y1="270" x2="386" y2="270" stroke="#2d5a47" stroke-width="1.5"/>
+    <circle cx="200" cy="270" r="42" fill="none" stroke="#2d5a47" stroke-width="1.5"/>
+    <rect x="105" y="14" width="190" height="75" fill="none" stroke="#2d5a47" stroke-width="1.5"/>
+    <rect x="105" y="451" width="190" height="75" fill="none" stroke="#2d5a47" stroke-width="1.5"/>`;
+  const byRole = {};
+  xi.players.forEach(p=>{ (byRole[p.role_bucket]=byRole[p.role_bucket]||[]).push(p); });
+  Object.entries(COORDS[f]).forEach(([role, pts])=>{
+    const arr = (byRole[role]||[]).sort((a,b)=>b.vaep_p90-a.vaep_p90);
+    pts.forEach(([x,y], i)=>{
+      const p = arr[i]; if(!p) return;
+      const col = RCOL[role]||"#10b981";
+      html += `<circle cx="${x}" cy="${y}" r="16" fill="${col}" stroke="#fff" stroke-width="2"/>
+        <text x="${x}" y="${y+4}" text-anchor="middle" fill="#000" font-size="9" font-weight="700">${role}</text>
+        <rect x="${x-54}" y="${y+20}" width="108" height="28" rx="5" fill="#0b111e" stroke="${col}" stroke-width="1"/>
+        <text x="${x}" y="${y+32}" text-anchor="middle" fill="#f8fafc" font-size="9.5" font-weight="700">${p.clean_name}</text>
+        <text x="${x}" y="${y+44}" text-anchor="middle" fill="#94a3b8" font-size="8.2">V:${p.vaep_p90.toFixed(2)} · xT:${p.total_xt_p90.toFixed(2)}</text>`;
+    });
+  });
+  svg.innerHTML = html;
+}
+
+function renderSubs(){
+  const q = (document.getElementById('subSearch').value||'').toLowerCase();
+  const rows = DATA.super_subs.filter(r=>r.clean_name.toLowerCase().includes(q)||r.team.toLowerCase().includes(q));
+  document.getElementById('subTable').innerHTML = rows.map((r,i)=>`<tr><td>${i+1}</td><td><b>${r.clean_name}</b></td><td>${r.team}</td><td>${r.sub_apps}</td><td>${r.sub_mins.toFixed(0)}m</td><td style="color:var(--emerald);font-weight:700">${r.xg_p30.toFixed(2)}</td><td>${r.press_p30.toFixed(1)}</td><td>${r.sub_goals}</td><td><span class="badge b-cy">${r.super_sub_index.toFixed(2)}</span></td></tr>`).join('');
+}
+
+fetch('dashboard_data.json').then(r=>r.json()).then(d=>{
+  DATA = d;
+  const m = d.metrics;
+  const pressLift = m.fatigue_decay.fresh_subs_vs_starters.find(x=>x.metric.includes("Pressures")).lift_pct;
+  const attPress = m.causal_substitutions.att_estimates.find(x=>x.outcome==="did_press_p30").psm_did_att;
+  const attFT = m.causal_substitutions.att_estimates.find(x=>x.outcome==="did_field_tilt").psm_did_att;
+  document.getElementById('kpis').innerHTML = [
+    ["Real Substitutions Analyzed", m.scale.substitutions_analyzed.toLocaleString(), `${m.scale.matches} Matches · ${m.scale.player_stints.toLocaleString()} Stints`],
+    ["Match Pressing Fatigue Drop", `${m.fatigue_decay.press_decay_pct_open_to_late}%`, "0–15' vs 75–90' Natural Spline"],
+    ["Fresh-Sub Pressing Surge", `+${pressLift.toFixed(1)}%`, "vs Fatigued Starters (p = 2.3e-39)"],
+    ["Causal Early-Sub ATT", `+${attFT.toFixed(1)}% Tilt`, `+${attPress.toFixed(1)} Press/30m (PSM-DiD p<0.002)`],
+    ["HiGHS MILP Best 4-2-3-1 XI", `${m.milp_squad_optimizer["4-2-3-1"].sum_vaep_p90.toFixed(2)} VAEP`, `${m.scale.eligible_milp_players} Eligible Outfield Pool`]
+  ].map(([l,v,n])=>`<div class="kpi"><div class="lbl">${l}</div><div class="val">${v}</div><div class="note">${n}</div></div>`).join('');
+
+  document.getElementById('attTable').innerHTML = m.causal_substitutions.att_estimates.map(r=>`<tr><td><b>${r.label}</b></td><td style="color:${r.psm_did_att>=0?'var(--emerald)':'var(--rose)'};font-weight:700">${r.psm_did_att>=0?'+':''}${r.psm_did_att.toFixed(2)}</td><td>[${r.ci95_low.toFixed(2)}, ${r.ci95_high.toFixed(2)}]</td><td>${r.ipw_att>=0?'+':''}${r.ipw_att.toFixed(2)}</td><td>${r.boot_p<0.001?'<0.001':r.boot_p.toFixed(3)}</td></tr>`).join('');
+  document.getElementById('freshTable').innerHTML = m.fatigue_decay.fresh_subs_vs_starters.map(r=>`<tr><td><b>${r.metric}</b></td><td>${r.starter_mean.toFixed(2)}</td><td>${r.sub_mean.toFixed(2)}</td><td style="color:${r.lift_pct>=0?'var(--emerald)':'var(--rose)'};font-weight:700">${r.lift_pct>=0?'+':''}${r.lift_pct.toFixed(1)}%</td><td>${r.p_val<0.001?r.p_val.toExponential(1):r.p_val.toFixed(3)}</td></tr>`).join('');
+
+  document.getElementById('figGrid').innerHTML = FIGS.map(([f,c])=>`<div class="fig-card"><img src="https://raw.githubusercontent.com/mostafasaad91/football-causal-fatigue-squad-optimizer/main/outputs/figures/${f}" alt="${c}" onclick="window.open(this.src,'_blank')"><div class="cap">${c}</div></div>`).join('');
+  renderXI();
+  renderSubs();
+});
+</script>
+</body>
+</html>

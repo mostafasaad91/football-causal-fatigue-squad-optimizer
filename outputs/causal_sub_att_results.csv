@@ -1,0 +1,6 @@
+outcome,label,naive_diff,psm_did_att,ci95_low,ci95_high,ipw_att,boot_p
+did_press_p30,Pressing Surge (Δ Pressures / 30m),2.4572,5.2031,2.6245,7.5411,3.8499,0.0
+did_f3_p30,Final-Third Tempo (Δ F3 Actions / 30m),24.8537,25.7586,16.0781,35.3027,15.5289,0.0
+did_field_tilt,Territory Shift (Δ Field Tilt %),8.6312,6.8758,2.4353,11.2116,4.0166,0.002
+did_xg_diff_p30,Net Threat (Δ xG Diff / 30m),0.1701,0.1088,-0.0061,0.2137,0.0791,0.058
+placebo_did_xg_p30,Placebo Pre-Trend (25-45' vs 0-25' xG),-0.1961,-0.1744,-0.3036,-0.0498,-0.1986,0.004

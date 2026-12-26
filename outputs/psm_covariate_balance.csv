@@ -1,0 +1,8 @@
+covariate,smd_before,smd_after
+score_diff_55,-0.4113,-0.0377
+pre_xg_diff_p30,-0.3389,-0.0334
+pre_field_tilt,-0.315,-0.1827
+pre_press_p30,0.0619,0.0621
+pre_shots_diff,-0.4442,-0.122
+pre_yellows,0.263,0.1101
+opp_early_sub,-0.3525,0.1346

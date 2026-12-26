@@ -1,0 +1,560 @@
+{
+  "dataset": "Official StatsBomb Open Data \u2014 149 Matches (WC 2022, Euro 2024, Invincible Bayer Leverkusen 23/24)",
+  "scale": {
+    "matches": 149,
+    "team_match_observations": 298,
+    "substitutions_analyzed": 1312,
+    "player_stints": 4289,
+    "eligible_milp_players": 358,
+    "super_sub_eligible_players": 168
+  },
+  "fatigue_decay": {
+    "open_15m_press_per_min": 3.349,
+    "late_15m_press_per_min": 2.587,
+    "press_decay_pct_open_to_late": -22.75,
+    "actions_decay_pct_open_to_late": -18.63,
+    "fresh_subs_vs_starters": [
+      {
+        "metric": "Actions / 30m",
+        "starter_mean": 33.762811716274655,
+        "sub_mean": 33.7039548409774,
+        "lift_pct": -0.17432456689879686,
+        "p_val": 0.24450313055824124
+      },
+      {
+        "metric": "Pressures / 30m",
+        "starter_mean": 3.5085001453924702,
+        "sub_mean": 5.72194540857246,
+        "lift_pct": 63.0880767124035,
+        "p_val": 2.2623438511236804e-39
+      },
+      {
+        "metric": "Carries / 30m",
+        "starter_mean": 11.608813307649767,
+        "sub_mean": 10.983672738975526,
+        "lift_pct": -5.385051444166962,
+        "p_val": 0.000386038355643545
+      },
+      {
+        "metric": "Prog Passes / 30m",
+        "starter_mean": 2.229800863846598,
+        "sub_mean": 1.5641982622281456,
+        "lift_pct": -29.85031589189676,
+        "p_val": 2.7206886865800167e-26
+      },
+      {
+        "metric": "Shots / 30m",
+        "starter_mean": 0.34658514204684965,
+        "sub_mean": 0.5260240951527381,
+        "lift_pct": 51.77341187973741,
+        "p_val": 0.91757807808818
+      },
+      {
+        "metric": "xG / 30m",
+        "starter_mean": 0.03573059768975965,
+        "sub_mean": 0.05606777569471955,
+        "lift_pct": 56.9181019067826,
+        "p_val": 0.10671678763411846
+      }
+    ]
+  },
+  "causal_substitutions": {
+    "treated_early_subs_46_68": 231,
+    "control_late_or_none": 67,
+    "psm_matched_pairs": 231,
+    "max_abs_smd_before": 0.4442,
+    "max_abs_smd_after": 0.1827,
+    "att_estimates": [
+      {
+        "outcome": "did_press_p30",
+        "label": "Pressing Surge (\u0394 Pressures / 30m)",
+        "naive_diff": 2.4572,
+        "psm_did_att": 5.2031,
+        "ci95_low": 2.6245,
+        "ci95_high": 7.5411,
+        "ipw_att": 3.8499,
+        "boot_p": 0.0
+      },
+      {
+        "outcome": "did_f3_p30",
+        "label": "Final-Third Tempo (\u0394 F3 Actions / 30m)",
+        "naive_diff": 24.8537,
+        "psm_did_att": 25.7586,
+        "ci95_low": 16.0781,
+        "ci95_high": 35.3027,
+        "ipw_att": 15.5289,
+        "boot_p": 0.0
+      },
+      {
+        "outcome": "did_field_tilt",
+        "label": "Territory Shift (\u0394 Field Tilt %)",
+        "naive_diff": 8.6312,
+        "psm_did_att": 6.8758,
+        "ci95_low": 2.4353,
+        "ci95_high": 11.2116,
+        "ipw_att": 4.0166,
+        "boot_p": 0.002
+      },
+      {
+        "outcome": "did_xg_diff_p30",
+        "label": "Net Threat (\u0394 xG Diff / 30m)",
+        "naive_diff": 0.1701,
+        "psm_did_att": 0.1088,
+        "ci95_low": -0.0061,
+        "ci95_high": 0.2137,
+        "ipw_att": 0.0791,
+        "boot_p": 0.058
+      },
+      {
+        "outcome": "placebo_did_xg_p30",
+        "label": "Placebo Pre-Trend (25-45' vs 0-25' xG)",
+        "naive_diff": -0.1961,
+        "psm_did_att": -0.1744,
+        "ci95_low": -0.3036,
+        "ci95_high": -0.0498,
+        "ipw_att": -0.1986,
+        "boot_p": 0.004
+      }
+    ]
+  },
+  "score_state_elasticity": [
+    {
+      "state": "Trail -2+",
+      "minutes": 2268.033,
+      "field_tilt": 47.246,
+      "xg_p90": 0.951,
+      "press_p90": 138.649,
+      "long_share": 17.385
+    },
+    {
+      "state": "Trail -1",
+      "minutes": 4979.25,
+      "field_tilt": 54.532,
+      "xg_p90": 1.267,
+      "press_p90": 129.001,
+      "long_share": 17.666
+    },
+    {
+      "state": "Level 0",
+      "minutes": 14023.433,
+      "field_tilt": 50.0,
+      "xg_p90": 1.045,
+      "press_p90": 132.586,
+      "long_share": 17.056
+    },
+    {
+      "state": "Lead +1",
+      "minutes": 4979.25,
+      "field_tilt": 45.468,
+      "xg_p90": 1.217,
+      "press_p90": 130.068,
+      "long_share": 16.831
+    },
+    {
+      "state": "Lead +2+",
+      "minutes": 2268.033,
+      "field_tilt": 52.754,
+      "xg_p90": 1.714,
+      "press_p90": 128.847,
+      "long_share": 14.548
+    }
+  ],
+  "milp_squad_optimizer": {
+    "4-3-3": {
+      "sum_vaep_p90": 5.6051,
+      "sum_xt_p90": 3.3845,
+      "avg_pass_comp_pct": 79.65,
+      "avg_minutes": 688.2,
+      "players": [
+        {
+          "clean_name": "Lionel Messi",
+          "team": "Argentina",
+          "role_bucket": "CF",
+          "vaep_p90": 1.0536,
+          "total_xt_p90": 0.389,
+          "pass_comp_pct": 82.47978436657682,
+          "minutes": 731
+        },
+        {
+          "clean_name": "Xherdan Shaqiri",
+          "team": "Switzerland",
+          "role_bucket": "AM/W",
+          "vaep_p90": 0.8945,
+          "total_xt_p90": 0.2418,
+          "pass_comp_pct": 65.46762589928058,
+          "minutes": 298
+        },
+        {
+          "clean_name": "Bruno Fernandes",
+          "team": "Portugal",
+          "role_bucket": "AM/W",
+          "vaep_p90": 0.7011,
+          "total_xt_p90": 0.3791,
+          "pass_comp_pct": 77.27272727272727,
+          "minutes": 764
+        },
+        {
+          "clean_name": "Luis Ch\u00e1vez",
+          "team": "Mexico",
+          "role_bucket": "CM",
+          "vaep_p90": 0.5097,
+          "total_xt_p90": 0.2342,
+          "pass_comp_pct": 72.22222222222221,
+          "minutes": 290
+        },
+        {
+          "clean_name": "\u00c1ngel Di Mar\u00eda",
+          "team": "Argentina",
+          "role_bucket": "CM",
+          "vaep_p90": 0.4813,
+          "total_xt_p90": 0.4289,
+          "pass_comp_pct": 76.82926829268293,
+          "minutes": 299
+        },
+        {
+          "clean_name": "\u00c1lex Grimaldo",
+          "team": "Bayer Leverkusen",
+          "role_bucket": "FB",
+          "vaep_p90": 0.4669,
+          "total_xt_p90": 0.3614,
+          "pass_comp_pct": 82.72205037560761,
+          "minutes": 3002
+        },
+        {
+          "clean_name": "Samet Akaydin",
+          "team": "Turkey",
+          "role_bucket": "CB",
+          "vaep_p90": 0.4094,
+          "total_xt_p90": 0.1002,
+          "pass_comp_pct": 89.85507246376811,
+          "minutes": 342
+        },
+        {
+          "clean_name": "Vladim\u00edr Coufal",
+          "team": "Czech Republic",
+          "role_bucket": "FB",
+          "vaep_p90": 0.399,
+          "total_xt_p90": 0.5719,
+          "pass_comp_pct": 70.66666666666667,
+          "minutes": 285
+        },
+        {
+          "clean_name": "Toni Kroos",
+          "team": "Germany",
+          "role_bucket": "CM",
+          "vaep_p90": 0.3516,
+          "total_xt_p90": 0.5103,
+          "pass_comp_pct": 89.72477064220183,
+          "minutes": 487
+        },
+        {
+          "clean_name": "Nico Schlotterbeck",
+          "team": "Germany",
+          "role_bucket": "CB",
+          "vaep_p90": 0.338,
+          "total_xt_p90": 0.1677,
+          "pass_comp_pct": 89.2638036809816,
+          "minutes": 384
+        }
+      ]
+    },
+    "3-4-2-1": {
+      "sum_vaep_p90": 5.4514,
+      "sum_xt_p90": 3.2463,
+      "avg_pass_comp_pct": 81.0,
+      "avg_minutes": 695.8,
+      "players": [
+        {
+          "clean_name": "Lionel Messi",
+          "team": "Argentina",
+          "role_bucket": "CF",
+          "vaep_p90": 1.0536,
+          "total_xt_p90": 0.389,
+          "pass_comp_pct": 82.47978436657682,
+          "minutes": 731
+        },
+        {
+          "clean_name": "Xherdan Shaqiri",
+          "team": "Switzerland",
+          "role_bucket": "AM/W",
+          "vaep_p90": 0.8945,
+          "total_xt_p90": 0.2418,
+          "pass_comp_pct": 65.46762589928058,
+          "minutes": 298
+        },
+        {
+          "clean_name": "Bruno Fernandes",
+          "team": "Portugal",
+          "role_bucket": "AM/W",
+          "vaep_p90": 0.7011,
+          "total_xt_p90": 0.3791,
+          "pass_comp_pct": 77.27272727272727,
+          "minutes": 764
+        },
+        {
+          "clean_name": "\u00c1ngel Di Mar\u00eda",
+          "team": "Argentina",
+          "role_bucket": "CM",
+          "vaep_p90": 0.4813,
+          "total_xt_p90": 0.4289,
+          "pass_comp_pct": 76.82926829268293,
+          "minutes": 299
+        },
+        {
+          "clean_name": "\u00c1lex Grimaldo",
+          "team": "Bayer Leverkusen",
+          "role_bucket": "FB",
+          "vaep_p90": 0.4669,
+          "total_xt_p90": 0.3614,
+          "pass_comp_pct": 82.72205037560761,
+          "minutes": 3002
+        },
+        {
+          "clean_name": "Samet Akaydin",
+          "team": "Turkey",
+          "role_bucket": "CB",
+          "vaep_p90": 0.4094,
+          "total_xt_p90": 0.1002,
+          "pass_comp_pct": 89.85507246376811,
+          "minutes": 342
+        },
+        {
+          "clean_name": "Vladim\u00edr Coufal",
+          "team": "Czech Republic",
+          "role_bucket": "FB",
+          "vaep_p90": 0.399,
+          "total_xt_p90": 0.5719,
+          "pass_comp_pct": 70.66666666666667,
+          "minutes": 285
+        },
+        {
+          "clean_name": "Young-Gwon Kim",
+          "team": "South Korea",
+          "role_bucket": "CB",
+          "vaep_p90": 0.356,
+          "total_xt_p90": 0.096,
+          "pass_comp_pct": 85.71428571428571,
+          "minutes": 366
+        },
+        {
+          "clean_name": "Toni Kroos",
+          "team": "Germany",
+          "role_bucket": "CM",
+          "vaep_p90": 0.3516,
+          "total_xt_p90": 0.5103,
+          "pass_comp_pct": 89.72477064220183,
+          "minutes": 487
+        },
+        {
+          "clean_name": "Nico Schlotterbeck",
+          "team": "Germany",
+          "role_bucket": "CB",
+          "vaep_p90": 0.338,
+          "total_xt_p90": 0.1677,
+          "pass_comp_pct": 89.2638036809816,
+          "minutes": 384
+        }
+      ]
+    },
+    "4-2-3-1": {
+      "sum_vaep_p90": 5.8633,
+      "sum_xt_p90": 3.3839,
+      "avg_pass_comp_pct": 79.02,
+      "avg_minutes": 699.0,
+      "players": [
+        {
+          "clean_name": "Lionel Messi",
+          "team": "Argentina",
+          "role_bucket": "CF",
+          "vaep_p90": 1.0536,
+          "total_xt_p90": 0.389,
+          "pass_comp_pct": 82.47978436657682,
+          "minutes": 731
+        },
+        {
+          "clean_name": "Xherdan Shaqiri",
+          "team": "Switzerland",
+          "role_bucket": "AM/W",
+          "vaep_p90": 0.8945,
+          "total_xt_p90": 0.2418,
+          "pass_comp_pct": 65.46762589928058,
+          "minutes": 298
+        },
+        {
+          "clean_name": "Ritsu Doan",
+          "team": "Japan",
+          "role_bucket": "AM/W",
+          "vaep_p90": 0.7679,
+          "total_xt_p90": 0.2336,
+          "pass_comp_pct": 65.95744680851064,
+          "minutes": 398
+        },
+        {
+          "clean_name": "Bruno Fernandes",
+          "team": "Portugal",
+          "role_bucket": "AM/W",
+          "vaep_p90": 0.7011,
+          "total_xt_p90": 0.3791,
+          "pass_comp_pct": 77.27272727272727,
+          "minutes": 764
+        },
+        {
+          "clean_name": "\u00c1ngel Di Mar\u00eda",
+          "team": "Argentina",
+          "role_bucket": "CM",
+          "vaep_p90": 0.4813,
+          "total_xt_p90": 0.4289,
+          "pass_comp_pct": 76.82926829268293,
+          "minutes": 299
+        },
+        {
+          "clean_name": "\u00c1lex Grimaldo",
+          "team": "Bayer Leverkusen",
+          "role_bucket": "FB",
+          "vaep_p90": 0.4669,
+          "total_xt_p90": 0.3614,
+          "pass_comp_pct": 82.72205037560761,
+          "minutes": 3002
+        },
+        {
+          "clean_name": "Samet Akaydin",
+          "team": "Turkey",
+          "role_bucket": "CB",
+          "vaep_p90": 0.4094,
+          "total_xt_p90": 0.1002,
+          "pass_comp_pct": 89.85507246376811,
+          "minutes": 342
+        },
+        {
+          "clean_name": "Vladim\u00edr Coufal",
+          "team": "Czech Republic",
+          "role_bucket": "FB",
+          "vaep_p90": 0.399,
+          "total_xt_p90": 0.5719,
+          "pass_comp_pct": 70.66666666666667,
+          "minutes": 285
+        },
+        {
+          "clean_name": "Toni Kroos",
+          "team": "Germany",
+          "role_bucket": "CM",
+          "vaep_p90": 0.3516,
+          "total_xt_p90": 0.5103,
+          "pass_comp_pct": 89.72477064220183,
+          "minutes": 487
+        },
+        {
+          "clean_name": "Nico Schlotterbeck",
+          "team": "Germany",
+          "role_bucket": "CB",
+          "vaep_p90": 0.338,
+          "total_xt_p90": 0.1677,
+          "pass_comp_pct": 89.2638036809816,
+          "minutes": 384
+        }
+      ]
+    }
+  },
+  "top10_super_subs": [
+    {
+      "clean_name": "Romelu Menama",
+      "team": "Belgium",
+      "sub_apps": 2,
+      "sub_mins": 62.3,
+      "xg_p30": 0.811,
+      "press_p30": 3.852,
+      "sub_goals": 0,
+      "super_sub_index": 3.438
+    },
+    {
+      "clean_name": "Exequiel Palacios",
+      "team": "Bayer Leverkusen",
+      "sub_apps": 3,
+      "sub_mins": 76.633,
+      "xg_p30": 0.334,
+      "press_p30": 7.047,
+      "sub_goals": 1,
+      "super_sub_index": 2.219
+    },
+    {
+      "clean_name": "Lovro Majer",
+      "team": "Croatia",
+      "sub_apps": 5,
+      "sub_mins": 62.983,
+      "xg_p30": 0.349,
+      "press_p30": 7.621,
+      "sub_goals": 1,
+      "super_sub_index": 1.576
+    },
+    {
+      "clean_name": "Donyell Malen",
+      "team": "Netherlands",
+      "sub_apps": 2,
+      "sub_mins": 82.283,
+      "xg_p30": 0.408,
+      "press_p30": 1.823,
+      "sub_goals": 2,
+      "super_sub_index": 1.575
+    },
+    {
+      "clean_name": "Lautaro Mart\u00ednez",
+      "team": "Argentina",
+      "sub_apps": 3,
+      "sub_mins": 65.0,
+      "xg_p30": 0.428,
+      "press_p30": 2.769,
+      "sub_goals": 0,
+      "super_sub_index": 1.532
+    },
+    {
+      "clean_name": "Florian Wirtz",
+      "team": "Bayer Leverkusen",
+      "sub_apps": 6,
+      "sub_mins": 196.517,
+      "xg_p30": 0.201,
+      "press_p30": 9.618,
+      "sub_goals": 3,
+      "super_sub_index": 1.363
+    },
+    {
+      "clean_name": "Adam Hlo\u017eek",
+      "team": "Bayer Leverkusen",
+      "sub_apps": 18,
+      "sub_mins": 168.8,
+      "xg_p30": 0.267,
+      "press_p30": 8.175,
+      "sub_goals": 1,
+      "super_sub_index": 1.228
+    },
+    {
+      "clean_name": "Randal Kolo Muani",
+      "team": "France",
+      "sub_apps": 5,
+      "sub_mins": 144.75,
+      "xg_p30": 0.21,
+      "press_p30": 11.399,
+      "sub_goals": 1,
+      "super_sub_index": 1.186
+    },
+    {
+      "clean_name": "Bruno Guimar\u00e3es",
+      "team": "Brazil",
+      "sub_apps": 2,
+      "sub_mins": 82.917,
+      "xg_p30": 0.234,
+      "press_p30": 3.618,
+      "sub_goals": 0,
+      "super_sub_index": 1.18
+    },
+    {
+      "clean_name": "Diogo Jota",
+      "team": "Portugal",
+      "sub_apps": 3,
+      "sub_mins": 81.233,
+      "xg_p30": 0.26,
+      "press_p30": 7.755,
+      "sub_goals": 0,
+      "super_sub_index": 1.16
+    }
+  ]
+}
